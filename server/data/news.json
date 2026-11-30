@@ -1,20 +1,76 @@
 [
   {
-    "id": "news-1795926784185-35",
-    "title": "KATSEYE Postpones Mexico City Concert Due to Illness",
-    "summary": "The news comes just weeks after the group called off three other shows on the North American leg of their tour, after Megan suffered a concussion.",
+    "id": "news-1796014986899-31",
+    "title": "The Veronicas, Amy Shark and Violent Soho Lead BASSINTHEGRASS 2027 Lineup",
+    "summary": "Australia’s northernmost major festival returns to Darwin’s Mindil Beach for a 24th year, with U.K. house producer Patrick Topping among the international bookings.",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-11-29T02:51:18.000Z",
-    "url": "https://www.billboard.com/music/music-news/katseye-mexico-city-concert-canceled-1236390584/",
+    "publishedAt": "2026-11-30T01:59:18.000Z",
+    "url": "https://www.billboard.com/music/concerts/bassinthegrass-2027-lineup-veronicas-amy-shark-violent-soho-1236390715/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.185Z"
+    "fetchedAt": "2026-11-30T05:03:06.899Z"
   },
   {
-    "id": "news-1795926784183-0",
+    "id": "news-1796014986899-32",
+    "title": "‘Grand Theft Auto VI: The Album’ Becomes First Game Soundtrack to Hit No. 1 on Billboard 200",
+    "summary": "Plus, TOMORROW X TOGETHER debuts at No. 3 while Christmas returns to the top 10.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-11-29T20:35:37.000Z",
+    "url": "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-11-30T05:03:06.899Z"
+  },
+  {
+    "id": "news-1796014986899-33",
+    "title": "Harry Styles Fan Hospitalized After Falling From Balcony While Taking Photos at Concert",
+    "summary": "The incident occurred during the pop superstar’s Melbourne show on Nov. 28.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-11-29T18:45:44.000Z",
+    "url": "https://www.billboard.com/music/music-news/harry-styles-fan-hospitalized-balcony-fall-concert-1236390628/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-11-30T05:03:06.899Z"
+  },
+  {
+    "id": "news-1796014986899-34",
+    "title": "Take That Score 10th U.K. No. 1 Album With ‘Dreamers’ With Massive Opening Week",
+    "summary": "They're now tied with ABBA, Elton John and Michael Jackson on the all-time list.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-11-29T10:36:11.000Z",
+    "url": "https://www.billboard.com/music/chart-beat/take-that-dreamers-uk-number-one-1236390622/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-11-30T05:03:06.899Z"
+  },
+  {
+    "id": "news-1796014986899-35",
+    "title": "Mike Love, Beach Boys Singer & ‘Good Vibrations’ Co-Writer, Dies at 85",
+    "summary": "The sole surviving member of the band's founding Wilson family had been touring with the group just last month before his death.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-11-29T04:36:26.000Z",
+    "url": "https://www.billboard.com/music/pop/mike-love-beach-boys-dead-1236358912/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-11-30T05:03:06.899Z"
+  },
+  {
+    "id": "news-1796014986896-0",
     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
     "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
     "category": "ai-research",
@@ -27,24 +83,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.184Z"
+    "fetchedAt": "2026-11-30T05:03:06.897Z"
   },
   {
-    "id": "news-1795926784185-36",
-    "title": "Ye Releases New Song ‘Out of My Mind’: Stream It Here",
-    "summary": "The track marks the superstar rapper’s second solo release since his March 2026 album, Bully.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-11-28T18:28:19.000Z",
-    "url": "https://www.billboard.com/music/rb-hip-hop/kanye-west-out-of-my-mind-stream-here-1236390515/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.185Z"
-  },
-  {
-    "id": "news-1795926784184-1",
+    "id": "news-1796014986897-1",
     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
     "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
     "category": "ai-research",
@@ -57,24 +99,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.184Z"
+    "fetchedAt": "2026-11-30T05:03:06.897Z"
   },
   {
-    "id": "news-1795926784185-37",
-    "title": "RAYE Sets the Mood at 2026 Macy’s Thanksgiving Day Parade With ‘Joy’",
-    "summary": "The British singer-songwriter performed alongside her sisters, Amma and Absolutely, in New York City on Nov. 28.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-11-28T17:08:24.000Z",
-    "url": "https://www.billboard.com/music/music-news/raye-2026-macys-thanksgiving-day-parade-joy-1236390509/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.185Z"
-  },
-  {
-    "id": "news-1795926784184-2",
+    "id": "news-1796014986897-2",
     "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
     "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
     "category": "ai-research",
@@ -87,10 +115,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.184Z"
+    "fetchedAt": "2026-11-30T05:03:06.897Z"
   },
   {
-    "id": "news-1795926784184-13",
+    "id": "news-1796014986897-10",
     "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
     "summary": "Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first among open models on InclusionMed.\nThe post Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -103,26 +131,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.184Z"
+    "fetchedAt": "2026-11-30T05:03:06.897Z"
   },
   {
-    "id": "news-1795926784185-38",
-    "title": "Where to Watch the 100th Macy’s Thanksgiving Day Parade for Free to See Queen Latifah, LL Cool J & Dolly Parton Tribute",
-    "summary": "The centennial event will take place Saturday, Nov. 28, at 8:30 a.m. ET on NBC and Telemundo, but you can watch across several streaming platforms with a free trial.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-11-28T09:30:00.000Z",
-    "url": "https://www.billboard.com/culture/product-recommendations/how-to-watch-100th-macys-day-parade-thanksgiving-free-1236389567/",
-    "imageUrl": null,
-    "tags": [
-      "Streaming"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.185Z"
-  },
-  {
-    "id": "news-1795926784185-27",
+    "id": "news-1796014986898-23",
     "title": "Warner Music’s $1B YouTube windfall, Tidal banning AI music… it’s MBW’s Weekly Round-Up",
     "summary": "The biggest headlines from the past few days...\n\nSource",
     "category": "industry-news",
@@ -135,10 +147,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.185Z"
+    "fetchedAt": "2026-11-30T05:03:06.898Z"
   },
   {
-    "id": "news-1795926784185-22",
+    "id": "news-1796014986898-18",
     "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
     "summary": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
     "category": "ai-research",
@@ -151,10 +163,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.185Z"
+    "fetchedAt": "2026-11-30T05:03:06.898Z"
   },
   {
-    "id": "news-1795926784184-14",
+    "id": "news-1796014986897-11",
     "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
     "summary": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in\nThe post nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -167,10 +179,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.184Z"
+    "fetchedAt": "2026-11-30T05:03:06.897Z"
   },
   {
-    "id": "news-1795926784184-15",
+    "id": "news-1796014986898-12",
     "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
     "summary": "Tencent open-sourced DFly2, a speculative decoding drafter for sparse-attention LLMs. Each draft layer reuses the target's KV cache and top-k indexer picks, adding no draft KV memory and lifting 64K serving throughput by up to 81%.\nThe post Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -181,10 +193,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.184Z"
+    "fetchedAt": "2026-11-30T05:03:06.898Z"
   },
   {
-    "id": "news-1795926784184-16",
+    "id": "news-1796014986898-13",
     "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
     "summary": "Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano. It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2.\nThe post Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano appeared first on MarkTechPost.\n",
     "category": "tech-innovation",
@@ -197,10 +209,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.185Z"
+    "fetchedAt": "2026-11-30T05:03:06.898Z"
   },
   {
-    "id": "news-1795926784184-3",
+    "id": "news-1796014986897-3",
     "title": "Nvidia hits pause on chip shipments to Southeast Asia",
     "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
     "category": "ai-research",
@@ -213,10 +225,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.184Z"
+    "fetchedAt": "2026-11-30T05:03:06.897Z"
   },
   {
-    "id": "news-1795926784185-28",
+    "id": "news-1796014986898-24",
     "title": "Vevo dscvr artists to watch 2027: AZ Chike, 54 Ultra, Barry B, FreshMula",
     "summary": "Introducing four more artists from Vevo's Artists To Watch 2027 roster...\nSource",
     "category": "industry-news",
@@ -227,10 +239,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.185Z"
+    "fetchedAt": "2026-11-30T05:03:06.898Z"
   },
   {
-    "id": "news-1795926784185-29",
+    "id": "news-1796014986898-25",
     "title": "Matador secures worldwide rights to Belle and Sebastian’s complete catalog, licensing titles from the band and Bella Figura",
     "summary": "The Beggars Group label first released the Glasgow band's music in the US in 1998.\nSource",
     "category": "industry-news",
@@ -243,10 +255,10 @@
       "Copyright"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.185Z"
+    "fetchedAt": "2026-11-30T05:03:06.898Z"
   },
   {
-    "id": "news-1795926784185-30",
+    "id": "news-1796014986898-26",
     "title": "Universal, Warner, and the BPI back charter to tackle barriers keeping people with dementia from accessing music",
     "summary": "Only 3 in 10 older family caregivers can stream music with the person they care for, according to Music for Dementia.\nSource",
     "category": "industry-news",
@@ -257,10 +269,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.185Z"
+    "fetchedAt": "2026-11-30T05:03:06.898Z"
   },
   {
-    "id": "news-1795926784185-31",
+    "id": "news-1796014986898-27",
     "title": "LiveOne is paying its Global Music Rights licensing fees in stock. If they aren’t covered within 90 days, GMR can terminate the license.",
     "summary": "The filing landed eight days after CEO Robert Ellin told investors LiveOne was preparing for \"the biggest launch\" in its history.\nSource",
     "category": "industry-news",
@@ -273,10 +285,10 @@
       "Copyright"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.185Z"
+    "fetchedAt": "2026-11-30T05:03:06.898Z"
   },
   {
-    "id": "news-1795926784185-32",
+    "id": "news-1796014986898-28",
     "title": "ElevenLabs in early talks to raise at $33B valuation – more than six times that of AI music rival Suno (report)",
     "summary": "ElevenLabs’ annual recurring revenue has reportedly hit USD $700 million, up from $600 million in September.\nSource",
     "category": "industry-news",
@@ -289,22 +301,6 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.185Z"
-  },
-  {
-    "id": "news-1795926784184-4",
-    "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-    "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-11-25T20:03:27.000Z",
-    "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-11-29T04:33:04.184Z"
+    "fetchedAt": "2026-11-30T05:03:06.898Z"
   }
 ]
