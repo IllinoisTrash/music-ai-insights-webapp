@@ -1,306 +1,319 @@
 [
   {
-    "id": "news-1796014986899-31",
-    "title": "The Veronicas, Amy Shark and Violent Soho Lead BASSINTHEGRASS 2027 Lineup",
-    "summary": "Australia’s northernmost major festival returns to Darwin’s Mindil Beach for a 24th year, with U.K. house producer Patrick Topping among the international bookings.",
+    "id": "news-1796129897668-34",
+    "title": "Al Jardine Pays Tribute to Late Beach Boys Bandmate Mike Love: ‘So Long, Dear Brother’",
+    "summary": "The last surviving original band member said goodbye to the singer who died on Saturday (Nov. 28) at age 85.",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-11-30T01:59:18.000Z",
-    "url": "https://www.billboard.com/music/concerts/bassinthegrass-2027-lineup-veronicas-amy-shark-violent-soho-1236390715/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.899Z"
-  },
-  {
-    "id": "news-1796014986899-32",
-    "title": "‘Grand Theft Auto VI: The Album’ Becomes First Game Soundtrack to Hit No. 1 on Billboard 200",
-    "summary": "Plus, TOMORROW X TOGETHER debuts at No. 3 while Christmas returns to the top 10.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-11-29T20:35:37.000Z",
-    "url": "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.899Z"
-  },
-  {
-    "id": "news-1796014986899-33",
-    "title": "Harry Styles Fan Hospitalized After Falling From Balcony While Taking Photos at Concert",
-    "summary": "The incident occurred during the pop superstar’s Melbourne show on Nov. 28.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-11-29T18:45:44.000Z",
-    "url": "https://www.billboard.com/music/music-news/harry-styles-fan-hospitalized-balcony-fall-concert-1236390628/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.899Z"
-  },
-  {
-    "id": "news-1796014986899-34",
-    "title": "Take That Score 10th U.K. No. 1 Album With ‘Dreamers’ With Massive Opening Week",
-    "summary": "They're now tied with ABBA, Elton John and Michael Jackson on the all-time list.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-11-29T10:36:11.000Z",
-    "url": "https://www.billboard.com/music/chart-beat/take-that-dreamers-uk-number-one-1236390622/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.899Z"
-  },
-  {
-    "id": "news-1796014986899-35",
-    "title": "Mike Love, Beach Boys Singer & ‘Good Vibrations’ Co-Writer, Dies at 85",
-    "summary": "The sole surviving member of the band's founding Wilson family had been touring with the group just last month before his death.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-11-29T04:36:26.000Z",
-    "url": "https://www.billboard.com/music/pop/mike-love-beach-boys-dead-1236358912/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.899Z"
-  },
-  {
-    "id": "news-1796014986896-0",
-    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-11-28T20:45:00.000Z",
-    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "publishedAt": "2026-12-01T12:42:08.000Z",
+    "url": "https://www.billboard.com/music/pop/al-jardine-tribute-beach-boys-mike-love-so-long-dear-brother-1236391692/",
     "imageUrl": null,
     "tags": [
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.897Z"
+    "fetchedAt": "2026-12-01T12:58:17.668Z"
   },
   {
-    "id": "news-1796014986897-1",
-    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-11-28T17:46:47.000Z",
-    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.897Z"
-  },
-  {
-    "id": "news-1796014986897-2",
-    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-    "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-11-28T14:00:00.000Z",
-    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.897Z"
-  },
-  {
-    "id": "news-1796014986897-10",
-    "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
-    "summary": "Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first among open models on InclusionMed.\nThe post Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token appeared first on MarkTechPost.\n",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-11-28T09:45:33.000Z",
-    "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.897Z"
-  },
-  {
-    "id": "news-1796014986898-23",
-    "title": "Warner Music’s $1B YouTube windfall, Tidal banning AI music… it’s MBW’s Weekly Round-Up",
-    "summary": "The biggest headlines from the past few days...\n\nSource",
+    "id": "news-1796129897667-26",
+    "title": "Copyright lawsuit against Zayn Malik and Sony Music over ‘Better’ dismissed for good, eight months after settlement notice",
+    "summary": "The two sides told the court in March that they had agreed in principle to settle, but didn't file to end the case until last week.\nSource",
     "category": "industry-news",
     "source": "Music Business Worldwide",
     "author": "Unknown",
-    "publishedAt": "2026-11-27T13:07:56.000Z",
-    "url": "https://www.musicbusinessworldwide.com/from-warner-musics-billion-dollar-youtube-windfall-to-coachellas-walmart-lawsuit-its-mbws-weekly-round-up/",
+    "publishedAt": "2026-12-01T12:27:52.000Z",
+    "url": "https://www.musicbusinessworldwide.com/copyright-lawsuit-against-zayn-malik-and-sony-music-over-better-dismissed-for-good-eight-months-after-settlement-notice/",
     "imageUrl": null,
     "tags": [
-      "AI"
+      "AI",
+      "Copyright"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.898Z"
+    "fetchedAt": "2026-12-01T12:58:17.667Z"
   },
   {
-    "id": "news-1796014986898-18",
-    "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-    "summary": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
-    "category": "ai-research",
-    "source": "Wired AI",
+    "id": "news-1796129897668-35",
+    "title": "‘From The Artist-Comes-First, Big-Picture School of Management’: Jon Landau Remembers Paul McGuinness",
+    "summary": "\"We loved the occasional three-hour marathon, rambling on and on about music, the business, and life,\" Landau recounts.",
+    "category": "industry-news",
+    "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-11-27T07:00:00.000Z",
-    "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.898Z"
-  },
-  {
-    "id": "news-1796014986897-11",
-    "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
-    "summary": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in\nThe post nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in appeared first on MarkTechPost.\n",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-11-27T03:43:35.000Z",
-    "url": "https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.897Z"
-  },
-  {
-    "id": "news-1796014986898-12",
-    "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
-    "summary": "Tencent open-sourced DFly2, a speculative decoding drafter for sparse-attention LLMs. Each draft layer reuses the target's KV cache and top-k indexer picks, adding no draft KV memory and lifting 64K serving throughput by up to 81%.\nThe post Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache appeared first on MarkTechPost.\n",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-11-27T03:31:30.000Z",
-    "url": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
+    "publishedAt": "2026-12-01T11:06:36.000Z",
+    "url": "https://www.billboard.com/music/rock/jon-landau-remembers-ex-u2-manager-paul-mcguinness-1236391688/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.898Z"
+    "fetchedAt": "2026-12-01T12:58:17.668Z"
   },
   {
-    "id": "news-1796014986898-13",
-    "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
-    "summary": "Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano. It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2.\nThe post Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano appeared first on MarkTechPost.\n",
-    "category": "tech-innovation",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-11-26T22:06:40.000Z",
-    "url": "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.898Z"
-  },
-  {
-    "id": "news-1796014986897-3",
-    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-11-26T20:03:54.000Z",
-    "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.897Z"
-  },
-  {
-    "id": "news-1796014986898-24",
-    "title": "Vevo dscvr artists to watch 2027: AZ Chike, 54 Ultra, Barry B, FreshMula",
-    "summary": "Introducing four more artists from Vevo's Artists To Watch 2027 roster...\nSource",
+    "id": "news-1796129897668-27",
+    "title": "Merlin strikes licensing deal with ByteDance’s Soda Music in China, two years after TikTok let its Merlin agreement expire",
+    "summary": "The ByteDance-owned app has overtaken NetEase Cloud Music to become China's third-largest music streamer by monthly active users.\nSource",
     "category": "industry-news",
     "source": "Music Business Worldwide",
     "author": "Unknown",
-    "publishedAt": "2026-11-26T11:56:22.000Z",
-    "url": "https://www.musicbusinessworldwide.com/vevo-dscvr-artists-to-watch-2027-az-chike-54-ultra-barry-b-freshmula/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.898Z"
-  },
-  {
-    "id": "news-1796014986898-25",
-    "title": "Matador secures worldwide rights to Belle and Sebastian’s complete catalog, licensing titles from the band and Bella Figura",
-    "summary": "The Beggars Group label first released the Glasgow band's music in the US in 1998.\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-11-26T11:56:09.000Z",
-    "url": "https://www.musicbusinessworldwide.com/matador-secures-worldwide-rights-to-belle-and-sebastians-complete-catalog-licensing-titles-from-the-band-and-bella-figura/",
+    "publishedAt": "2026-12-01T10:32:30.000Z",
+    "url": "https://www.musicbusinessworldwide.com/merlin-strikes-licensing-deal-with-bytedances-soda-music-in-china-two-years-after-tiktok-let-its-merlin-agreement-expire/",
     "imageUrl": null,
     "tags": [
       "Copyright"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.898Z"
+    "fetchedAt": "2026-12-01T12:58:17.668Z"
   },
   {
-    "id": "news-1796014986898-26",
-    "title": "Universal, Warner, and the BPI back charter to tackle barriers keeping people with dementia from accessing music",
-    "summary": "Only 3 in 10 older family caregivers can stream music with the person they care for, according to Music for Dementia.\nSource",
+    "id": "news-1796129897668-36",
+    "title": "New Degree Offers Provides Launchpad For Australia’s Next Gen of Music Professionals",
+    "summary": "From 2027, students can tackle a new three-year course that's said to provide a pathway to the music industry.",
     "category": "industry-news",
-    "source": "Music Business Worldwide",
+    "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-11-26T11:55:27.000Z",
-    "url": "https://www.musicbusinessworldwide.com/universal-warner-and-the-bpi-back-charter-to-tackle-barriers-keeping-people-with-dementia-from-accessing-music/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.898Z"
-  },
-  {
-    "id": "news-1796014986898-27",
-    "title": "LiveOne is paying its Global Music Rights licensing fees in stock. If they aren’t covered within 90 days, GMR can terminate the license.",
-    "summary": "The filing landed eight days after CEO Robert Ellin told investors LiveOne was preparing for \"the biggest launch\" in its history.\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-11-26T11:55:06.000Z",
-    "url": "https://www.musicbusinessworldwide.com/liveone-is-paying-its-global-music-rights-licensing-fees-in-stock-if-they-arent-covered-within-90-days-gmr-can-terminate-the-license/",
-    "imageUrl": null,
-    "tags": [
-      "Copyright"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.898Z"
-  },
-  {
-    "id": "news-1796014986898-28",
-    "title": "ElevenLabs in early talks to raise at $33B valuation – more than six times that of AI music rival Suno (report)",
-    "summary": "ElevenLabs’ annual recurring revenue has reportedly hit USD $700 million, up from $600 million in September.\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-11-26T11:54:45.000Z",
-    "url": "https://www.musicbusinessworldwide.com/elevenlabs-in-early-talks-to-raise-at-33b-valuation-more-than-six-times-that-of-ai-music-rival-suno-report/",
+    "publishedAt": "2026-12-01T08:52:36.000Z",
+    "url": "https://www.billboard.com/pro/new-degree-launchpad-australia-next-generation-music-pros/",
     "imageUrl": null,
     "tags": [
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-11-30T05:03:06.898Z"
+    "fetchedAt": "2026-12-01T12:58:17.668Z"
+  },
+  {
+    "id": "news-1796129897666-0",
+    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+    "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-01T08:30:00.000Z",
+    "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-01T12:58:17.666Z"
+  },
+  {
+    "id": "news-1796129897666-1",
+    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+    "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-01T08:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+    "imageUrl": null,
+    "tags": [
+      "AI",
+      "Startup",
+      "Investment"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-01T12:58:17.666Z"
+  },
+  {
+    "id": "news-1796129897667-14",
+    "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
+    "summary": "DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway. In production, it matched native search accuracy while cutting search cost from $7.90 to $0.110 per 1,000 queries.\nThe post DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway appeared first on MarkTechPost.\n",
+    "category": "ai-research",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-01T07:23:55.000Z",
+    "url": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-01T12:58:17.667Z"
+  },
+  {
+    "id": "news-1796129897667-15",
+    "title": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
+    "summary": "Claude-BugHunter is an open-source skill bundle that gives Claude Code 85 bug bounty and external red-team skills, 16 slash commands, a scope-enforcing engine and a 7-Question validation gate built from disclosed HackerOne reports.\nThe post Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code appeared first on MarkTechPost.\n",
+    "category": "ai-research",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-01T06:15:49.000Z",
+    "url": "https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-01T12:58:17.667Z"
+  },
+  {
+    "id": "news-1796129897668-37",
+    "title": "Olivia Dean Cleans Up on Apple Music’s 2026 Year-End Chart For Australia",
+    "summary": "It’s official: Olivia Dean crushed it in Australia this year. The British pop star takes top spot on Apple Music’s year-end chart for the land down under with “Man I Need,” and scoops three of the top 10.   Dean’s smash hit has logged 21 non-consecutive weeks at No. 1 on the ARIA Singles Chart, […]",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-01T05:20:21.000Z",
+    "url": "https://www.billboard.com/music/chart-beat/olivia-dean-apple-music-2026-year-end-chart-australia-1236391594/",
+    "imageUrl": null,
+    "tags": [
+      "Apple Music"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-01T12:58:17.668Z"
+  },
+  {
+    "id": "news-1796129897666-2",
+    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+    "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-11-30T21:17:40.000Z",
+    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-01T12:58:17.666Z"
+  },
+  {
+    "id": "news-1796129897668-28",
+    "title": "Spotify has banked over $230M from selling shares in DistroKid – after offloading another $69M-worth in Q3",
+    "summary": "The skinny: Spotify sold part of its remaining stake in DistroKid for EUR €60 million (approx. USD $69 million) in the third calendar quarter of 2026.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-11-30T17:17:07.000Z",
+    "url": "https://www.musicbusinessworldwide.com/spotify-has-banked-over-230m-from-selling-shares-in-distrokid-after-offloading-another-69m-worth-in-q3/",
+    "imageUrl": null,
+    "tags": [
+      "Spotify",
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-01T12:58:17.668Z"
+  },
+  {
+    "id": "news-1796129897667-3",
+    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+    "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-11-30T17:00:00.000Z",
+    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-01T12:58:17.667Z"
+  },
+  {
+    "id": "news-1796129897667-4",
+    "title": "Google backtracks on controversial AI training policy",
+    "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-11-30T16:44:41.000Z",
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-01T12:58:17.667Z"
+  },
+  {
+    "id": "news-1796129897667-5",
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-11-30T15:59:45.000Z",
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-01T12:58:17.667Z"
+  },
+  {
+    "id": "news-1796129897668-29",
+    "title": "AEG Presents appoints B:Music’s Chris Proctor as Programming Director for four UK venues, including British Airways ARC",
+    "summary": "Proctor, who spent 18 years at the Birmingham music charity, will report to Lucy Noble, AEG Presents' SVP, UK Venues, from December 7.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-11-30T15:55:08.000Z",
+    "url": "https://www.musicbusinessworldwide.com/proctor-who-spent-18-years-at-the-birmingham-music-charity-will-report-to-lucy-noble-aeg-presents-svp-uk-venues-from-december-7/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-01T12:58:17.668Z"
+  },
+  {
+    "id": "news-1796129897668-30",
+    "title": "From Roblox royalties to a GTA VI buyout offer: Inside the music industry’s fight to fix gaming’s broken licensing model",
+    "summary": "PRS's push for recurring royalties gains ground as GTA VI's record launch puts one-off payments back in the spotlight.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-11-30T15:54:41.000Z",
+    "url": "https://www.musicbusinessworldwide.com/from-roblox-royalties-to-a-gta-vi-buyout-offer-inside-the-music-industrys-fight-to-fix-gamings-broken-licensing-model/",
+    "imageUrl": null,
+    "tags": [
+      "AI",
+      "Copyright"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-01T12:58:17.668Z"
+  },
+  {
+    "id": "news-1796129897668-31",
+    "title": "Bandai Namco and CJ ENM team up to create a virtual K-pop boy band via Mnet survival show",
+    "summary": "A global audition for the 2028 show opened on Mnet Plus on Friday, with applications closing in February 2027.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-11-30T15:53:38.000Z",
+    "url": "https://www.musicbusinessworldwide.com/bandai-namco-and-cj-enm-team-up-to-create-a-virtual-k-pop-boy-band-via-mnet-survival-show/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-01T12:58:17.668Z"
+  },
+  {
+    "id": "news-1796129897668-32",
+    "title": "Beach Boys co-founder Mike Love dies aged 85; UMPG, Al Jardine, and John Stamos pay tribute",
+    "summary": "The singer co-wrote some of the band's biggest hits and played his final show at Nashville's Ryman Auditorium in October\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-11-30T15:51:36.000Z",
+    "url": "https://www.musicbusinessworldwide.com/beach-boys-co-founder-mike-love-dies-aged-85-umpg-al-jardine-and-john-stamos-pay-tribute/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-01T12:58:17.668Z"
+  },
+  {
+    "id": "news-1796129897668-33",
+    "title": "GTA VI album becomes the first video game soundtrack to top the Billboard 200 – with 57,000 vinyl sales in week one",
+    "summary": "The Atlantic Records and Rockstar Games release earned 165,000 equivalent album units in the US in the week ending November 26, according to Luminate.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-11-30T15:51:21.000Z",
+    "url": "https://www.musicbusinessworldwide.com/gta-vi-album-becomes-the-first-video-game-soundtrack-to-top-the-billboard-200-with-57000-vinyl-sales-in-week-one/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-01T12:58:17.668Z"
   }
 ]
