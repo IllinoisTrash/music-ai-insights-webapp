@@ -1,36 +1,125 @@
 [
   {
-    "id": "news-1796337998131-33",
-    "title": "A New Yardstick for K-Pop Success: Billboard Korea Global K-Songs Chart Turns 1",
-    "summary": "Launched on Dec. 3 last year, the Billboard Korea Global K-Songs chart marks its first anniversary today.",
-    "category": "industry-news",
-    "source": "Billboard",
+    "id": "news-1796385597698-16",
+    "title": "AI Kids Toys Are Close to Extinction This Christmas",
+    "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+    "category": "tech-innovation",
+    "source": "Wired AI",
     "author": "Unknown",
-    "publishedAt": "2026-12-03T22:45:15.000Z",
-    "url": "https://www.billboard.com/music/chart-beat/billboard-korea-global-k-songs-chart-first-anniversary-1236378187/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.131Z"
-  },
-  {
-    "id": "news-1796337998131-34",
-    "title": "Cardi B Hit With $10M Lawsuit Over Canceled Jamaica Concert — After She Dared Them to Sue",
-    "summary": "A new lawsuit claims that the superstar has refused to return $2.5 million after bailing on the festival, a claim she has already strongly denied.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-03T22:43:43.000Z",
-    "url": "https://www.billboard.com/pro/cardi-b-lawsuit-canceled-bzr-wknd-jamaica-concert/",
+    "publishedAt": "2026-12-04T11:00:00.000Z",
+    "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
     "imageUrl": null,
     "tags": [
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.131Z"
+    "fetchedAt": "2026-12-04T11:59:57.698Z"
   },
   {
-    "id": "news-1796337998130-0",
+    "id": "news-1796385597698-17",
+    "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+    "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+    "category": "ai-research",
+    "source": "Wired AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-04T10:30:00.000Z",
+    "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+    "imageUrl": null,
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-04T11:59:57.698Z"
+  },
+  {
+    "id": "news-1796385597698-13",
+    "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+    "summary": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops.\nThe post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost.\n",
+    "category": "ai-research",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-04T08:17:08.000Z",
+    "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-04T11:59:57.698Z"
+  },
+  {
+    "id": "news-1796385597698-31",
+    "title": "Drake Is Coming to ‘Fortnite’: Rapper Announces Video Game Concert",
+    "summary": "Drizzy joins a decorated list of rappers to collaborate with Fortnite, including Snoop Dogg, Lil Wayne, Eminem and Travis Scott. ",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-04T06:27:55.000Z",
+    "url": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-1236394744/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-04T11:59:57.698Z"
+  },
+  {
+    "id": "news-1796385597698-32",
+    "title": "Don Toliver Continues Banner Year With New ‘NITROUS’ Album: Stream It Now",
+    "summary": "The Houston hip-hop star is back for round two.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-04T06:11:35.000Z",
+    "url": "https://www.billboard.com/music/rb-hip-hop/don-toliver-drops-new-nitrous-album-stream-it-now-octane-1236394508/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-04T11:59:57.698Z"
+  },
+  {
+    "id": "news-1796385597698-33",
+    "title": "Slayyyter, Don Toliver, LISA & More: New Music Friday Guide",
+    "summary": "Check out the must-hear releases of the week.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-04T05:50:01.000Z",
+    "url": "https://www.billboard.com/music/music-news/slayyyter-don-toliver-lisa-new-music-friday-guide-1236394031/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-04T11:59:57.698Z"
+  },
+  {
+    "id": "news-1796385597698-34",
+    "title": "Slayyyter’s ‘Wor$t Man in America’: All 9 Tracks Ranked",
+    "summary": "Billboard takes a look at the new \"brother album\" to Slayyyter's 2026 breakout set 'Wor$t Girl in America.' ",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-04T05:00:00.000Z",
+    "url": "https://www.billboard.com/lists/slayyyter-wort-man-in-america-best-songs-ranked/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-04T11:59:57.698Z"
+  },
+  {
+    "id": "news-1796385597698-35",
+    "title": "Slayyyter Suits Up for ‘Wor$t Man in America’: Stream It Now",
+    "summary": "The LP serves as a \"brother album\" to the star's breakthrough album Wor$t Girl in America.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-04T04:21:27.000Z",
+    "url": "https://www.billboard.com/music/music-news/slayyyter-wort-man-in-america-is-here-listen-1236394511/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-04T11:59:57.698Z"
+  },
+  {
+    "id": "news-1796385597697-0",
     "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
     "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
     "category": "ai-research",
@@ -44,24 +133,10 @@
       "Startup"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.130Z"
+    "fetchedAt": "2026-12-04T11:59:57.697Z"
   },
   {
-    "id": "news-1796337998132-35",
-    "title": "Can Drake Save His Lawsuit Over Kendrick Lamar’s ‘Not Like Us’? His Lawyers Are About to Try",
-    "summary": "Drake and Universal Music are headed to court for a pivotal hearing in their legal war over Lamar’s epic diss track. Here’s everything you need to know.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-03T20:44:20.000Z",
-    "url": "https://www.billboard.com/pro/drake-lawsuit-kendrick-lamar-not-like-us-court-explainer/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.132Z"
-  },
-  {
-    "id": "news-1796337998131-25",
+    "id": "news-1796385597698-23",
     "title": "Too Lost acquires catalog of Dubai-based electronic label GoodBrother",
     "summary": "The deal also starts a long-term strategic partnership, and the label behind more than 50 artist brands will continue to operate independently.\nSource",
     "category": "industry-news",
@@ -75,26 +150,24 @@
       "Partnership"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.131Z"
+    "fetchedAt": "2026-12-04T11:59:57.698Z"
   },
   {
-    "id": "news-1796337998131-26",
+    "id": "news-1796385597698-24",
     "title": "Roblox partners with Epidemic Sound to bring royalty-free music to games and on-platform creator content",
-    "summary": "Roblox has partnered with Stockholm-based music licensing company Epidemic Sound to add Epidemic’s catalog of royalty-free music to its gaming platform. Under the deal, game creators will be able to use Epidemic Sound‘s tracks via Roblox’s Creator Store. Players and video creators will also be able to add the music to gameplay clips they share … Continued\nSource",
+    "summary": "Game creators will be able to use Epidemic Sound's tracks via Roblox's Creator Store.\nSource",
     "category": "industry-news",
     "source": "Music Business Worldwide",
     "author": "Unknown",
     "publishedAt": "2026-12-03T20:19:56.000Z",
     "url": "https://www.musicbusinessworldwide.com/roblox-partners-with-epidemic-sound-to-bring-royalty-free-music-to-games-and-on-platform-creator-content/",
     "imageUrl": null,
-    "tags": [
-      "Copyright"
-    ],
+    "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.131Z"
+    "fetchedAt": "2026-12-04T11:59:57.698Z"
   },
   {
-    "id": "news-1796337998130-1",
+    "id": "news-1796385597697-1",
     "title": "The most important indicator in AI hasn’t turned red yet",
     "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia. ",
     "category": "ai-research",
@@ -107,42 +180,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.130Z"
+    "fetchedAt": "2026-12-04T11:59:57.697Z"
   },
   {
-    "id": "news-1796337998132-36",
-    "title": "Billboard Japan Announces 2026 Year-End Charts, Kenshi Yonezu, BTS, Mrs. GREEN APPLE and More Claim No. 1",
-    "summary": "Song of the Year on the Billboard Japan Hot 100 is Kenshi Yonezu's \"IRIS OUT,\" while Album of the Year on Billboard Japan's Hot Albums chart is BTS' ARIRANG. ",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-03T19:21:12.000Z",
-    "url": "https://www.billboard.com/music/chart-beat/japan-2026-year-end-charts-kenshi-yonezu-bts-mrs-green-apple-1236394193/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.132Z"
-  },
-  {
-    "id": "news-1796337998132-37",
-    "title": "Alvin Ailey’s New Luther Vandross Ballet Celebrates the ‘Power of Love’ — And Black American Art",
-    "summary": "Choreographer Jamar Roberts and producers Reginald Hudlin, Marcus Miller and Ron Gillyard take Billboard behind the scenes of the new dance production.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-03T19:15:03.000Z",
-    "url": "https://www.billboard.com/music/features/alvin-ailey-luther-vandross-ballet-celebrates-power-of-love-1236394115/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.132Z"
-  },
-  {
-    "id": "news-1796337998130-2",
+    "id": "news-1796385597697-2",
     "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
     "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
     "category": "ai-research",
@@ -155,10 +196,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.130Z"
+    "fetchedAt": "2026-12-04T11:59:57.697Z"
   },
   {
-    "id": "news-1796337998131-27",
+    "id": "news-1796385597698-25",
     "title": "Influur launches Pulse 2.0, an AI agent that runs music creator campaigns from a one-sentence brief",
     "summary": "Influur raised a $10 million Series A in November 2024, led by Point72 Ventures and HTwenty Capital.\nSource",
     "category": "industry-news",
@@ -171,10 +212,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.131Z"
+    "fetchedAt": "2026-12-04T11:59:57.698Z"
   },
   {
-    "id": "news-1796337998130-3",
+    "id": "news-1796385597697-3",
     "title": "Dew’s new web browser is an Arc alternative with AI agents",
     "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
     "category": "ai-research",
@@ -187,10 +228,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.130Z"
+    "fetchedAt": "2026-12-04T11:59:57.697Z"
   },
   {
-    "id": "news-1796337998131-28",
+    "id": "news-1796385597698-26",
     "title": "Tunji Balogun to join Warner Records as President, Urban Music",
     "summary": "Keep Cool, the label Balogun co-founded, will join Warner Records\nSource",
     "category": "industry-news",
@@ -201,10 +242,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.131Z"
+    "fetchedAt": "2026-12-04T11:59:57.698Z"
   },
   {
-    "id": "news-1796337998131-29",
+    "id": "news-1796385597698-27",
     "title": "Federica Tremolada named President of Sony Music Italy, as Andrea Rosi retires after 16 years",
     "summary": "Tremolada was YouTube's first employee in Italy. She starts at Sony Music on January 1, 2027.\nSource",
     "category": "industry-news",
@@ -215,10 +256,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.131Z"
+    "fetchedAt": "2026-12-04T11:59:57.698Z"
   },
   {
-    "id": "news-1796337998131-30",
+    "id": "news-1796385597698-28",
     "title": "CD Baby relaunches distribution platform under Virgin Music Group – with ‘renewed focus on human artistry’",
     "summary": "CD Baby says its distribution, trends, and analytics are now supported by FUGA\nSource",
     "category": "industry-news",
@@ -229,10 +270,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.131Z"
+    "fetchedAt": "2026-12-04T11:59:57.698Z"
   },
   {
-    "id": "news-1796337998130-4",
+    "id": "news-1796385597697-4",
     "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
     "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
     "category": "ai-research",
@@ -246,10 +287,10 @@
       "Startup"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.130Z"
+    "fetchedAt": "2026-12-04T11:59:57.697Z"
   },
   {
-    "id": "news-1796337998131-18",
+    "id": "news-1796385597698-18",
     "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
     "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
     "category": "tech-innovation",
@@ -263,55 +304,6 @@
       "Startup"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.131Z"
-  },
-  {
-    "id": "news-1796337998131-31",
-    "title": "PRS for Music joins Koda’s copyright lawsuit against Suno in Denmark, citing songs by a-ha, Coldplay, Oasis and Wham!",
-    "summary": "Suno's legal fight in Denmark widens as the UK's PRS joins Koda's lawsuit\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-03T12:33:20.000Z",
-    "url": "https://www.musicbusinessworldwide.com/prs-joins-kodas-copyright-lawsuit-against-suno-in-denmark-citing-music-by-a-ha-coldplay-oasis-and-wham/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Copyright"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.131Z"
-  },
-  {
-    "id": "news-1796337998130-5",
-    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-03T02:10:36.000Z",
-    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.130Z"
-  },
-  {
-    "id": "news-1796337998131-19",
-    "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-    "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
-    "category": "tech-innovation",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-03T00:00:00.000Z",
-    "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-03T22:46:38.131Z"
+    "fetchedAt": "2026-12-04T11:59:57.698Z"
   }
 ]
