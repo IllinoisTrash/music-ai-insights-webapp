@@ -1,6 +1,203 @@
 [
   {
-    "id": "news-1796385597698-16",
+    "id": "news-1796447337193-29",
+    "title": "How Producer Alenoise Is Bridging J-Pop and Latin Music: Unbound Japan Interview",
+    "summary": "This installment of Unbound Japan features Alenoise, a Colombian producer and songwriter based in Tokyo.",
+    "category": "ai-research",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-05T01:56:47.000Z",
+    "url": "https://www.billboard.com/music/music-news/alenoise-interview-bridging-j-pop-latin-music-unbound-japan-1236396171/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-05T05:08:57.193Z"
+  },
+  {
+    "id": "news-1796447337193-30",
+    "title": "In Canada: Billboard Canada Women in Music & 40 Under 40 Celebrations Draw Major Industry Players",
+    "summary": "Also this week: A Finneas cover leads to a big streaming surge for Feist's \"My Moon My Man.\" ",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-05T01:08:58.000Z",
+    "url": "https://www.billboard.com/pro/billboard-canada-women-in-music-40-under-40-event-recaps/",
+    "imageUrl": null,
+    "tags": [
+      "Streaming"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-05T05:08:57.193Z"
+  },
+  {
+    "id": "news-1796447337193-31",
+    "title": "Billie Holiday and Anuel AA Pardoned by President Trump",
+    "summary": "The two artists were included on a list of more than 60 clemency grants issued by the president this week.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-05T00:20:40.000Z",
+    "url": "https://www.billboard.com/pro/billie-holiday-anuel-aa-pardoned-president-donald-trump/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-05T05:08:57.194Z"
+  },
+  {
+    "id": "news-1796447337194-32",
+    "title": "Watch Carly Rae Jepsen Play the ‘Grand Theft Auto VI’ Mission That Has ‘Run Away With Me’ Blowing Up: ‘A New Life for a Song I Love So Dearly’",
+    "summary": "Could the 2015 cult-classic debut on next week's Billboard Hot 100? ",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-05T00:19:01.000Z",
+    "url": "https://www.billboard.com/music/pop/carly-rae-jepsen-grand-theft-auto-vi-run-away-with-me-1236396075/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-05T05:08:57.194Z"
+  },
+  {
+    "id": "news-1796447337194-33",
+    "title": "DistroKid Says UMG’s AI Slop Lawsuit Is Just a Play to ‘Hobble’ Its ‘Superior Value Proposition’",
+    "summary": "The world's largest DIY music distributor is asking to dismiss the case as legally baseless.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-04T23:57:15.000Z",
+    "url": "https://www.billboard.com/pro/distrokid-fights-universal-music-ai-slop-lawsuit/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-05T05:08:57.194Z"
+  },
+  {
+    "id": "news-1796447337194-34",
+    "title": "YouTube Demonetizes AI Music, Launches Detection System for AI Deepfakes of Voices",
+    "summary": "In a new interview, YouTube's Waleed Diab explains the company's new push to regulate harmful uses of AI on its platform.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-04T23:47:09.000Z",
+    "url": "https://www.billboard.com/pro/youtube-demonetizes-ai-music-track-ai-deepfakes/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-05T05:08:57.194Z"
+  },
+  {
+    "id": "news-1796447337194-35",
+    "title": "Wilco Live at Chicago Theatre 2026: Here’s Where to Watch the Winterlude Residency Live Online",
+    "summary": "The rock band is set to play two concerts live at Chicago Theatre — livestream shows at home. ",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-04T23:00:00.000Z",
+    "url": "https://www.billboard.com/culture/product-recommendations/wilco-chicago-theatre-concerts-nugs-livestream-watch-online-1236393791/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-05T05:08:57.194Z"
+  },
+  {
+    "id": "news-1796447337194-36",
+    "title": "Your Favorite Music Fan’s Holiday Gift Guide, From Morning to Night",
+    "summary": "Some beautiful gifts that your loved one can use from morning to nigh",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-04T22:44:30.000Z",
+    "url": "https://www.billboard.com/culture/brand-studio/your-favorite-music-fans-holiday-gift-guide-2-2-1236396038/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-05T05:08:57.194Z"
+  },
+  {
+    "id": "news-1796447337191-0",
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints. ",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-04T21:02:42.000Z",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "imageUrl": null,
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-05T05:08:57.192Z"
+  },
+  {
+    "id": "news-1796447337193-10",
+    "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+    "summary": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January.\nThe post Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model appeared first on MarkTechPost.\n",
+    "category": "tech-innovation",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-04T16:37:31.000Z",
+    "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-05T05:08:57.193Z"
+  },
+  {
+    "id": "news-1796447337193-21",
+    "title": "Vevo dscvr artists to watch 2027: Mollie Elizabeth, F3miii, Dexter and the Moonrocks, Asha Banks",
+    "summary": "Four more tips for the toppermost of the poppermost from Vevo's annual Artists To Watch list...\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-04T16:23:26.000Z",
+    "url": "https://www.musicbusinessworldwide.com/vevo-dscvr-artists-to-watch-2027-mollie-elizabeth-f3miii-dexter-and-the-moonrocks-asha-banks/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-05T05:08:57.193Z"
+  },
+  {
+    "id": "news-1796447337193-22",
+    "title": "From Spotify’s $230m DistroKid windfall to Suno’s Danish courtroom battle… it’s MBW’s Weekly Round-Up",
+    "summary": "The biggest headlines from the past few days...\n\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-04T13:54:37.000Z",
+    "url": "https://www.musicbusinessworldwide.com/from-spotifys-230m-distrokid-windfall-to-sunos-danish-courtroom-battle-its-mbws-weekly-round-up/",
+    "imageUrl": null,
+    "tags": [
+      "Spotify"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-05T05:08:57.193Z"
+  },
+  {
+    "id": "news-1796447337192-1",
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-04T13:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-05T05:08:57.192Z"
+  },
+  {
+    "id": "news-1796447337193-14",
     "title": "AI Kids Toys Are Close to Extinction This Christmas",
     "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
     "category": "tech-innovation",
@@ -13,10 +210,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.698Z"
+    "fetchedAt": "2026-12-05T05:08:57.193Z"
   },
   {
-    "id": "news-1796385597698-17",
+    "id": "news-1796447337193-15",
     "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
     "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
     "category": "ai-research",
@@ -30,10 +227,10 @@
       "Research"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.698Z"
+    "fetchedAt": "2026-12-05T05:08:57.193Z"
   },
   {
-    "id": "news-1796385597698-13",
+    "id": "news-1796447337193-11",
     "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
     "summary": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops.\nThe post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -46,80 +243,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.698Z"
+    "fetchedAt": "2026-12-05T05:08:57.193Z"
   },
   {
-    "id": "news-1796385597698-31",
-    "title": "Drake Is Coming to ‘Fortnite’: Rapper Announces Video Game Concert",
-    "summary": "Drizzy joins a decorated list of rappers to collaborate with Fortnite, including Snoop Dogg, Lil Wayne, Eminem and Travis Scott. ",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-04T06:27:55.000Z",
-    "url": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-1236394744/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.698Z"
-  },
-  {
-    "id": "news-1796385597698-32",
-    "title": "Don Toliver Continues Banner Year With New ‘NITROUS’ Album: Stream It Now",
-    "summary": "The Houston hip-hop star is back for round two.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-04T06:11:35.000Z",
-    "url": "https://www.billboard.com/music/rb-hip-hop/don-toliver-drops-new-nitrous-album-stream-it-now-octane-1236394508/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.698Z"
-  },
-  {
-    "id": "news-1796385597698-33",
-    "title": "Slayyyter, Don Toliver, LISA & More: New Music Friday Guide",
-    "summary": "Check out the must-hear releases of the week.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-04T05:50:01.000Z",
-    "url": "https://www.billboard.com/music/music-news/slayyyter-don-toliver-lisa-new-music-friday-guide-1236394031/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.698Z"
-  },
-  {
-    "id": "news-1796385597698-34",
-    "title": "Slayyyter’s ‘Wor$t Man in America’: All 9 Tracks Ranked",
-    "summary": "Billboard takes a look at the new \"brother album\" to Slayyyter's 2026 breakout set 'Wor$t Girl in America.' ",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-04T05:00:00.000Z",
-    "url": "https://www.billboard.com/lists/slayyyter-wort-man-in-america-best-songs-ranked/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.698Z"
-  },
-  {
-    "id": "news-1796385597698-35",
-    "title": "Slayyyter Suits Up for ‘Wor$t Man in America’: Stream It Now",
-    "summary": "The LP serves as a \"brother album\" to the star's breakthrough album Wor$t Girl in America.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-04T04:21:27.000Z",
-    "url": "https://www.billboard.com/music/music-news/slayyyter-wort-man-in-america-is-here-listen-1236394511/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.698Z"
-  },
-  {
-    "id": "news-1796385597697-0",
+    "id": "news-1796447337192-2",
     "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
     "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
     "category": "ai-research",
@@ -133,10 +260,10 @@
       "Startup"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.697Z"
+    "fetchedAt": "2026-12-05T05:08:57.192Z"
   },
   {
-    "id": "news-1796385597698-23",
+    "id": "news-1796447337193-23",
     "title": "Too Lost acquires catalog of Dubai-based electronic label GoodBrother",
     "summary": "The deal also starts a long-term strategic partnership, and the label behind more than 50 artist brands will continue to operate independently.\nSource",
     "category": "industry-news",
@@ -150,10 +277,10 @@
       "Partnership"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.698Z"
+    "fetchedAt": "2026-12-05T05:08:57.193Z"
   },
   {
-    "id": "news-1796385597698-24",
+    "id": "news-1796447337193-24",
     "title": "Roblox partners with Epidemic Sound to bring royalty-free music to games and on-platform creator content",
     "summary": "Game creators will be able to use Epidemic Sound's tracks via Roblox's Creator Store.\nSource",
     "category": "industry-news",
@@ -164,10 +291,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.698Z"
+    "fetchedAt": "2026-12-05T05:08:57.193Z"
   },
   {
-    "id": "news-1796385597697-1",
+    "id": "news-1796447337192-3",
     "title": "The most important indicator in AI hasn’t turned red yet",
     "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia. ",
     "category": "ai-research",
@@ -180,130 +307,6 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.697Z"
-  },
-  {
-    "id": "news-1796385597697-2",
-    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-03T16:40:08.000Z",
-    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.697Z"
-  },
-  {
-    "id": "news-1796385597698-25",
-    "title": "Influur launches Pulse 2.0, an AI agent that runs music creator campaigns from a one-sentence brief",
-    "summary": "Influur raised a $10 million Series A in November 2024, led by Point72 Ventures and HTwenty Capital.\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-03T16:23:29.000Z",
-    "url": "https://www.musicbusinessworldwide.com/influur-launches-pulse-2-0-an-ai-agent-that-runs-music-creator-campaigns-from-a-one-sentence-brief/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.698Z"
-  },
-  {
-    "id": "news-1796385597697-3",
-    "title": "Dew’s new web browser is an Arc alternative with AI agents",
-    "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-03T15:17:42.000Z",
-    "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.697Z"
-  },
-  {
-    "id": "news-1796385597698-26",
-    "title": "Tunji Balogun to join Warner Records as President, Urban Music",
-    "summary": "Keep Cool, the label Balogun co-founded, will join Warner Records\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-03T14:55:08.000Z",
-    "url": "https://www.musicbusinessworldwide.com/tunji-balogun-to-join-warner-records-as-president-urban-music/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.698Z"
-  },
-  {
-    "id": "news-1796385597698-27",
-    "title": "Federica Tremolada named President of Sony Music Italy, as Andrea Rosi retires after 16 years",
-    "summary": "Tremolada was YouTube's first employee in Italy. She starts at Sony Music on January 1, 2027.\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-03T14:45:16.000Z",
-    "url": "https://www.musicbusinessworldwide.com/federica-tremolada-named-president-of-sony-music-italy-as-andrea-rosi-retires-after-16-years/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.698Z"
-  },
-  {
-    "id": "news-1796385597698-28",
-    "title": "CD Baby relaunches distribution platform under Virgin Music Group – with ‘renewed focus on human artistry’",
-    "summary": "CD Baby says its distribution, trends, and analytics are now supported by FUGA\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-03T14:30:50.000Z",
-    "url": "https://www.musicbusinessworldwide.com/virgin-music-groups-cd-baby-relaunches-distribution-platform-with-renewed-focus-on-human-artistry/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.698Z"
-  },
-  {
-    "id": "news-1796385597697-4",
-    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-    "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-03T14:20:33.000Z",
-    "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Startup"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.697Z"
-  },
-  {
-    "id": "news-1796385597698-18",
-    "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-    "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-    "category": "tech-innovation",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-03T14:00:00.000Z",
-    "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Startup"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-04T11:59:57.698Z"
+    "fetchedAt": "2026-12-05T05:08:57.192Z"
   }
 ]
