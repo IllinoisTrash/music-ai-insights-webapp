@@ -1,124 +1,101 @@
 [
   {
-    "id": "news-1796447337193-29",
-    "title": "How Producer Alenoise Is Bridging J-Pop and Latin Music: Unbound Japan Interview",
-    "summary": "This installment of Unbound Japan features Alenoise, a Colombian producer and songwriter based in Tokyo.",
+    "id": "news-1796532530728-27",
+    "title": "Jennifer Hudson Meets the Pope, Headlines Vatican Concert With Aretha Franklin Classics",
+    "summary": "Pope Leo XIV said he was happy to welcome a fellow Chicagoan to the Vatican.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-05T23:08:51.000Z",
+    "url": "https://www.billboard.com/music/music-news/jennifer-hudson-pope-leo-xiv-vatican-concert-1236396287/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-06T04:48:50.728Z"
+  },
+  {
+    "id": "news-1796532530728-28",
+    "title": "Inside Drake’s Epic ‘Fortnite’ Concert: Captain X Reveal, Hit-Filled Setlist & More",
+    "summary": "The rap superstar brought “God’s Plan,” “Hotline Bling” and other hits to the game’s Chapter 7 finale.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-05T21:34:00.000Z",
+    "url": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-06T04:48:50.728Z"
+  },
+  {
+    "id": "news-1796532530727-0",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
     "category": "ai-research",
-    "source": "Billboard",
+    "source": "TechCrunch AI",
     "author": "Unknown",
-    "publishedAt": "2026-12-05T01:56:47.000Z",
-    "url": "https://www.billboard.com/music/music-news/alenoise-interview-bridging-j-pop-latin-music-unbound-japan-1236396171/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.193Z"
-  },
-  {
-    "id": "news-1796447337193-30",
-    "title": "In Canada: Billboard Canada Women in Music & 40 Under 40 Celebrations Draw Major Industry Players",
-    "summary": "Also this week: A Finneas cover leads to a big streaming surge for Feist's \"My Moon My Man.\" ",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-05T01:08:58.000Z",
-    "url": "https://www.billboard.com/pro/billboard-canada-women-in-music-40-under-40-event-recaps/",
+    "publishedAt": "2026-12-05T20:22:40.000Z",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
     "imageUrl": null,
     "tags": [
-      "Streaming"
+      "AI",
+      "Research"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.193Z"
+    "fetchedAt": "2026-12-06T04:48:50.727Z"
   },
   {
-    "id": "news-1796447337193-31",
-    "title": "Billie Holiday and Anuel AA Pardoned by President Trump",
-    "summary": "The two artists were included on a list of more than 60 clemency grants issued by the president this week.",
-    "category": "industry-news",
-    "source": "Billboard",
+    "id": "news-1796532530728-8",
+    "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+    "summary": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs.\nThe post Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework appeared first on MarkTechPost.\n",
+    "category": "ai-research",
+    "source": "MarkTechPost",
     "author": "Unknown",
-    "publishedAt": "2026-12-05T00:20:40.000Z",
-    "url": "https://www.billboard.com/pro/billie-holiday-anuel-aa-pardoned-president-donald-trump/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.194Z"
-  },
-  {
-    "id": "news-1796447337194-32",
-    "title": "Watch Carly Rae Jepsen Play the ‘Grand Theft Auto VI’ Mission That Has ‘Run Away With Me’ Blowing Up: ‘A New Life for a Song I Love So Dearly’",
-    "summary": "Could the 2015 cult-classic debut on next week's Billboard Hot 100? ",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-05T00:19:01.000Z",
-    "url": "https://www.billboard.com/music/pop/carly-rae-jepsen-grand-theft-auto-vi-run-away-with-me-1236396075/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.194Z"
-  },
-  {
-    "id": "news-1796447337194-33",
-    "title": "DistroKid Says UMG’s AI Slop Lawsuit Is Just a Play to ‘Hobble’ Its ‘Superior Value Proposition’",
-    "summary": "The world's largest DIY music distributor is asking to dismiss the case as legally baseless.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-04T23:57:15.000Z",
-    "url": "https://www.billboard.com/pro/distrokid-fights-universal-music-ai-slop-lawsuit/",
+    "publishedAt": "2026-12-05T15:18:20.000Z",
+    "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
     "imageUrl": null,
     "tags": [
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.194Z"
+    "fetchedAt": "2026-12-06T04:48:50.728Z"
   },
   {
-    "id": "news-1796447337194-34",
-    "title": "YouTube Demonetizes AI Music, Launches Detection System for AI Deepfakes of Voices",
-    "summary": "In a new interview, YouTube's Waleed Diab explains the company's new push to regulate harmful uses of AI on its platform.",
+    "id": "news-1796532530728-19",
+    "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts – and launching a tool to detect AI clones of artists’ singing voices",
+    "summary": "\"When fans pay for a music subscription on YouTube, that money should benefit the people who make the music,\" says Google giant\nSource",
     "category": "industry-news",
-    "source": "Billboard",
+    "source": "Music Business Worldwide",
     "author": "Unknown",
-    "publishedAt": "2026-12-04T23:47:09.000Z",
-    "url": "https://www.billboard.com/pro/youtube-demonetizes-ai-music-track-ai-deepfakes/",
+    "publishedAt": "2026-12-05T08:20:10.000Z",
+    "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
     "imageUrl": null,
     "tags": [
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.194Z"
+    "fetchedAt": "2026-12-06T04:48:50.728Z"
   },
   {
-    "id": "news-1796447337194-35",
-    "title": "Wilco Live at Chicago Theatre 2026: Here’s Where to Watch the Winterlude Residency Live Online",
-    "summary": "The rock band is set to play two concerts live at Chicago Theatre — livestream shows at home. ",
+    "id": "news-1796532530728-29",
+    "title": "Gracie Abrams Credits Taylor Swift for ‘Surprise Song’ Idea",
+    "summary": "The singer-songwriter played fan favorite “21” as her first surprise song of the tour in Denver.",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-04T23:00:00.000Z",
-    "url": "https://www.billboard.com/culture/product-recommendations/wilco-chicago-theatre-concerts-nugs-livestream-watch-online-1236393791/",
+    "publishedAt": "2026-12-05T06:31:14.000Z",
+    "url": "https://www.billboard.com/music/pop/gracie-abrams-taylor-swift-surprise-song-look-at-my-life-tour-1236396189/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.194Z"
+    "fetchedAt": "2026-12-06T04:48:50.728Z"
   },
   {
-    "id": "news-1796447337194-36",
-    "title": "Your Favorite Music Fan’s Holiday Gift Guide, From Morning to Night",
-    "summary": "Some beautiful gifts that your loved one can use from morning to nigh",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-04T22:44:30.000Z",
-    "url": "https://www.billboard.com/culture/brand-studio/your-favorite-music-fans-holiday-gift-guide-2-2-1236396038/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.194Z"
-  },
-  {
-    "id": "news-1796447337191-0",
+    "id": "news-1796532530727-1",
     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
     "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints. ",
     "category": "ai-research",
@@ -132,10 +109,10 @@
       "Research"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.192Z"
+    "fetchedAt": "2026-12-06T04:48:50.727Z"
   },
   {
-    "id": "news-1796447337193-10",
+    "id": "news-1796532530728-9",
     "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
     "summary": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January.\nThe post Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model appeared first on MarkTechPost.\n",
     "category": "tech-innovation",
@@ -148,10 +125,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.193Z"
+    "fetchedAt": "2026-12-06T04:48:50.728Z"
   },
   {
-    "id": "news-1796447337193-21",
+    "id": "news-1796532530728-20",
     "title": "Vevo dscvr artists to watch 2027: Mollie Elizabeth, F3miii, Dexter and the Moonrocks, Asha Banks",
     "summary": "Four more tips for the toppermost of the poppermost from Vevo's annual Artists To Watch list...\nSource",
     "category": "industry-news",
@@ -162,10 +139,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.193Z"
+    "fetchedAt": "2026-12-06T04:48:50.728Z"
   },
   {
-    "id": "news-1796447337193-22",
+    "id": "news-1796532530728-21",
     "title": "From Spotify’s $230m DistroKid windfall to Suno’s Danish courtroom battle… it’s MBW’s Weekly Round-Up",
     "summary": "The biggest headlines from the past few days...\n\nSource",
     "category": "industry-news",
@@ -178,10 +155,10 @@
       "Spotify"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.193Z"
+    "fetchedAt": "2026-12-06T04:48:50.728Z"
   },
   {
-    "id": "news-1796447337192-1",
+    "id": "news-1796532530727-2",
     "title": "The biggest obstacle to runaway AI is paying for compute",
     "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
     "category": "ai-research",
@@ -194,10 +171,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.192Z"
+    "fetchedAt": "2026-12-06T04:48:50.728Z"
   },
   {
-    "id": "news-1796447337193-14",
+    "id": "news-1796532530728-12",
     "title": "AI Kids Toys Are Close to Extinction This Christmas",
     "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
     "category": "tech-innovation",
@@ -210,10 +187,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.193Z"
+    "fetchedAt": "2026-12-06T04:48:50.728Z"
   },
   {
-    "id": "news-1796447337193-15",
+    "id": "news-1796532530728-13",
     "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
     "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
     "category": "ai-research",
@@ -227,10 +204,10 @@
       "Research"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.193Z"
+    "fetchedAt": "2026-12-06T04:48:50.728Z"
   },
   {
-    "id": "news-1796447337193-11",
+    "id": "news-1796532530728-10",
     "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
     "summary": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops.\nThe post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -243,10 +220,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.193Z"
+    "fetchedAt": "2026-12-06T04:48:50.728Z"
   },
   {
-    "id": "news-1796447337192-2",
+    "id": "news-1796532530728-3",
     "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
     "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
     "category": "ai-research",
@@ -260,10 +237,10 @@
       "Startup"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.192Z"
+    "fetchedAt": "2026-12-06T04:48:50.728Z"
   },
   {
-    "id": "news-1796447337193-23",
+    "id": "news-1796532530728-22",
     "title": "Too Lost acquires catalog of Dubai-based electronic label GoodBrother",
     "summary": "The deal also starts a long-term strategic partnership, and the label behind more than 50 artist brands will continue to operate independently.\nSource",
     "category": "industry-news",
@@ -277,10 +254,10 @@
       "Partnership"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.193Z"
+    "fetchedAt": "2026-12-06T04:48:50.728Z"
   },
   {
-    "id": "news-1796447337193-24",
+    "id": "news-1796532530728-23",
     "title": "Roblox partners with Epidemic Sound to bring royalty-free music to games and on-platform creator content",
     "summary": "Game creators will be able to use Epidemic Sound's tracks via Roblox's Creator Store.\nSource",
     "category": "industry-news",
@@ -291,10 +268,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.193Z"
+    "fetchedAt": "2026-12-06T04:48:50.728Z"
   },
   {
-    "id": "news-1796447337192-3",
+    "id": "news-1796532530728-4",
     "title": "The most important indicator in AI hasn’t turned red yet",
     "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia. ",
     "category": "ai-research",
@@ -307,6 +284,38 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-05T05:08:57.192Z"
+    "fetchedAt": "2026-12-06T04:48:50.728Z"
+  },
+  {
+    "id": "news-1796532530728-5",
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-03T16:40:08.000Z",
+    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-06T04:48:50.728Z"
+  },
+  {
+    "id": "news-1796532530728-24",
+    "title": "Influur launches Pulse 2.0, an AI agent that runs music creator campaigns from a one-sentence brief",
+    "summary": "Influur raised a $10 million Series A in November 2024, led by Point72 Ventures and HTwenty Capital.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-03T16:23:29.000Z",
+    "url": "https://www.musicbusinessworldwide.com/influur-launches-pulse-2-0-an-ai-agent-that-runs-music-creator-campaigns-from-a-one-sentence-brief/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-06T04:48:50.728Z"
   }
 ]
