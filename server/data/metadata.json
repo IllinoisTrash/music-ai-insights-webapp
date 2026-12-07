@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-06T04:48:50.729Z",
+  "lastUpdated": "2026-12-07T05:07:46.137Z",
   "totalArticles": 20,
   "categories": {
-    "industry-news": 9,
-    "ai-research": 9,
-    "tech-innovation": 2
+    "industry-news": 10,
+    "tech-innovation": 3,
+    "ai-research": 7
   },
   "sources": [
     "Billboard",
     "TechCrunch AI",
+    "Wired AI",
     "MarkTechPost",
-    "Music Business Worldwide",
-    "Wired AI"
+    "Music Business Worldwide"
   ],
   "updateSource": "github-actions-auto"
 }
