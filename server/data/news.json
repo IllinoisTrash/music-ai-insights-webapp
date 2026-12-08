@@ -1,34 +1,211 @@
 [
   {
-    "id": "news-1796620066136-27",
-    "title": "Fans Choose Lana Del Rey’s ‘Calico Christmas’ as This Week’s Favorite New Music",
-    "summary": "Her cozy holiday single brought in 80% of the vote.",
+    "id": "news-1796720332710-26",
+    "title": "Finn Wolfhard Announces Debut Australian Tour for 2027",
+    "summary": "The Stranger Things star will bring his sophomore solo album, Fire From the Hip, to three Australian cities in February.",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-07T03:29:33.000Z",
-    "url": "https://www.billboard.com/music/music-news/lana-del-rey-calico-christmas-best-new-music-poll-results-1236396649/",
+    "publishedAt": "2026-12-08T08:02:49.000Z",
+    "url": "https://www.billboard.com/music/concerts/finn-wolfhard-australian-tour-2027-dates-1236398488/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.136Z"
+    "fetchedAt": "2026-12-08T08:58:52.710Z"
   },
   {
-    "id": "news-1796620066136-28",
-    "title": "Jeanne Pruett, ‘Satin Sheets’ Singer & Longtime Grand Ole Opry Member, Dies at 91",
-    "summary": "Pruett's country music career launched a No. 1 on Billboard's country songs chart in 1973.",
+    "id": "news-1796720332710-27",
+    "title": "New Study Finds That More Than Half of Music Fans Have Met a Partner or Best Friend on the Dance Floor",
+    "summary": "A study commissioned by AlphaTheta, the company behind Pioneer DJ, found that 52% of people aged 18-45 in the UK & Europe have met their partner or best friend through their local music scene.",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-07T02:30:14.000Z",
-    "url": "https://www.billboard.com/music/country/jeanne-pruett-death-1236396595/",
+    "publishedAt": "2026-12-08T02:48:56.000Z",
+    "url": "https://www.billboard.com/music/music-news/alphatheta-social-connection-study-best-friend-partner-1236398324/",
+    "imageUrl": null,
+    "tags": [
+      "Research"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-08T08:58:52.710Z"
+  },
+  {
+    "id": "news-1796720332710-28",
+    "title": "Pink Floyd’s ‘The Dark Side of the Moon’ Hits Historic 1,000 Weeks on Billboard 200 Chart",
+    "summary": "The 1973 classic is the first album to spend 1,000 weeks on the chart.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-08T02:02:00.000Z",
+    "url": "https://www.billboard.com/music/chart-beat/pink-floyd-dark-side-of-the-moon-1000-weeks-billboard-200-1236398155/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.136Z"
+    "fetchedAt": "2026-12-08T08:58:52.710Z"
   },
   {
-    "id": "news-1796620066135-0",
+    "id": "news-1796720332709-0",
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery. ",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-07T23:21:34.000Z",
+    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "imageUrl": null,
+    "tags": [
+      "AI",
+      "Partnership"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-08T08:58:52.709Z"
+  },
+  {
+    "id": "news-1796720332710-29",
+    "title": "Cardi B’s Electric Tiny Desk Concert Is Coming to Streaming Services: ‘Y’all Waited Long Enough’",
+    "summary": "Cardi's Tiny Desk was a long time coming. ",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-07T23:13:37.000Z",
+    "url": "https://www.billboard.com/music/rb-hip-hop/cardi-b-tiny-desk-concert-streaming-release-1236398085/",
+    "imageUrl": null,
+    "tags": [
+      "AI",
+      "Streaming"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-08T08:58:52.710Z"
+  },
+  {
+    "id": "news-1796720332710-30",
+    "title": "Ryan Murphy & Lea Michele Already ‘Talking About’ Rachel Berry Singing Olivia Rodrigo’s Songs on ‘Glee’ Reboot",
+    "summary": "The screenwriter also revealed that the revamped show will start shooting this spring.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-07T23:00:54.000Z",
+    "url": "https://www.billboard.com/music/music-news/ryan-murphy-rachel-berry-sing-olivia-rodrigo-glee-reboot-1236398053/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-08T08:58:52.710Z"
+  },
+  {
+    "id": "news-1796720332709-1",
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-07T21:23:35.000Z",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-08T08:58:52.709Z"
+  },
+  {
+    "id": "news-1796720332709-2",
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-07T20:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-08T08:58:52.709Z"
+  },
+  {
+    "id": "news-1796720332710-19",
+    "title": "Plot twist: Suno backs YouTube move to demonetize 100% AI music",
+    "summary": "Suno's post carries the subheading: \"Why demonetizing low-intent music is good for the music ecosystem.\"\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-07T18:38:10.000Z",
+    "url": "https://www.musicbusinessworldwide.com/plot-twist-suno-backs-youtube-move-to-demonetize-100-ai-music/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-08T08:58:52.710Z"
+  },
+  {
+    "id": "news-1796720332710-20",
+    "title": "The MBW Podcast: ElevenLabs, Suno, Michael Caine, Spotify’s ‘Marketplace’",
+    "summary": "It's available to watch/listen to right here, or on your favorite podcast platform now (Spotify, YouTube, Apple Podcasts, etc.)\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-07T17:50:54.000Z",
+    "url": "https://www.musicbusinessworldwide.com/the-mbw-podcast-elevenlabs-suno-michael-caine-spotifys-marketplace/",
+    "imageUrl": null,
+    "tags": [
+      "Spotify",
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-08T08:58:52.710Z"
+  },
+  {
+    "id": "news-1796720332709-3",
+    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-07T15:47:33.000Z",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-08T08:58:52.709Z"
+  },
+  {
+    "id": "news-1796720332710-21",
+    "title": "Indie artist Zanther sues Udio, alleging AI generator recreated his song’s chorus from a prompt naming only him",
+    "summary": "The Iowa-based artist is seeking up to USD $150,000 per song and wants every copy destroyed, including the ones in Udio's datasets.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-07T15:10:16.000Z",
+    "url": "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-08T08:58:52.710Z"
+  },
+  {
+    "id": "news-1796720332710-22",
+    "title": "Drake’s Fortnite concert drew more than 19 million concurrent players. The game’s previous concert record was 14.3 million.",
+    "summary": "The show closed out Fortnite's Chapter 7, less than nine months after Epic laid off more than 1,000 employees.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-07T15:06:20.000Z",
+    "url": "https://www.musicbusinessworldwide.com/drakes-fortnite-concert-drew-more-than-19-million-concurrent-players-says-epic-games-the-games-previous-concert-record-was-14-3-million/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-08T08:58:52.710Z"
+  },
+  {
+    "id": "news-1796720332709-4",
     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
     "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
     "category": "tech-innovation",
@@ -42,54 +219,12 @@
       "Startup"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.135Z"
+    "fetchedAt": "2026-12-08T08:58:52.709Z"
   },
   {
-    "id": "news-1796620066136-29",
-    "title": "Amanda Seyfried Sings ‘Mamma Mia’ and Shares Hopes for Third Film During ‘SNL’ Monologue: Watch",
-    "summary": "The actress made her hosting debut alongside first-time musical guest Don Toliver on Dec. 5.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-06T20:43:36.000Z",
-    "url": "https://www.billboard.com/music/music-news/amanda-seyfried-snl-mamma-mia-3-monologue-1236396438/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.136Z"
-  },
-  {
-    "id": "news-1796620066136-30",
-    "title": "‘Grand Theft Auto VI: The Album’ Spends Second Week Atop Billboard 200 Chart",
-    "summary": "Plus, holiday albums control half of the top 10, led by Bing Crosby’s Ultimate Christmas.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-06T20:00:02.000Z",
-    "url": "https://www.billboard.com/music/chart-beat/grand-theft-auto-iv-album-second-week-atop-billboard-200-1236396437/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.136Z"
-  },
-  {
-    "id": "news-1796620066136-31",
-    "title": "Drake’s ‘Fortnite’ Concert Makes History With Record-Breaking Global Turnout",
-    "summary": "The rap star headlined the game’s “Out of Time” event on Dec. 5.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-06T17:33:10.000Z",
-    "url": "https://www.billboard.com/music/music-news/drake-fortnite-concert-digital-attendance-record-1236396368/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.136Z"
-  },
-  {
-    "id": "news-1796620066135-1",
+    "id": "news-1796720332709-5",
     "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
     "category": "ai-research",
     "source": "TechCrunch AI",
     "author": "Unknown",
@@ -101,24 +236,10 @@
       "Startup"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.135Z"
+    "fetchedAt": "2026-12-08T08:58:52.709Z"
   },
   {
-    "id": "news-1796620066136-32",
-    "title": "Cliff Richard Becomes Oldest Male Solo Act to Hit No. 1 on U.K.’s LP Chart",
-    "summary": "The 86-year-old has earned his eighth U.K. No. 1 album in total.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-06T16:24:07.000Z",
-    "url": "https://www.billboard.com/music/chart-beat/cliff-richard-number-one-uk-album-chart-1236396328/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.136Z"
-  },
-  {
-    "id": "news-1796620066135-12",
+    "id": "news-1796720332710-13",
     "title": "Tidal Is Building a Safe Haven From AI Music Slop",
     "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
     "category": "industry-news",
@@ -131,10 +252,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.135Z"
+    "fetchedAt": "2026-12-08T08:58:52.710Z"
   },
   {
-    "id": "news-1796620066135-2",
+    "id": "news-1796720332709-6",
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
     "category": "ai-research",
@@ -148,10 +269,10 @@
       "Research"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.135Z"
+    "fetchedAt": "2026-12-08T08:58:52.709Z"
   },
   {
-    "id": "news-1796620066135-8",
+    "id": "news-1796720332709-9",
     "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
     "summary": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs.\nThe post Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -164,10 +285,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.135Z"
+    "fetchedAt": "2026-12-08T08:58:52.709Z"
   },
   {
-    "id": "news-1796620066135-19",
+    "id": "news-1796720332710-23",
     "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts – and launching a tool to detect AI clones of artists’ singing voices",
     "summary": "\"When fans pay for a music subscription on YouTube, that money should benefit the people who make the music,\" says Google giant\nSource",
     "category": "industry-news",
@@ -180,10 +301,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.136Z"
+    "fetchedAt": "2026-12-08T08:58:52.710Z"
   },
   {
-    "id": "news-1796620066135-3",
+    "id": "news-1796720332709-7",
     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
     "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints. ",
     "category": "ai-research",
@@ -197,117 +318,6 @@
       "Research"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.135Z"
-  },
-  {
-    "id": "news-1796620066135-9",
-    "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
-    "summary": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January.\nThe post Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model appeared first on MarkTechPost.\n",
-    "category": "tech-innovation",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-04T16:37:31.000Z",
-    "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.135Z"
-  },
-  {
-    "id": "news-1796620066136-20",
-    "title": "Vevo dscvr artists to watch 2027: Mollie Elizabeth, F3miii, Dexter and the Moonrocks, Asha Banks",
-    "summary": "Four more tips for the toppermost of the poppermost from Vevo's annual Artists To Watch list...\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-04T16:23:26.000Z",
-    "url": "https://www.musicbusinessworldwide.com/vevo-dscvr-artists-to-watch-2027-mollie-elizabeth-f3miii-dexter-and-the-moonrocks-asha-banks/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.136Z"
-  },
-  {
-    "id": "news-1796620066136-21",
-    "title": "From Spotify’s $230m DistroKid windfall to Suno’s Danish courtroom battle… it’s MBW’s Weekly Round-Up",
-    "summary": "The biggest headlines from the past few days...\n\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-04T13:54:37.000Z",
-    "url": "https://www.musicbusinessworldwide.com/from-spotifys-230m-distrokid-windfall-to-sunos-danish-courtroom-battle-its-mbws-weekly-round-up/",
-    "imageUrl": null,
-    "tags": [
-      "Spotify"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.136Z"
-  },
-  {
-    "id": "news-1796620066135-4",
-    "title": "The biggest obstacle to runaway AI is paying for compute",
-    "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-04T13:00:00.000Z",
-    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.135Z"
-  },
-  {
-    "id": "news-1796620066135-13",
-    "title": "AI Kids Toys Are Close to Extinction This Christmas",
-    "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-    "category": "tech-innovation",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-04T11:00:00.000Z",
-    "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.135Z"
-  },
-  {
-    "id": "news-1796620066135-14",
-    "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-    "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
-    "category": "ai-research",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-04T10:30:00.000Z",
-    "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.135Z"
-  },
-  {
-    "id": "news-1796620066135-10",
-    "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
-    "summary": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops.\nThe post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost.\n",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-04T08:17:08.000Z",
-    "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-07T05:07:46.135Z"
+    "fetchedAt": "2026-12-08T08:58:52.709Z"
   }
 ]
