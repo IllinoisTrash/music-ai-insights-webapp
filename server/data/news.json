@@ -1,323 +1,316 @@
 [
   {
-    "id": "news-1796720332710-26",
-    "title": "Finn Wolfhard Announces Debut Australian Tour for 2027",
-    "summary": "The Stranger Things star will bring his sophomore solo album, Fire From the Hip, to three Australian cities in February.",
+    "id": "news-1796805022282-34",
+    "title": "Barack Obama Shares 2026 Playlist Featuring Bruce Springsteen, Olivia Dean & More",
+    "summary": "The former POTUS, like so many of us, fell in love with Olivia Dean’s “So Easy (to Fall in Love),” plus songs by Beyonce, Luke Combs, Noah Kahan, Gracie Abrams and Bruce Springsteen.",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-08T08:02:49.000Z",
-    "url": "https://www.billboard.com/music/concerts/finn-wolfhard-australian-tour-2027-dates-1236398488/",
+    "publishedAt": "2026-12-09T04:33:41.000Z",
+    "url": "https://www.billboard.com/music/music-news/barack-obama-2026-playlist-bruce-springsteen-olivia-dean-1236399683/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.710Z"
+    "fetchedAt": "2026-12-09T08:30:22.282Z"
   },
   {
-    "id": "news-1796720332710-27",
-    "title": "New Study Finds That More Than Half of Music Fans Have Met a Partner or Best Friend on the Dance Floor",
-    "summary": "A study commissioned by AlphaTheta, the company behind Pioneer DJ, found that 52% of people aged 18-45 in the UK & Europe have met their partner or best friend through their local music scene.",
+    "id": "news-1796805022282-25",
+    "title": "Warner Music Group acquires recorded music and publishing catalogs of Swedish rapper Ant Wan",
+    "summary": "The company says the acquisition is part of its strategy to acquire and develop catalogs in Sweden and across the Nordics.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-09T04:01:10.000Z",
+    "url": "https://www.musicbusinessworldwide.com/warner-music-group-acquires-recorded-music-and-publishing-catalogs-of-swedish-rapper-ant-wan/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-09T08:30:22.282Z"
+  },
+  {
+    "id": "news-1796805022282-35",
+    "title": "Harry Styles’ Stadium Tour of Australia Sparks Surges on ARIA Charts",
+    "summary": "Styles’ former leader \"Kiss All The Time. Disco, Occasionally\" lifts 5-2 on the ARIA Albums Chart, and a batch of tracks from it get moving.",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-08T02:48:56.000Z",
-    "url": "https://www.billboard.com/music/music-news/alphatheta-social-connection-study-best-friend-partner-1236398324/",
+    "publishedAt": "2026-12-09T03:58:52.000Z",
+    "url": "https://www.billboard.com/music/chart-beat/harry-styles-stadium-tour-australia-surges-aria-charts-1236399652/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-09T08:30:22.282Z"
+  },
+  {
+    "id": "news-1796805022282-26",
+    "title": "Sir Lucian Grainge’s message for DSPs: Premium music is worth more than ‘325 million other pieces of stuff’",
+    "summary": "Grainge’s bottom line? “Better compensation for those artists that create the value on the platforms.”\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-09T02:14:36.000Z",
+    "url": "https://www.musicbusinessworldwide.com/sir-lucian-grainges-message-for-dsps-premium-music-is-worth-more-than-325-million-other-pieces-of-stuff/",
     "imageUrl": null,
     "tags": [
-      "Research"
+      "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.710Z"
+    "fetchedAt": "2026-12-09T08:30:22.282Z"
   },
   {
-    "id": "news-1796720332710-28",
-    "title": "Pink Floyd’s ‘The Dark Side of the Moon’ Hits Historic 1,000 Weeks on Billboard 200 Chart",
-    "summary": "The 1973 classic is the first album to spend 1,000 weeks on the chart.",
+    "id": "news-1796805022282-36",
+    "title": "A Full List of 2027 K-Pop Concerts (Updating)",
+    "summary": "From BIGBANG to Stray Kids, and even the KPop Demon Hunters GOLDEN World Tour, here's what you can expect from the K-pop concert scene this year.",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-08T02:02:00.000Z",
-    "url": "https://www.billboard.com/music/chart-beat/pink-floyd-dark-side-of-the-moon-1000-weeks-billboard-200-1236398155/",
+    "publishedAt": "2026-12-09T01:05:34.000Z",
+    "url": "https://www.billboard.com/culture/product-recommendations/current-k-pop-concerts-1236234463/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.710Z"
+    "fetchedAt": "2026-12-09T08:30:22.282Z"
   },
   {
-    "id": "news-1796720332709-0",
-    "title": "Instinct and DoorDash team up for agent-led deliveries",
-    "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery. ",
+    "id": "news-1796805022280-0",
+    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+    "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
     "category": "ai-research",
     "source": "TechCrunch AI",
     "author": "Unknown",
-    "publishedAt": "2026-12-07T23:21:34.000Z",
-    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "publishedAt": "2026-12-08T23:06:51.000Z",
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-09T08:30:22.281Z"
+  },
+  {
+    "id": "news-1796805022281-1",
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-08T20:32:13.000Z",
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-09T08:30:22.281Z"
+  },
+  {
+    "id": "news-1796805022281-2",
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms. ",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-08T19:45:07.000Z",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
     "imageUrl": null,
     "tags": [
       "AI",
-      "Partnership"
+      "Research"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.709Z"
+    "fetchedAt": "2026-12-09T08:30:22.281Z"
   },
   {
-    "id": "news-1796720332710-29",
-    "title": "Cardi B’s Electric Tiny Desk Concert Is Coming to Streaming Services: ‘Y’all Waited Long Enough’",
-    "summary": "Cardi's Tiny Desk was a long time coming. ",
-    "category": "industry-news",
-    "source": "Billboard",
+    "id": "news-1796805022281-3",
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
     "author": "Unknown",
-    "publishedAt": "2026-12-07T23:13:37.000Z",
-    "url": "https://www.billboard.com/music/rb-hip-hop/cardi-b-tiny-desk-concert-streaming-release-1236398085/",
+    "publishedAt": "2026-12-08T18:04:02.000Z",
+    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-09T08:30:22.281Z"
+  },
+  {
+    "id": "news-1796805022281-4",
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-08T18:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-09T08:30:22.281Z"
+  },
+  {
+    "id": "news-1796805022282-19",
+    "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+    "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+    "category": "tech-innovation",
+    "source": "Wired AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-08T17:00:00.000Z",
+    "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-09T08:30:22.282Z"
+  },
+  {
+    "id": "news-1796805022282-27",
+    "title": "Ashley Winton promoted to EVP, Global Creative Services & Catalog Development at Warner Chappell Music",
+    "summary": "The move brings the publisher's Creative Services and Global Catalog teams together in a single division.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-08T16:23:04.000Z",
+    "url": "https://www.musicbusinessworldwide.com/ashley-winton-promoted-to-evp-global-creative-services-catalog-development-at-warner-chappell-music/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-09T08:30:22.282Z"
+  },
+  {
+    "id": "news-1796805022282-28",
+    "title": "‘Music streaming fraud is a serious problem in the industry with serious consequences.’",
+    "summary": "The following MBW op/ed comes from Stephen White, Chair of the Music Fights Fraud Alliance (MFFA) and Chief Product Officer at EMPIRE\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-08T16:08:28.000Z",
+    "url": "https://www.musicbusinessworldwide.com/music-streaming-fraud-is-a-serious-problem-in-the-industry-with-serious-consequences/",
     "imageUrl": null,
     "tags": [
       "AI",
       "Streaming"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.710Z"
+    "fetchedAt": "2026-12-09T08:30:22.282Z"
   },
   {
-    "id": "news-1796720332710-30",
-    "title": "Ryan Murphy & Lea Michele Already ‘Talking About’ Rachel Berry Singing Olivia Rodrigo’s Songs on ‘Glee’ Reboot",
-    "summary": "The screenwriter also revealed that the revamped show will start shooting this spring.",
+    "id": "news-1796805022282-29",
+    "title": "Primary Wave launches Artist Advisory Board with Pete Townshend and Questlove as first members",
+    "summary": "David Simoné to serve as Chairman of Primary Wave's Artist Advisory Board\nSource",
     "category": "industry-news",
-    "source": "Billboard",
+    "source": "Music Business Worldwide",
     "author": "Unknown",
-    "publishedAt": "2026-12-07T23:00:54.000Z",
-    "url": "https://www.billboard.com/music/music-news/ryan-murphy-rachel-berry-sing-olivia-rodrigo-glee-reboot-1236398053/",
+    "publishedAt": "2026-12-08T16:03:23.000Z",
+    "url": "https://www.musicbusinessworldwide.com/primary-wave-launches-artist-advisory-board-with-pete-townshend-and-questlove-as-first-members/",
     "imageUrl": null,
-    "tags": [],
+    "tags": [
+      "AI"
+    ],
     "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.710Z"
+    "fetchedAt": "2026-12-09T08:30:22.282Z"
   },
   {
-    "id": "news-1796720332709-1",
-    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "id": "news-1796805022281-5",
+    "title": "Nori launches an AI agent to help families manage their everyday lives",
+    "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
     "category": "ai-research",
     "source": "TechCrunch AI",
     "author": "Unknown",
-    "publishedAt": "2026-12-07T21:23:35.000Z",
-    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
     "imageUrl": null,
     "tags": [
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.709Z"
+    "fetchedAt": "2026-12-09T08:30:22.281Z"
   },
   {
-    "id": "news-1796720332709-2",
-    "title": "Suno wants to redefine what counts as AI-generated music with new label",
-    "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-07T20:00:00.000Z",
-    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.709Z"
-  },
-  {
-    "id": "news-1796720332710-19",
-    "title": "Plot twist: Suno backs YouTube move to demonetize 100% AI music",
-    "summary": "Suno's post carries the subheading: \"Why demonetizing low-intent music is good for the music ecosystem.\"\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-07T18:38:10.000Z",
-    "url": "https://www.musicbusinessworldwide.com/plot-twist-suno-backs-youtube-move-to-demonetize-100-ai-music/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.710Z"
-  },
-  {
-    "id": "news-1796720332710-20",
-    "title": "The MBW Podcast: ElevenLabs, Suno, Michael Caine, Spotify’s ‘Marketplace’",
-    "summary": "It's available to watch/listen to right here, or on your favorite podcast platform now (Spotify, YouTube, Apple Podcasts, etc.)\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-07T17:50:54.000Z",
-    "url": "https://www.musicbusinessworldwide.com/the-mbw-podcast-elevenlabs-suno-michael-caine-spotifys-marketplace/",
-    "imageUrl": null,
-    "tags": [
-      "Spotify",
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.710Z"
-  },
-  {
-    "id": "news-1796720332709-3",
-    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-07T15:47:33.000Z",
-    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.709Z"
-  },
-  {
-    "id": "news-1796720332710-21",
-    "title": "Indie artist Zanther sues Udio, alleging AI generator recreated his song’s chorus from a prompt naming only him",
-    "summary": "The Iowa-based artist is seeking up to USD $150,000 per song and wants every copy destroyed, including the ones in Udio's datasets.\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-07T15:10:16.000Z",
-    "url": "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.710Z"
-  },
-  {
-    "id": "news-1796720332710-22",
-    "title": "Drake’s Fortnite concert drew more than 19 million concurrent players. The game’s previous concert record was 14.3 million.",
-    "summary": "The show closed out Fortnite's Chapter 7, less than nine months after Epic laid off more than 1,000 employees.\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-07T15:06:20.000Z",
-    "url": "https://www.musicbusinessworldwide.com/drakes-fortnite-concert-drew-more-than-19-million-concurrent-players-says-epic-games-the-games-previous-concert-record-was-14-3-million/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.710Z"
-  },
-  {
-    "id": "news-1796720332709-4",
-    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+    "id": "news-1796805022281-6",
+    "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+    "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
     "category": "tech-innovation",
     "source": "TechCrunch AI",
     "author": "Unknown",
-    "publishedAt": "2026-12-06T21:42:49.000Z",
-    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Startup"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.709Z"
-  },
-  {
-    "id": "news-1796720332709-5",
-    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-06T16:32:36.000Z",
-    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Startup"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.709Z"
-  },
-  {
-    "id": "news-1796720332710-13",
-    "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-    "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-    "category": "industry-news",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-06T12:00:00.000Z",
-    "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+    "publishedAt": "2026-12-08T16:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
     "imageUrl": null,
     "tags": [
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.710Z"
+    "fetchedAt": "2026-12-09T08:30:22.281Z"
   },
   {
-    "id": "news-1796720332709-6",
-    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "id": "news-1796805022281-7",
+    "title": "Roblox brings its AI game-creation tool Build to the US",
+    "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games. ",
     "category": "ai-research",
     "source": "TechCrunch AI",
     "author": "Unknown",
-    "publishedAt": "2026-12-05T20:22:40.000Z",
-    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.709Z"
-  },
-  {
-    "id": "news-1796720332709-9",
-    "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
-    "summary": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs.\nThe post Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework appeared first on MarkTechPost.\n",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-05T15:18:20.000Z",
-    "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+    "publishedAt": "2026-12-08T15:41:08.000Z",
+    "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
     "imageUrl": null,
     "tags": [
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.709Z"
+    "fetchedAt": "2026-12-09T08:30:22.281Z"
   },
   {
-    "id": "news-1796720332710-23",
-    "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts – and launching a tool to detect AI clones of artists’ singing voices",
-    "summary": "\"When fans pay for a music subscription on YouTube, that money should benefit the people who make the music,\" says Google giant\nSource",
+    "id": "news-1796805022282-30",
+    "title": "Global value of music copyright hits $51.1B in 2025 as growth accelerates to 7.6%, says new Will Page report",
+    "summary": "Growth in the global value of music copyright accelerated in 2025, according to the eleventh annual estimate from economist Will Page.\nSource",
     "category": "industry-news",
     "source": "Music Business Worldwide",
     "author": "Unknown",
-    "publishedAt": "2026-12-05T08:20:10.000Z",
-    "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
+    "publishedAt": "2026-12-08T15:41:00.000Z",
+    "url": "https://www.musicbusinessworldwide.com/global-value-of-music-copyright-hits-51-1b-in-2025-as-growth-accelerates-to-7-6-says-new-will-page-report/",
     "imageUrl": null,
     "tags": [
-      "AI"
+      "Copyright"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.710Z"
+    "fetchedAt": "2026-12-09T08:30:22.282Z"
   },
   {
-    "id": "news-1796720332709-7",
-    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints. ",
+    "id": "news-1796805022281-8",
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity. ",
     "category": "ai-research",
     "source": "TechCrunch AI",
     "author": "Unknown",
-    "publishedAt": "2026-12-04T21:02:42.000Z",
-    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "publishedAt": "2026-12-08T15:01:22.000Z",
+    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
     "imageUrl": null,
     "tags": [
       "AI",
-      "Research"
+      "Copyright"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-08T08:58:52.709Z"
+    "fetchedAt": "2026-12-09T08:30:22.281Z"
+  },
+  {
+    "id": "news-1796805022281-9",
+    "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+    "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats. ",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-08T14:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+    "imageUrl": null,
+    "tags": [
+      "AI",
+      "Startup"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-09T08:30:22.281Z"
   }
 ]
