@@ -1,312 +1,309 @@
 [
   {
-    "id": "news-1796903978591-30",
-    "title": "Post Malone Delivers Career-Spanning One-Night Only Show & Makes Major Announcement: ‘Album’s Done’",
-    "summary": "The superstar celebrated the 10th anniversary of his debut album 'Stoney' with a special show at the Hollywood Palladium.",
-    "category": "industry-news",
-    "source": "Billboard",
+    "id": "news-1796993125450-12",
+    "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+    "summary": "Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster.\nThe post Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding appeared first on MarkTechPost.\n",
+    "category": "ai-research",
+    "source": "MarkTechPost",
     "author": "Unknown",
-    "publishedAt": "2026-12-10T09:59:36.000Z",
-    "url": "https://www.billboard.com/music/rb-hip-hop/post-malone-stoney-anniversary-show-teases-new-album-recap-1236401663/",
+    "publishedAt": "2026-12-11T12:02:45.000Z",
+    "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.591Z"
+    "fetchedAt": "2026-12-11T12:45:25.450Z"
   },
   {
-    "id": "news-1796903978590-17",
-    "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-    "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+    "id": "news-1796993125449-0",
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
     "category": "ai-research",
-    "source": "Wired AI",
+    "source": "TechCrunch AI",
     "author": "Unknown",
-    "publishedAt": "2026-12-10T08:00:00.000Z",
-    "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+    "publishedAt": "2026-12-11T07:41:20.000Z",
+    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
     "imageUrl": null,
     "tags": [
       "AI",
       "Startup"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.590Z"
+    "fetchedAt": "2026-12-11T12:45:25.449Z"
   },
   {
-    "id": "news-1796903978591-31",
-    "title": "Brandi Carlile Took Her Kids to See Olivia Rodrigo’s Concert, And It Was ‘Heaven’",
-    "summary": "“Thank you Olivia. The Carliles are your biggest fans.\"",
+    "id": "news-1796993125451-27",
+    "title": "Glastonbury Festival’s Michael Eavis Honored by U.K.’s Music Publishers Association",
+    "summary": "The 91-year-old received the outstanding lifetime achievement award at the annual Christmas Lunch.",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-10T06:01:05.000Z",
-    "url": "https://www.billboard.com/music/pop/brandi-carlile-olivia-rodrigo-concert-heaven-1236401435/",
+    "publishedAt": "2026-12-11T07:26:21.000Z",
+    "url": "https://www.billboard.com/pro/glastonbury-michael-eavis-mpa/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.591Z"
+    "fetchedAt": "2026-12-11T12:45:25.451Z"
   },
   {
-    "id": "news-1796903978591-32",
-    "title": "Lil Wayne, Kaskade Set For 2027 NBA All Star Music Fest",
-    "summary": "The hip-hop veteran and EDM star will headline the music fest during the Association’s All-Star weekend, which is all set for Feb. 19-21.",
+    "id": "news-1796993125451-28",
+    "title": "Olivia Rodrigo Extends Chart Reign In Australia With ‘You Seem Pretty Sad’",
+    "summary": "Rodrigo's \"You Seem Pretty Sad\" starts its ninth non-consecutive cycle at No. 1 in Australia, making it her longest-reigning album.",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-10T04:57:53.000Z",
-    "url": "https://www.billboard.com/music/concerts/lil-wayne-kaskade-2027-nba-all-star-music-festival-1236401419/",
+    "publishedAt": "2026-12-11T06:30:02.000Z",
+    "url": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-extends-chart-reign-australia-pretty-sad-1236402939/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.591Z"
+    "fetchedAt": "2026-12-11T12:45:25.451Z"
   },
   {
-    "id": "news-1796903978591-33",
-    "title": "Black Promoters Collective & City of New Orleans Partner to Produce New ONYX Festival",
-    "summary": "The inaugural national event will take place over the July 4 weekend next year.",
+    "id": "news-1796993125451-29",
+    "title": "Post Malone, Jade with Lara Raj, Jack Harlow & More: New Music Friday Guide",
+    "summary": "Check out the must-hear releases of the week.",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-10T02:31:51.000Z",
-    "url": "https://www.billboard.com/pro/new-orleans-new-onyx-festival-essence-fest-leaves-city/",
+    "publishedAt": "2026-12-11T06:11:38.000Z",
+    "url": "https://www.billboard.com/music/music-news/post-malone-jack-harlow-new-music-friday-guide-1236402149/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.591Z"
+    "fetchedAt": "2026-12-11T12:45:25.451Z"
   },
   {
-    "id": "news-1796903978589-0",
-    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-    "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
+    "id": "news-1796993125451-30",
+    "title": "Post Malone Celebrates 10th Anniversary of ‘Stoney’ With 8 Unreleased Songs: Listen",
+    "summary": "Posty performed a special one-night-only anniversary show for his debut in L.A. on Wednesday (Dec. 9).",
+    "category": "industry-news",
+    "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-10T02:00:00.000Z",
-    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "publishedAt": "2026-12-11T05:04:47.000Z",
+    "url": "https://www.billboard.com/music/rb-hip-hop/post-malone-10th-anniversary-stoney-pack-1236402436/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-11T12:45:25.451Z"
+  },
+  {
+    "id": "news-1796993125451-31",
+    "title": "Justice Releases 51-Track ‘GTA VI’ Score With New Collabs Featuring The Weeknd & Djo: Stream It Now",
+    "summary": "The duo's previously released GTA VI score/soundtrack song \"Flower In a Hurricane\" is currently in its seventh week on the Hot 100. ",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-11T05:02:37.000Z",
+    "url": "https://www.billboard.com/music/music-news/justice-grand-theft-auto-vi-score-the-weeknd-djo-1236402521/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-11T12:45:25.451Z"
+  },
+  {
+    "id": "news-1796993125450-13",
+    "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+    "summary": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO.\nThe post Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code appeared first on MarkTechPost.\n",
+    "category": "tech-innovation",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-11T03:32:19.000Z",
+    "url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
     "imageUrl": null,
     "tags": [
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.589Z"
+    "fetchedAt": "2026-12-11T12:45:25.450Z"
   },
   {
-    "id": "news-1796903978591-34",
-    "title": "Steve Schnur, Pioneer of Music Supervision in Games, to Receive Legacy Award at 2027 Guild of Music Supervisors Awards",
-    "summary": "The ceremony will be held in February at The Wiltern Theater in Los Angeles.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-10T00:32:59.000Z",
-    "url": "https://www.billboard.com/pro/steve-schnur-award-2027-guild-of-music-supervisors-awards/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.591Z"
-  },
-  {
-    "id": "news-1796903978591-35",
-    "title": "MusiCares Expands Program to Support Touring Professionals’ Health & Wellbeing",
-    "summary": "The \"Resilience on the Road\" initiative is guided by an advisory group led by Irving Azoff, Marty Hom and Coran Capshaw. ",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-10T00:06:15.000Z",
-    "url": "https://www.billboard.com/pro/musicares-expands-program-support-touring-pros-health/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.591Z"
-  },
-  {
-    "id": "news-1796903978591-36",
-    "title": "Billboard Hot Latin Songs Top 10 Countdown for Dec. 12, 2026 | Billboard Latin",
-    "summary": "Anuel AA crashes into the top 10 with several entries from his new album ‘Real Hasta La Muerte II,’ with Karol G, Fuerza Regida and Bad Bunny continuing to dominate the top three spots. Narrator:  Anuel AA is flooding the chart with songs from ‘Real Hasta La Muerte II.’ Here’s the Billboard Hot Latin Songs […]",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-09T23:51:41.000Z",
-    "url": "https://www.billboard.com/video/billboard-hot-latin-songs-top-10-countdown-for-dec-12-2026/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.591Z"
-  },
-  {
-    "id": "news-1796903978590-1",
-    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-    "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-09T22:19:32.000Z",
-    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Startup",
-      "Investment"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.590Z"
-  },
-  {
-    "id": "news-1796903978590-2",
-    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-    "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world. ",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-09T21:17:22.000Z",
-    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Generative AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.590Z"
-  },
-  {
-    "id": "news-1796903978590-18",
-    "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-    "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+    "id": "news-1796993125450-17",
+    "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+    "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
     "category": "tech-innovation",
     "source": "Wired AI",
     "author": "Unknown",
-    "publishedAt": "2026-12-09T21:00:00.000Z",
-    "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+    "publishedAt": "2026-12-11T00:00:13.000Z",
+    "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
     "imageUrl": null,
     "tags": [
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.590Z"
+    "fetchedAt": "2026-12-11T12:45:25.450Z"
   },
   {
-    "id": "news-1796903978590-3",
-    "title": "AI’s Jevons paradox may be losing steam",
-    "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks. ",
+    "id": "news-1796993125449-1",
+    "title": "Google engineer resigns over ‘reckless pace of AI development’",
+    "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
     "category": "ai-research",
     "source": "TechCrunch AI",
     "author": "Unknown",
-    "publishedAt": "2026-12-09T20:04:30.000Z",
-    "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+    "publishedAt": "2026-12-10T21:14:59.000Z",
+    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
     "imageUrl": null,
     "tags": [
-      "AI",
-      "Research"
+      "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.590Z"
+    "fetchedAt": "2026-12-11T12:45:25.449Z"
   },
   {
-    "id": "news-1796903978590-19",
-    "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-    "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+    "id": "news-1796993125450-18",
+    "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+    "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
     "category": "tech-innovation",
     "source": "Wired AI",
     "author": "Unknown",
-    "publishedAt": "2026-12-09T19:45:00.000Z",
-    "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+    "publishedAt": "2026-12-10T20:31:32.000Z",
+    "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
     "imageUrl": null,
     "tags": [
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.590Z"
+    "fetchedAt": "2026-12-11T12:45:25.450Z"
   },
   {
-    "id": "news-1796903978590-4",
-    "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-    "summary": "Anthropic is also releasing a curated page of public artifacts.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-09T19:00:00.000Z",
-    "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.590Z"
-  },
-  {
-    "id": "news-1796903978590-5",
-    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-    "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant. ",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-09T17:50:19.000Z",
-    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.590Z"
-  },
-  {
-    "id": "news-1796903978590-6",
-    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-    "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-09T17:47:47.000Z",
-    "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.590Z"
-  },
-  {
-    "id": "news-1796903978590-7",
-    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-    "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-09T16:30:00.000Z",
-    "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.590Z"
-  },
-  {
-    "id": "news-1796903978590-22",
-    "title": "Symphonic expands in India, hiring ex-Orchard and Saregama exec Vijay Kadam as Senior Director of Label Development and A&R",
-    "summary": "Kadam to lead the company's partnerships with Indian record labels and drive its A&R and artist development in the market\nSource",
+    "id": "news-1796993125451-23",
+    "title": "MusiCares expands Resilience on the Road initiative for touring professionals, as Irving Azoff, Marty Hom and Coran Capshaw lead advisory group",
+    "summary": "Artists backing the initiative include Bruno Mars, Dave Matthews Band, Demi Lovato, Karol G, LCD Soundsystem, Leon Bridges, Matchbox Twenty, Nikki Glaser, Reba McEntire, Red Hot Chili Peppers, Rita Wilson, Taylor Hanson, and Tool, with more to be announced.\nSource",
     "category": "industry-news",
     "source": "Music Business Worldwide",
     "author": "Unknown",
-    "publishedAt": "2026-12-09T15:34:17.000Z",
-    "url": "https://www.musicbusinessworldwide.com/symphonic-expands-in-india-hiring-ex-orchard-and-saregama-exec-vijay-kadam-as-senior-director-of-label-development-and-ar/",
+    "publishedAt": "2026-12-10T20:18:38.000Z",
+    "url": "https://www.musicbusinessworldwide.com/musicares-expands-resilience-on-the-road-initiative-for-touring-professionals-as-irving-azoff-marty-hom-and-coran-capshaw-lead-advisory-group/",
     "imageUrl": null,
-    "tags": [
-      "Partnership"
-    ],
+    "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.590Z"
+    "fetchedAt": "2026-12-11T12:45:25.451Z"
   },
   {
-    "id": "news-1796903978590-8",
-    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-    "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+    "id": "news-1796993125451-24",
+    "title": "Bill Withers’ publisher reaches agreement in principle to settle copyright suit over Olivia Dean’s ‘I’ve Seen It’",
+    "summary": "The terms have not been disclosed, and the deal would end the case without a ruling on whether Dean's song copies Just the Two of Us.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-10T20:16:41.000Z",
+    "url": "https://www.musicbusinessworldwide.com/bill-withers-publisher-reaches-agreement-in-principle-to-settle-copyright-suit-over-olivia-deans-ive-seen-it/",
+    "imageUrl": null,
+    "tags": [
+      "Copyright"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-11T12:45:25.451Z"
+  },
+  {
+    "id": "news-1796993125449-2",
+    "title": "Gemini in Chrome can now automatically apply saved AI skills",
+    "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
     "category": "ai-research",
     "source": "TechCrunch AI",
     "author": "Unknown",
-    "publishedAt": "2026-12-09T15:25:26.000Z",
-    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "publishedAt": "2026-12-10T18:49:39.000Z",
+    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-11T12:45:25.449Z"
+  },
+  {
+    "id": "news-1796993125450-19",
+    "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+    "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+    "category": "ai-research",
+    "source": "Wired AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-10T18:38:50.000Z",
+    "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-11T12:45:25.450Z"
+  },
+  {
+    "id": "news-1796993125449-3",
+    "title": "Instinct brings its AI agent to Google Messages with RCS support",
+    "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-10T16:39:55.000Z",
+    "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
     "imageUrl": null,
     "tags": [
       "AI",
-      "Startup"
+      "Partnership"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-10T11:59:38.590Z"
+    "fetchedAt": "2026-12-11T12:45:25.449Z"
+  },
+  {
+    "id": "news-1796993125450-14",
+    "title": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report",
+    "summary": "Mend.io surveyed 500 security practitioners for its 2026 State of AI in AppSec report. AI is lifting code output, but findings, dependencies and backlogs are growing too, and AppSec rarely owns AI security.\nThe post AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report appeared first on MarkTechPost.\n",
+    "category": "ai-research",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-10T15:32:23.000Z",
+    "url": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-11T12:45:25.450Z"
+  },
+  {
+    "id": "news-1796993125449-4",
+    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+    "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-10T15:20:13.000Z",
+    "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+    "imageUrl": null,
+    "tags": [
+      "AI",
+      "Investment"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-11T12:45:25.449Z"
+  },
+  {
+    "id": "news-1796993125451-25",
+    "title": "Latin music party giant BRESH Global hires ex-AEG Presents exec Ian Ruzal-Bron to lead North America and Asia",
+    "summary": "The company has also named Jordi Capdevila Espitia as its Global Head of Marketing.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-10T14:00:04.000Z",
+    "url": "https://www.musicbusinessworldwide.com/latin-music-party-giant-bresh-global-hires-ex-aeg-presents-exec-ian-ruzal-bron-to-lead-north-america-and-asia/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-11T12:45:25.451Z"
+  },
+  {
+    "id": "news-1796993125449-5",
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-10T13:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-11T12:45:25.450Z"
   }
 ]
