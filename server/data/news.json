@@ -1,6 +1,144 @@
 [
   {
-    "id": "news-1797080170243-13",
+    "id": "news-1797158697087-28",
+    "title": "Slayyyter Makes ‘SNL’ Debut With ‘Brand New Chanel$’ & ‘Crank’",
+    "summary": "The 2026 breakout star and best new artist Grammy nominee made her first appearance as a musical guest on Saturday night (Dec. 12).",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-13T10:05:00.000Z",
+    "url": "https://www.billboard.com/culture/tv-film/slayyyter-snl-debut-brand-new-chanels-crank-video-1236404837/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-13T10:44:57.087Z"
+  },
+  {
+    "id": "news-1797158697087-10",
+    "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+    "summary": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1.\nThe post OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price appeared first on MarkTechPost.\n",
+    "category": "ai-research",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-13T03:17:46.000Z",
+    "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-13T10:44:57.087Z"
+  },
+  {
+    "id": "news-1797158697087-11",
+    "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+    "summary": "Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text, and costs $0.24 per million input tokens.\nThe post Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI appeared first on MarkTechPost.\n",
+    "category": "tech-innovation",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-13T02:41:28.000Z",
+    "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-13T10:44:57.087Z"
+  },
+  {
+    "id": "news-1797158697087-29",
+    "title": "The Killers Guitarist Dave Keuning’s L.A. Home Burglarized With Baby Inside",
+    "summary": "At least two intruders broke into the musician’s Brentwood home.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-12T21:13:45.000Z",
+    "url": "https://www.billboard.com/music/music-news/the-killers-dave-keuning-home-burglarized-baby-inside-1236404379/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-13T10:44:57.087Z"
+  },
+  {
+    "id": "news-1797158697087-30",
+    "title": "Boston Calling Music Festival Extends Hiatus, Eyes 2028 Comeback",
+    "summary": "\"We need a little more time to set the stage for the next Boston Calling,\" organizers wrote.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-12T18:07:33.000Z",
+    "url": "https://www.billboard.com/music/music-news/boston-calling-festival-postponed-2028-return-1236404367/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-13T10:44:57.087Z"
+  },
+  {
+    "id": "news-1797158697086-0",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-12T18:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-13T10:44:57.086Z"
+  },
+  {
+    "id": "news-1797158697086-1",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+    "category": "trends-analysis",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-12T17:27:55.000Z",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-13T10:44:57.086Z"
+  },
+  {
+    "id": "news-1797158697087-31",
+    "title": "Karol G Makes a Blind Dancer’s ‘Dream Come True’ in Bogotá & More Uplifting Moments in Latin Music",
+    "summary": "Plus, Jombriel sends 10 tons of aid to flood victims in Ecuador and Mariangela honors the Virgin of Guadalupe with a heartfelt ranchera.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-12T16:38:34.000Z",
+    "url": "https://www.billboard.com/music/latin/karol-g-dancer-edgar-gomez-rodriguez-estadio-el-campin-1236404319/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-13T10:44:57.087Z"
+  },
+  {
+    "id": "news-1797158697087-15",
+    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+    "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+    "category": "tech-innovation",
+    "source": "Wired AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-12T13:00:00.000Z",
+    "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-13T10:44:57.087Z"
+  },
+  {
+    "id": "news-1797158697087-16",
     "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
     "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
     "category": "tech-innovation",
@@ -13,10 +151,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.243Z"
+    "fetchedAt": "2026-12-13T10:44:57.087Z"
   },
   {
-    "id": "news-1797080170244-26",
+    "id": "news-1797158697087-32",
     "title": "Guns N’ Roses Take Three Attempts to Open Melbourne Stadium Concert",
     "summary": "It took three attempts at \"Welcome to the Jungle\" before the band's Marvel Stadium concert got going.",
     "category": "industry-news",
@@ -27,94 +165,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.244Z"
+    "fetchedAt": "2026-12-13T10:44:57.087Z"
   },
   {
-    "id": "news-1797080170244-27",
-    "title": "Charli xcx Taking a Break From Her Solo Career to Write & Produce for Other Artists: ‘I Swear That’s Not a Lie This Time’",
-    "summary": "After releasing two albums in '26, it's a well-deserved pivot for the pop star. ",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-12T02:29:45.000Z",
-    "url": "https://www.billboard.com/music/pop/charli-xcx-2026-recap-solo-break-writing-artists-1236404277/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.244Z"
-  },
-  {
-    "id": "news-1797080170244-28",
-    "title": "8 Things We Learned From Ariana Grande’s ‘The Eternal Sunshine Diaries: The Making of the Tour’ Documentary",
-    "summary": "The Eternal Sunshine Tour film and an accompanying live album are set to arrive on Dec. 12. ",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-12T00:18:11.000Z",
-    "url": "https://www.billboard.com/lists/ariana-grande-eternal-sunshine-tour-diaries-documentary-recap/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.244Z"
-  },
-  {
-    "id": "news-1797080170244-29",
-    "title": "TOMORROW X TOGETHER Reminds Young People Their ‘Voices Matter’ at United Nations UNICEF Event",
-    "summary": "The boy band is the organization's global partner for youth mental health.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-11T22:50:47.000Z",
-    "url": "https://www.billboard.com/music/music-news/txt-speech-united-nations-unicef-80th-anniversary-event-1236404158/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.244Z"
-  },
-  {
-    "id": "news-1797080170244-30",
-    "title": "U2 2027: Here’s Where to Shop Affordable Greatest Show On Earth Tour Tickets Online",
-    "summary": "Starting on Aug. 13, the iconic rock band hits the road with tour dates across North America.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-11T22:37:25.000Z",
-    "url": "https://www.billboard.com/culture/product-recommendations/u2-2027-the-greatest-show-on-earth-tour-tickets-shop-online-1236403516/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.244Z"
-  },
-  {
-    "id": "news-1797080170244-31",
-    "title": "UMG & Temasek Form $800 Million JV to Buy Chinese Catalogs",
-    "summary": "The venture is pending approvals, but it underscores UMG's confidence in the world's fourth-largest music market.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-11T22:05:30.000Z",
-    "url": "https://www.billboard.com/pro/universal-music-buy-chinese-catalogs-temasek-jv/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.244Z"
-  },
-  {
-    "id": "news-1797080170244-32",
-    "title": "What Is the No. 1 Song on the Billboard Hot 100 Year-End Chart of 2026? | Billboard News",
-    "summary": "This is partner content.  Who scored the No. 1 song on the 2026 Billboard Hot 100 Year-End Chart? We count down the year’s top five and fans and artists share what makes these songs stand out. Tetris Kelly: Can you guess the top song of 2026? This is the Billboard Hot 100 Top Five for […]",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-11T22:04:47.000Z",
-    "url": "https://www.billboard.com/video/what-is-no-1-song-on-the-billboard-hot-100-year-end-chart/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.244Z"
-  },
-  {
-    "id": "news-1797080170243-20",
+    "id": "news-1797158697087-22",
     "title": "From Universal Music’s $800m China gambit to Vevo’s shock shutdown… it’s MBW’s Weekly Round-Up",
     "summary": "The biggest headlines from the past few days...\nSource",
     "category": "industry-news",
@@ -125,10 +179,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.243Z"
+    "fetchedAt": "2026-12-13T10:44:57.087Z"
   },
   {
-    "id": "news-1797080170244-21",
+    "id": "news-1797158697087-23",
     "title": "Universal Music Group and Temasek to form $800m joint venture to invest in music catalogs from Greater China",
     "summary": "Strait Music is the latest rights-buying JV between a major and a financial investor, following Sony's venture with GIC and Warner's with Bain Capital.\nSource",
     "category": "industry-news",
@@ -141,10 +195,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.244Z"
+    "fetchedAt": "2026-12-13T10:44:57.087Z"
   },
   {
-    "id": "news-1797080170242-0",
+    "id": "news-1797158697086-2",
     "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
     "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
     "category": "ai-research",
@@ -158,10 +212,10 @@
       "Research"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.243Z"
+    "fetchedAt": "2026-12-13T10:44:57.087Z"
   },
   {
-    "id": "news-1797080170243-9",
+    "id": "news-1797158697087-12",
     "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
     "summary": "Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster.\nThe post Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -172,10 +226,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.243Z"
+    "fetchedAt": "2026-12-13T10:44:57.087Z"
   },
   {
-    "id": "news-1797080170243-1",
+    "id": "news-1797158697087-3",
     "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
     "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
     "category": "ai-research",
@@ -189,10 +243,10 @@
       "Startup"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.243Z"
+    "fetchedAt": "2026-12-13T10:44:57.087Z"
   },
   {
-    "id": "news-1797080170243-10",
+    "id": "news-1797158697087-13",
     "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
     "summary": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO.\nThe post Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code appeared first on MarkTechPost.\n",
     "category": "tech-innovation",
@@ -205,10 +259,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.243Z"
+    "fetchedAt": "2026-12-13T10:44:57.087Z"
   },
   {
-    "id": "news-1797080170243-14",
+    "id": "news-1797158697087-17",
     "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
     "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
     "category": "tech-innovation",
@@ -221,10 +275,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.243Z"
+    "fetchedAt": "2026-12-13T10:44:57.087Z"
   },
   {
-    "id": "news-1797080170243-2",
+    "id": "news-1797158697087-4",
     "title": "Google engineer resigns over ‘reckless pace of AI development’",
     "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
     "category": "ai-research",
@@ -237,10 +291,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.243Z"
+    "fetchedAt": "2026-12-13T10:44:57.087Z"
   },
   {
-    "id": "news-1797080170243-15",
+    "id": "news-1797158697087-18",
     "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
     "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
     "category": "tech-innovation",
@@ -253,52 +307,6 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.243Z"
-  },
-  {
-    "id": "news-1797080170244-22",
-    "title": "MusiCares expands Resilience on the Road initiative for touring professionals, as Irving Azoff, Marty Hom and Coran Capshaw lead advisory group",
-    "summary": "Artists backing the initiative include Bruno Mars, Dave Matthews Band, Demi Lovato, Karol G, LCD Soundsystem, Leon Bridges, Matchbox Twenty, Nikki Glaser, Reba McEntire, Red Hot Chili Peppers, Rita Wilson, Taylor Hanson, and Tool, with more to be announced.\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-10T20:18:38.000Z",
-    "url": "https://www.musicbusinessworldwide.com/musicares-expands-resilience-on-the-road-initiative-for-touring-professionals-as-irving-azoff-marty-hom-and-coran-capshaw-lead-advisory-group/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.244Z"
-  },
-  {
-    "id": "news-1797080170244-23",
-    "title": "Bill Withers’ publisher reaches agreement in principle to settle copyright suit over Olivia Dean’s ‘I’ve Seen It’",
-    "summary": "The terms have not been disclosed, and the deal would end the case without a ruling on whether Dean's song copies Just the Two of Us.\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-10T20:16:41.000Z",
-    "url": "https://www.musicbusinessworldwide.com/bill-withers-publisher-reaches-agreement-in-principle-to-settle-copyright-suit-over-olivia-deans-ive-seen-it/",
-    "imageUrl": null,
-    "tags": [
-      "Copyright"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.244Z"
-  },
-  {
-    "id": "news-1797080170243-3",
-    "title": "Gemini in Chrome can now automatically apply saved AI skills",
-    "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-10T18:49:39.000Z",
-    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-12T12:56:10.243Z"
+    "fetchedAt": "2026-12-13T10:44:57.087Z"
   }
 ]
