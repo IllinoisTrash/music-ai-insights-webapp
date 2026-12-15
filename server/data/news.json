@@ -1,48 +1,299 @@
 [
   {
-    "id": "news-1797247863906-29",
-    "title": "Mick Jagger & Bruce Springsteen Duet on ‘Beast of Burden’ at Star-Studded Smith & Watt Steakhouse Show",
-    "summary": "Patti Smith, Michael Stipe and Trey Anastasio also joined Chad Smith and Andrew Watt’s house band at New York’s Irving Plaza.",
+    "id": "news-1797356087938-23",
+    "title": "Vydia founder and CEO Roy LaManna exits; Co-Presidents Jenna Gaudio and Mark Gorman to lead gamma-owned company",
+    "summary": "LaManna launched the distribution platform in 2013 and sold it to Larry Jackson's gamma in December 2022\nSource",
     "category": "industry-news",
-    "source": "Billboard",
+    "source": "Music Business Worldwide",
     "author": "Unknown",
-    "publishedAt": "2026-12-14T04:58:04.000Z",
-    "url": "https://www.billboard.com/music/rock/mick-jagger-bruce-springsteen-smith-watt-steakhouse-irving-plaza-1236405366/",
+    "publishedAt": "2026-12-15T16:40:27.000Z",
+    "url": "https://www.musicbusinessworldwide.com/evydia-founder-and-ceo-roy-lamanna-exits-co-presidents-jenna-gaudio-and-mark-gorman-to-lead-gamma-owned-company/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.906Z"
+    "fetchedAt": "2026-12-15T17:34:47.938Z"
   },
   {
-    "id": "news-1797247863906-30",
-    "title": "Fans Choose JADE’s ‘Angel of My Dreams 222’ as This Week’s Favorite New Music",
-    "summary": "Her revamped version of the dance-pop banger (featuring KATSEYE’s Lara Raj) earned nearly 87% of the vote.",
-    "category": "industry-news",
-    "source": "Billboard",
+    "id": "news-1797356087937-0",
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
     "author": "Unknown",
-    "publishedAt": "2026-12-14T04:47:38.000Z",
-    "url": "https://www.billboard.com/music/pop/jade-angel-of-my-dreams-222-best-new-music-poll-results-1236405363/",
+    "publishedAt": "2026-12-15T15:11:14.000Z",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-15T17:34:47.937Z"
+  },
+  {
+    "id": "news-1797356087937-1",
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+    "category": "tech-innovation",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-15T14:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "imageUrl": null,
+    "tags": [
+      "AI",
+      "Startup"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-15T17:34:47.937Z"
+  },
+  {
+    "id": "news-1797356087937-2",
+    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-15T12:41:58.000Z",
+    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-15T17:34:47.937Z"
+  },
+  {
+    "id": "news-1797356087938-3",
+    "title": "Claude now lets you create widgets on iOS and Android",
+    "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store. ",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-15T12:24:20.000Z",
+    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.906Z"
+    "fetchedAt": "2026-12-15T17:34:47.938Z"
   },
   {
-    "id": "news-1797247863906-31",
-    "title": "Don Toliver Scores Second No. 1 Album on Billboard 200 With ‘NITROUS’",
-    "summary": "The set follows his first leader, OCTANE, in February.",
-    "category": "industry-news",
-    "source": "Billboard",
+    "id": "news-1797356087938-13",
+    "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
+    "summary": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model. It acts on voice or text and finishes OSWorld 2.1 tasks in about 2 minutes, down from 11.\nThe post OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac appeared first on MarkTechPost.\n",
+    "category": "ai-research",
+    "source": "MarkTechPost",
     "author": "Unknown",
-    "publishedAt": "2026-12-13T20:00:23.000Z",
-    "url": "https://www.billboard.com/music/chart-beat/don-toliver-nitrous-number-one-billboard-200-chart-1236405160/",
+    "publishedAt": "2026-12-15T11:01:02.000Z",
+    "url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-15T17:34:47.938Z"
+  },
+  {
+    "id": "news-1797356087938-17",
+    "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+    "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+    "category": "ai-research",
+    "source": "Wired AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-15T10:00:00.000Z",
+    "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-15T17:34:47.938Z"
+  },
+  {
+    "id": "news-1797356087938-24",
+    "title": "Virgin Music Group names Kuroneko founder Nicolas Pinault to lead its French operations, uniting FUGA, Integral, and Kuroneko",
+    "summary": "Pinault, who started Kuroneko in 2015, will take up the General Manager role on January 1, seven months after VMG acquired his company.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-15T09:01:17.000Z",
+    "url": "https://www.musicbusinessworldwide.com/virgin-music-group-names-kuroneko-founder-nicolas-pinault-to-lead-its-french-operations-uniting-fuga-integral-and-kuroneko/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.906Z"
+    "fetchedAt": "2026-12-15T17:34:47.938Z"
   },
   {
-    "id": "news-1797247863904-0",
+    "id": "news-1797356087938-25",
+    "title": "Warner Music Group names 10 executives to lead its unified global sync division under Ron Broitman",
+    "summary": "The appointments follow WMG's October merger of its recorded music and publishing sync teams.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-15T09:01:04.000Z",
+    "url": "https://www.musicbusinessworldwide.com/warner-music-group-names-10-executives-to-lead-its-unified-global-sync-division-under-ron-broitman/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-15T17:34:47.938Z"
+  },
+  {
+    "id": "news-1797356087938-4",
+    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+    "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-15T00:46:47.000Z",
+    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-15T17:34:47.938Z"
+  },
+  {
+    "id": "news-1797356087938-5",
+    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+    "summary": "Perplexity's pivot to enterprise AI is working.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-14T20:41:52.000Z",
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-15T17:34:47.938Z"
+  },
+  {
+    "id": "news-1797356087938-6",
+    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+    "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+    "category": "tech-innovation",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-14T19:32:28.000Z",
+    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-15T17:34:47.938Z"
+  },
+  {
+    "id": "news-1797356087938-7",
+    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+    "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-14T17:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-15T17:34:47.938Z"
+  },
+  {
+    "id": "news-1797356087938-26",
+    "title": "Rancho Humilde asks judge to reverse Fuerza Regida’s ‘seven-year rule’ win, or let it appeal immediately",
+    "summary": "Rancho also wants a court order stopping the band from taking music it has already recorded to another distributor while the case continues.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-14T12:22:16.000Z",
+    "url": "https://www.musicbusinessworldwide.com/rancho-humilde-asks-judge-to-reverse-fuerza-regidas-seven-year-rule-win-or-let-it-appeal-immediately/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-15T17:34:47.938Z"
+  },
+  {
+    "id": "news-1797356087938-27",
+    "title": "Sony Music Publishing acquires Geto Gold catalog of around 1,500 copyrights, including works by Fler and Sido",
+    "summary": "The deal puts Aggro Berlin's publishing legacy fully in Sony's hands, 18 years after the two sides first signed a co-publishing pact.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-14T12:21:51.000Z",
+    "url": "https://www.musicbusinessworldwide.com/sony-music-publishing-acquires-geto-gold-catalog-of-around-1500-copyrights-including-works-by-fler-and-sido/",
+    "imageUrl": null,
+    "tags": [
+      "Copyright"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-15T17:34:47.938Z"
+  },
+  {
+    "id": "news-1797356087939-28",
+    "title": "UMG’s hospitality arm to unveil UMusic Hotel Tulum and ODEA beach club on December 15",
+    "summary": "The 52-room hotel and 800-capacity beach club will open to the public in late December. They were originally due in the first week of the month.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-14T12:21:14.000Z",
+    "url": "https://www.musicbusinessworldwide.com/umgs-hospitality-arm-to-unveil-umusic-hotel-tulum-and-odea-beach-club-on-december-15/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-15T17:34:47.939Z"
+  },
+  {
+    "id": "news-1797356087939-29",
+    "title": "Warner Music hires Universal Music Greater China COO Vivian Xu to lead Warner Music China",
+    "summary": "Beijing-based Xu previously ran Sony's Columbia China label and will report to APAC President Lo Ting-Fai.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-14T12:20:31.000Z",
+    "url": "https://www.musicbusinessworldwide.com/warner-music-hires-universal-music-greater-china-coo-vivian-xu-to-lead-warner-music-china/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-15T17:34:47.939Z"
+  },
+  {
+    "id": "news-1797356087938-18",
+    "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+    "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+    "category": "tech-innovation",
+    "source": "Wired AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-14T12:00:00.000Z",
+    "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-15T17:34:47.938Z"
+  },
+  {
+    "id": "news-1797356087938-19",
+    "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+    "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+    "category": "tech-innovation",
+    "source": "Wired AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-14T11:30:00.000Z",
+    "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-15T17:34:47.938Z"
+  },
+  {
+    "id": "news-1797356087938-8",
     "title": "Claude users’ biggest request is AI safety",
     "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
     "category": "ai-research",
@@ -55,259 +306,6 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.904Z"
-  },
-  {
-    "id": "news-1797247863906-32",
-    "title": "Lee Majors, Star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ Dies at 87",
-    "summary": "The actor also sang “Unknown Stuntman,” the country-pop theme song from The Fall Guy.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-13T19:20:56.000Z",
-    "url": "https://www.billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.906Z"
-  },
-  {
-    "id": "news-1797247863906-33",
-    "title": "Deen Castronovo, Longtime Journey Drummer, Dies at 62",
-    "summary": "He joined Journey in 1998, taking over for Steve Smith, and remained the band’s drummer for nearly 20 years.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-13T17:42:27.000Z",
-    "url": "https://www.billboard.com/music/rock/deen-castronovo-death-journey-drummer-dies-obituary-1236405155/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.906Z"
-  },
-  {
-    "id": "news-1797247863904-1",
-    "title": "There’s more to the AI viking slop that’s circulating the internet",
-    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-13T16:00:00.000Z",
-    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.904Z"
-  },
-  {
-    "id": "news-1797247863904-2",
-    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-    "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-13T15:00:00.000Z",
-    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.905Z"
-  },
-  {
-    "id": "news-1797247863905-11",
-    "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
-    "summary": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, Chinchilla, InstructGPT and DeepSeek.\nThe post How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models appeared first on MarkTechPost.\n",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-13T11:27:32.000Z",
-    "url": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.905Z"
-  },
-  {
-    "id": "news-1797247863905-12",
-    "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
-    "summary": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1.\nThe post OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price appeared first on MarkTechPost.\n",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-13T03:17:46.000Z",
-    "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.905Z"
-  },
-  {
-    "id": "news-1797247863905-13",
-    "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
-    "summary": "Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text, and costs $0.24 per million input tokens.\nThe post Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI appeared first on MarkTechPost.\n",
-    "category": "tech-innovation",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-13T02:41:28.000Z",
-    "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.905Z"
-  },
-  {
-    "id": "news-1797247863905-3",
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-12T18:00:00.000Z",
-    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.905Z"
-  },
-  {
-    "id": "news-1797247863905-4",
-    "title": "OpenAI reportedly sees major revenue slowdown",
-    "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-    "category": "trends-analysis",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-12T17:27:55.000Z",
-    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.905Z"
-  },
-  {
-    "id": "news-1797247863905-17",
-    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-    "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-    "category": "tech-innovation",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-12T13:00:00.000Z",
-    "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.905Z"
-  },
-  {
-    "id": "news-1797247863905-18",
-    "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-    "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-    "category": "tech-innovation",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-12T10:30:00.000Z",
-    "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.905Z"
-  },
-  {
-    "id": "news-1797247863906-23",
-    "title": "From Universal Music’s $800m China gambit to Vevo’s shock shutdown… it’s MBW’s Weekly Round-Up",
-    "summary": "The biggest headlines from the past few days...\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-11T19:28:54.000Z",
-    "url": "https://www.musicbusinessworldwide.com/from-universal-musics-800m-china-gambit-to-vevos-shock-shutdown-its-mbws-weekly-round-up/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.906Z"
-  },
-  {
-    "id": "news-1797247863906-24",
-    "title": "Universal Music Group and Temasek to form $800m joint venture to invest in music catalogs from Greater China",
-    "summary": "Strait Music is the latest rights-buying JV between a major and a financial investor, following Sony's venture with GIC and Warner's with Bain Capital.\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-11T16:22:46.000Z",
-    "url": "https://www.musicbusinessworldwide.com/universal-music-group-and-temasek-to-form-800m-joint-venture-to-invest-in-music-catalogs-from-greater-china/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.906Z"
-  },
-  {
-    "id": "news-1797247863905-5",
-    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-    "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-11T16:05:06.000Z",
-    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.905Z"
-  },
-  {
-    "id": "news-1797247863905-14",
-    "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
-    "summary": "Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster.\nThe post Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding appeared first on MarkTechPost.\n",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-11T12:02:45.000Z",
-    "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.905Z"
-  },
-  {
-    "id": "news-1797247863905-6",
-    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-11T07:41:20.000Z",
-    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Startup"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-14T11:31:03.905Z"
+    "fetchedAt": "2026-12-15T17:34:47.938Z"
   }
 ]
