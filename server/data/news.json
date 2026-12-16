@@ -1,6 +1,158 @@
 [
   {
-    "id": "news-1797356087938-23",
+    "id": "news-1797417174551-31",
+    "title": "Fuerza Regida ‘Pisteando Con la Regida, Vol. 4’ Debuts at No. 1 on Top Regional Mexican Albums",
+    "summary": "The set also sends 12 debuts on the Hot Latin Songs chart.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-16T01:27:59.000Z",
+    "url": "https://www.billboard.com/music/chart-beat/fuerza-regida-pisteando-vol-4-top-regional-mexican-albums-1236407681/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-16T10:32:54.551Z"
+  },
+  {
+    "id": "news-1797417174551-32",
+    "title": "Nathan Leftenant, Founding Member of Cameo, Dies at 73",
+    "summary": "The funk musician's death was announced on Facebook by his former bandmates.  ",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-16T01:24:07.000Z",
+    "url": "https://www.billboard.com/music/music-news/nathan-leftenant-dead-cameo-1236407624/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-16T10:32:54.551Z"
+  },
+  {
+    "id": "news-1797417174550-13",
+    "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+    "summary": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks.\nThe post Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents appeared first on MarkTechPost.\n",
+    "category": "ai-research",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-16T01:13:58.000Z",
+    "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-16T10:32:54.550Z"
+  },
+  {
+    "id": "news-1797417174551-33",
+    "title": "Billboard’s Music Industry Events Calendar",
+    "summary": "A complete rundown of the most important events across the music business.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-16T01:11:00.000Z",
+    "url": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-16T10:32:54.551Z"
+  },
+  {
+    "id": "news-1797417174548-0",
+    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates. ",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-15T23:35:00.000Z",
+    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-16T10:32:54.549Z"
+  },
+  {
+    "id": "news-1797417174551-34",
+    "title": "Signed: Ellie Goulding Jumps to New Label After 17 Years; Lindsey Buckingham Is Secretly Canadian",
+    "summary": "Other recent artist signings include Dystinct, Presley Barker and Cassyette.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-15T23:28:25.000Z",
+    "url": "https://www.billboard.com/lists/ellie-goulding-new-record-label-music-artist-signings/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-16T10:32:54.551Z"
+  },
+  {
+    "id": "news-1797417174549-1",
+    "title": "A new kind of cyberattack is targeting coding agents",
+    "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-15T20:49:47.000Z",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-16T10:32:54.549Z"
+  },
+  {
+    "id": "news-1797417174549-2",
+    "title": "Will a cuter robot get physical AI into homes faster?",
+    "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-15T20:28:45.000Z",
+    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-16T10:32:54.549Z"
+  },
+  {
+    "id": "news-1797417174549-3",
+    "title": "AI agents are running into a busywork problem",
+    "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-15T19:48:51.000Z",
+    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-16T10:32:54.549Z"
+  },
+  {
+    "id": "news-1797417174551-23",
+    "title": "Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’",
+    "summary": "Google's newest music model plans each song before it generates a note, so users can rewrite a single verse or rework one instrument without starting over.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-15T18:14:11.000Z",
+    "url": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-16T10:32:54.551Z"
+  },
+  {
+    "id": "news-1797417174551-24",
     "title": "Vydia founder and CEO Roy LaManna exits; Co-Presidents Jenna Gaudio and Mark Gorman to lead gamma-owned company",
     "summary": "LaManna launched the distribution platform in 2013 and sold it to Larry Jackson's gamma in December 2022\nSource",
     "category": "industry-news",
@@ -11,10 +163,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.938Z"
+    "fetchedAt": "2026-12-16T10:32:54.551Z"
   },
   {
-    "id": "news-1797356087937-0",
+    "id": "news-1797417174549-4",
     "title": "Nvidia reportedly pauses AI chip shipments to China",
     "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
     "category": "ai-research",
@@ -27,10 +179,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.937Z"
+    "fetchedAt": "2026-12-16T10:32:54.549Z"
   },
   {
-    "id": "news-1797356087937-1",
+    "id": "news-1797417174549-5",
     "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
     "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
     "category": "tech-innovation",
@@ -44,12 +196,12 @@
       "Startup"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.937Z"
+    "fetchedAt": "2026-12-16T10:32:54.549Z"
   },
   {
-    "id": "news-1797356087937-2",
+    "id": "news-1797417174549-6",
     "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-    "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+    "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
     "category": "ai-research",
     "source": "TechCrunch AI",
     "author": "Unknown",
@@ -60,12 +212,12 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.937Z"
+    "fetchedAt": "2026-12-16T10:32:54.549Z"
   },
   {
-    "id": "news-1797356087938-3",
+    "id": "news-1797417174549-7",
     "title": "Claude now lets you create widgets on iOS and Android",
-    "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store. ",
+    "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
     "category": "ai-research",
     "source": "TechCrunch AI",
     "author": "Unknown",
@@ -74,10 +226,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.938Z"
+    "fetchedAt": "2026-12-16T10:32:54.549Z"
   },
   {
-    "id": "news-1797356087938-13",
+    "id": "news-1797417174550-14",
     "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
     "summary": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model. It acts on voice or text and finishes OSWorld 2.1 tasks in about 2 minutes, down from 11.\nThe post OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -90,10 +242,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.938Z"
+    "fetchedAt": "2026-12-16T10:32:54.550Z"
   },
   {
-    "id": "news-1797356087938-17",
+    "id": "news-1797417174550-17",
     "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
     "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
     "category": "ai-research",
@@ -106,10 +258,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.938Z"
+    "fetchedAt": "2026-12-16T10:32:54.550Z"
   },
   {
-    "id": "news-1797356087938-24",
+    "id": "news-1797417174551-25",
     "title": "Virgin Music Group names Kuroneko founder Nicolas Pinault to lead its French operations, uniting FUGA, Integral, and Kuroneko",
     "summary": "Pinault, who started Kuroneko in 2015, will take up the General Manager role on January 1, seven months after VMG acquired his company.\nSource",
     "category": "industry-news",
@@ -120,10 +272,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.938Z"
+    "fetchedAt": "2026-12-16T10:32:54.551Z"
   },
   {
-    "id": "news-1797356087938-25",
+    "id": "news-1797417174551-26",
     "title": "Warner Music Group names 10 executives to lead its unified global sync division under Ron Broitman",
     "summary": "The appointments follow WMG's October merger of its recorded music and publishing sync teams.\nSource",
     "category": "industry-news",
@@ -134,10 +286,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.938Z"
+    "fetchedAt": "2026-12-16T10:32:54.551Z"
   },
   {
-    "id": "news-1797356087938-4",
+    "id": "news-1797417174549-8",
     "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
     "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
     "category": "ai-research",
@@ -150,162 +302,6 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.938Z"
-  },
-  {
-    "id": "news-1797356087938-5",
-    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-    "summary": "Perplexity's pivot to enterprise AI is working.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-14T20:41:52.000Z",
-    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.938Z"
-  },
-  {
-    "id": "news-1797356087938-6",
-    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-    "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-    "category": "tech-innovation",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-14T19:32:28.000Z",
-    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.938Z"
-  },
-  {
-    "id": "news-1797356087938-7",
-    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-    "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-14T17:00:00.000Z",
-    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.938Z"
-  },
-  {
-    "id": "news-1797356087938-26",
-    "title": "Rancho Humilde asks judge to reverse Fuerza Regida’s ‘seven-year rule’ win, or let it appeal immediately",
-    "summary": "Rancho also wants a court order stopping the band from taking music it has already recorded to another distributor while the case continues.\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-14T12:22:16.000Z",
-    "url": "https://www.musicbusinessworldwide.com/rancho-humilde-asks-judge-to-reverse-fuerza-regidas-seven-year-rule-win-or-let-it-appeal-immediately/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.938Z"
-  },
-  {
-    "id": "news-1797356087938-27",
-    "title": "Sony Music Publishing acquires Geto Gold catalog of around 1,500 copyrights, including works by Fler and Sido",
-    "summary": "The deal puts Aggro Berlin's publishing legacy fully in Sony's hands, 18 years after the two sides first signed a co-publishing pact.\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-14T12:21:51.000Z",
-    "url": "https://www.musicbusinessworldwide.com/sony-music-publishing-acquires-geto-gold-catalog-of-around-1500-copyrights-including-works-by-fler-and-sido/",
-    "imageUrl": null,
-    "tags": [
-      "Copyright"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.938Z"
-  },
-  {
-    "id": "news-1797356087939-28",
-    "title": "UMG’s hospitality arm to unveil UMusic Hotel Tulum and ODEA beach club on December 15",
-    "summary": "The 52-room hotel and 800-capacity beach club will open to the public in late December. They were originally due in the first week of the month.\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-14T12:21:14.000Z",
-    "url": "https://www.musicbusinessworldwide.com/umgs-hospitality-arm-to-unveil-umusic-hotel-tulum-and-odea-beach-club-on-december-15/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.939Z"
-  },
-  {
-    "id": "news-1797356087939-29",
-    "title": "Warner Music hires Universal Music Greater China COO Vivian Xu to lead Warner Music China",
-    "summary": "Beijing-based Xu previously ran Sony's Columbia China label and will report to APAC President Lo Ting-Fai.\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-14T12:20:31.000Z",
-    "url": "https://www.musicbusinessworldwide.com/warner-music-hires-universal-music-greater-china-coo-vivian-xu-to-lead-warner-music-china/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.939Z"
-  },
-  {
-    "id": "news-1797356087938-18",
-    "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-    "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
-    "category": "tech-innovation",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-14T12:00:00.000Z",
-    "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.938Z"
-  },
-  {
-    "id": "news-1797356087938-19",
-    "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-    "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
-    "category": "tech-innovation",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-14T11:30:00.000Z",
-    "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.938Z"
-  },
-  {
-    "id": "news-1797356087938-8",
-    "title": "Claude users’ biggest request is AI safety",
-    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-13T19:33:17.000Z",
-    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-15T17:34:47.938Z"
+    "fetchedAt": "2026-12-16T10:32:54.549Z"
   }
 ]
