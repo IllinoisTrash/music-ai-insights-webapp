@@ -1,307 +1,316 @@
 [
   {
-    "id": "news-1797417174551-31",
-    "title": "Fuerza Regida ‘Pisteando Con la Regida, Vol. 4’ Debuts at No. 1 on Top Regional Mexican Albums",
-    "summary": "The set also sends 12 debuts on the Hot Latin Songs chart.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-16T01:27:59.000Z",
-    "url": "https://www.billboard.com/music/chart-beat/fuerza-regida-pisteando-vol-4-top-regional-mexican-albums-1236407681/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.551Z"
-  },
-  {
-    "id": "news-1797417174551-32",
-    "title": "Nathan Leftenant, Founding Member of Cameo, Dies at 73",
-    "summary": "The funk musician's death was announced on Facebook by his former bandmates.  ",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-16T01:24:07.000Z",
-    "url": "https://www.billboard.com/music/music-news/nathan-leftenant-dead-cameo-1236407624/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.551Z"
-  },
-  {
-    "id": "news-1797417174550-13",
-    "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
-    "summary": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks.\nThe post Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents appeared first on MarkTechPost.\n",
+    "id": "news-1797479553409-13",
+    "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
+    "summary": "We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights.\nThe post Best AI Decision Models in 2026: 10 Models Ranked and Compared appeared first on MarkTechPost.\n",
     "category": "ai-research",
     "source": "MarkTechPost",
     "author": "Unknown",
-    "publishedAt": "2026-12-16T01:13:58.000Z",
-    "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+    "publishedAt": "2026-12-17T02:26:09.000Z",
+    "url": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
     "imageUrl": null,
     "tags": [
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.550Z"
+    "fetchedAt": "2026-12-17T03:52:33.409Z"
   },
   {
-    "id": "news-1797417174551-33",
+    "id": "news-1797479553410-28",
+    "title": "Music Sustainability Summit 2027 Initial Program Revealed: Extreme Weather, Cutting Waste & More",
+    "summary": "The event returns to Los Angeles on April 13.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-17T01:11:59.000Z",
+    "url": "https://www.billboard.com/pro/music-sustainability-summit-2027-initial-program/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-17T03:52:33.410Z"
+  },
+  {
+    "id": "news-1797479553408-0",
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps. ",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-17T01:09:22.000Z",
+    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-17T03:52:33.408Z"
+  },
+  {
+    "id": "news-1797479553410-29",
     "title": "Billboard’s Music Industry Events Calendar",
     "summary": "A complete rundown of the most important events across the music business.",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-16T01:11:00.000Z",
+    "publishedAt": "2026-12-17T00:41:00.000Z",
     "url": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.551Z"
+    "fetchedAt": "2026-12-17T03:52:33.410Z"
   },
   {
-    "id": "news-1797417174548-0",
-    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-    "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates. ",
+    "id": "news-1797479553408-1",
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
     "category": "ai-research",
     "source": "TechCrunch AI",
     "author": "Unknown",
-    "publishedAt": "2026-12-15T23:35:00.000Z",
-    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "publishedAt": "2026-12-17T00:21:58.000Z",
+    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
     "imageUrl": null,
     "tags": [
-      "AI"
+      "AI",
+      "Research"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.549Z"
+    "fetchedAt": "2026-12-17T03:52:33.409Z"
   },
   {
-    "id": "news-1797417174551-34",
-    "title": "Signed: Ellie Goulding Jumps to New Label After 17 Years; Lindsey Buckingham Is Secretly Canadian",
-    "summary": "Other recent artist signings include Dystinct, Presley Barker and Cassyette.",
+    "id": "news-1797479553410-30",
+    "title": "hrtz.wav Is Billboard’s K-Pop Up & Comer of the Month for December: Exclusive Photos",
+    "summary": "Billboard Korea caught up with hrtz.wav to hear about the most memorable moments of their debut year & the musical waves they plan to make heading into 2027.",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-15T23:28:25.000Z",
-    "url": "https://www.billboard.com/lists/ellie-goulding-new-record-label-music-artist-signings/",
+    "publishedAt": "2026-12-17T00:00:55.000Z",
+    "url": "https://www.billboard.com/photos/hrtz-wav-k-pop-up-and-comer-december-photos-1236406071/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.551Z"
+    "fetchedAt": "2026-12-17T03:52:33.410Z"
   },
   {
-    "id": "news-1797417174549-1",
-    "title": "A new kind of cyberattack is targeting coding agents",
-    "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-15T20:49:47.000Z",
-    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.549Z"
-  },
-  {
-    "id": "news-1797417174549-2",
-    "title": "Will a cuter robot get physical AI into homes faster?",
-    "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-15T20:28:45.000Z",
-    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.549Z"
-  },
-  {
-    "id": "news-1797417174549-3",
-    "title": "AI agents are running into a busywork problem",
-    "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-15T19:48:51.000Z",
-    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.549Z"
-  },
-  {
-    "id": "news-1797417174551-23",
-    "title": "Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’",
-    "summary": "Google's newest music model plans each song before it generates a note, so users can rewrite a single verse or rework one instrument without starting over.\nSource",
+    "id": "news-1797479553410-31",
+    "title": "Meek Mill Producer Jahlil Beats Sued for Taking New Roc Nation Advance After Catalog Sale",
+    "summary": "The estate of late publishing executive Caroline Bienstock claims the producer breached the terms of a $900,000 royalty deal.",
     "category": "industry-news",
-    "source": "Music Business Worldwide",
+    "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-15T18:14:11.000Z",
-    "url": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/",
+    "publishedAt": "2026-12-16T23:28:43.000Z",
+    "url": "https://www.billboard.com/pro/meek-mill-producer-jahlil-beats-lawsuit-roc-nation-advance/",
     "imageUrl": null,
     "tags": [
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.551Z"
+    "fetchedAt": "2026-12-17T03:52:33.410Z"
   },
   {
-    "id": "news-1797417174551-24",
-    "title": "Vydia founder and CEO Roy LaManna exits; Co-Presidents Jenna Gaudio and Mark Gorman to lead gamma-owned company",
-    "summary": "LaManna launched the distribution platform in 2013 and sold it to Larry Jackson's gamma in December 2022\nSource",
+    "id": "news-1797479553410-32",
+    "title": "Olivia Rodrigo Reveals She Wrote Roughly 250 Songs for Her Album That ‘Will Never See the Light of Day’",
+    "summary": "\"It's just in my phone, and no one will ever see it,\" the pop star says on 60 Minutes.",
     "category": "industry-news",
-    "source": "Music Business Worldwide",
+    "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-15T16:40:27.000Z",
-    "url": "https://www.musicbusinessworldwide.com/evydia-founder-and-ceo-roy-lamanna-exits-co-presidents-jenna-gaudio-and-mark-gorman-to-lead-gamma-owned-company/",
+    "publishedAt": "2026-12-16T23:18:32.000Z",
+    "url": "https://www.billboard.com/music/music-news/olivia-rodrigo-wrote-250-songs-album-never-release-1236408525/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.551Z"
+    "fetchedAt": "2026-12-17T03:52:33.410Z"
   },
   {
-    "id": "news-1797417174549-4",
-    "title": "Nvidia reportedly pauses AI chip shipments to China",
-    "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+    "id": "news-1797479553410-23",
+    "title": "Superfans, Spotify, and Sabrina Carpenter: 7 things I learned from Sir Lucian Grainge.",
+    "summary": "Tim's Take: A recap of MBW's exclusive public interview with the Chairman and CEO of Universal Music Group\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-16T20:51:13.000Z",
+    "url": "https://www.musicbusinessworldwide.com/7-things-i-learned-from-sir-lucian-grainge/",
+    "imageUrl": null,
+    "tags": [
+      "Spotify",
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-17T03:52:33.410Z"
+  },
+  {
+    "id": "news-1797479553409-2",
+    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
     "category": "ai-research",
     "source": "TechCrunch AI",
     "author": "Unknown",
-    "publishedAt": "2026-12-15T15:11:14.000Z",
-    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "publishedAt": "2026-12-16T20:48:54.000Z",
+    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
     "imageUrl": null,
     "tags": [
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.549Z"
+    "fetchedAt": "2026-12-17T03:52:33.409Z"
   },
   {
-    "id": "news-1797417174549-5",
-    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-    "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+    "id": "news-1797479553409-17",
+    "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+    "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
     "category": "tech-innovation",
+    "source": "Wired AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-16T20:45:00.000Z",
+    "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-17T03:52:33.410Z"
+  },
+  {
+    "id": "news-1797479553409-3",
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+    "category": "ai-research",
     "source": "TechCrunch AI",
     "author": "Unknown",
-    "publishedAt": "2026-12-15T14:00:00.000Z",
-    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "publishedAt": "2026-12-16T20:38:07.000Z",
+    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-17T03:52:33.409Z"
+  },
+  {
+    "id": "news-1797479553409-4",
+    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+    "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings. ",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-16T18:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
     "imageUrl": null,
     "tags": [
       "AI",
       "Startup"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.549Z"
+    "fetchedAt": "2026-12-17T03:52:33.409Z"
   },
   {
-    "id": "news-1797417174549-6",
-    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-    "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+    "id": "news-1797479553409-5",
+    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+    "category": "tech-innovation",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-16T17:39:53.000Z",
+    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-17T03:52:33.409Z"
+  },
+  {
+    "id": "news-1797479553409-6",
+    "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+    "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+    "category": "tech-innovation",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-16T15:54:58.000Z",
+    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-17T03:52:33.409Z"
+  },
+  {
+    "id": "news-1797479553409-7",
+    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+    "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
     "category": "ai-research",
     "source": "TechCrunch AI",
     "author": "Unknown",
-    "publishedAt": "2026-12-15T12:41:58.000Z",
-    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "publishedAt": "2026-12-16T14:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
     "imageUrl": null,
     "tags": [
-      "AI"
+      "AI",
+      "Generative AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.549Z"
+    "fetchedAt": "2026-12-17T03:52:33.409Z"
   },
   {
-    "id": "news-1797417174549-7",
-    "title": "Claude now lets you create widgets on iOS and Android",
-    "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-15T12:24:20.000Z",
-    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.549Z"
-  },
-  {
-    "id": "news-1797417174550-14",
-    "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
-    "summary": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model. It acts on voice or text and finishes OSWorld 2.1 tasks in about 2 minutes, down from 11.\nThe post OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac appeared first on MarkTechPost.\n",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-15T11:01:02.000Z",
-    "url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.550Z"
-  },
-  {
-    "id": "news-1797417174550-17",
-    "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-    "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
-    "category": "ai-research",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-15T10:00:00.000Z",
-    "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.550Z"
-  },
-  {
-    "id": "news-1797417174551-25",
-    "title": "Virgin Music Group names Kuroneko founder Nicolas Pinault to lead its French operations, uniting FUGA, Integral, and Kuroneko",
-    "summary": "Pinault, who started Kuroneko in 2015, will take up the General Manager role on January 1, seven months after VMG acquired his company.\nSource",
+    "id": "news-1797479553410-24",
+    "title": "Supernatural, the VR fitness app spun out of Meta, partners with Tuned Global to power the music behind its workouts",
+    "summary": "Supernatural relaunched as an independent service in October, and Tuned Global now handles its catalog hosting, playlist management, and rights alerts.\nSource",
     "category": "industry-news",
     "source": "Music Business Worldwide",
     "author": "Unknown",
-    "publishedAt": "2026-12-15T09:01:17.000Z",
-    "url": "https://www.musicbusinessworldwide.com/virgin-music-group-names-kuroneko-founder-nicolas-pinault-to-lead-its-french-operations-uniting-fuga-integral-and-kuroneko/",
+    "publishedAt": "2026-12-16T11:50:10.000Z",
+    "url": "https://www.musicbusinessworldwide.com/supernatural-the-vr-fitness-app-spun-out-of-meta-partners-with-tuned-global-to-power-the-music-behind-its-workouts/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.551Z"
+    "fetchedAt": "2026-12-17T03:52:33.410Z"
   },
   {
-    "id": "news-1797417174551-26",
-    "title": "Warner Music Group names 10 executives to lead its unified global sync division under Ron Broitman",
-    "summary": "The appointments follow WMG's October merger of its recorded music and publishing sync teams.\nSource",
+    "id": "news-1797479553410-25",
+    "title": "Suno rolls out v6.1 AI music models after users complain of ‘muffled audio’",
+    "summary": "Suno says v6.1 keeps quality steadier through longer songs and follows prompts more closely, at no extra cost to subscribers.\nSource",
     "category": "industry-news",
     "source": "Music Business Worldwide",
     "author": "Unknown",
-    "publishedAt": "2026-12-15T09:01:04.000Z",
-    "url": "https://www.musicbusinessworldwide.com/warner-music-group-names-10-executives-to-lead-its-unified-global-sync-division-under-ron-broitman/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.551Z"
-  },
-  {
-    "id": "news-1797417174549-8",
-    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-    "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-15T00:46:47.000Z",
-    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "publishedAt": "2026-12-16T11:43:08.000Z",
+    "url": "https://www.musicbusinessworldwide.com/suno-rolls-out-v6-1-ai-music-models-after-users-complain-of-muffled-audio/",
     "imageUrl": null,
     "tags": [
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-16T10:32:54.549Z"
+    "fetchedAt": "2026-12-17T03:52:33.410Z"
+  },
+  {
+    "id": "news-1797479553410-26",
+    "title": "Apple Music launches Selfie Sing, letting subscribers record and share karaoke videos",
+    "summary": "The feature switches on the iPhone's front camera and displays the track's lyrics on screen.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-16T11:20:58.000Z",
+    "url": "https://www.musicbusinessworldwide.com/apple-music-launches-selfie-sing-letting-subscribers-record-and-share-karaoke-videos/",
+    "imageUrl": null,
+    "tags": [
+      "Apple Music"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-17T03:52:33.410Z"
+  },
+  {
+    "id": "news-1797479553410-27",
+    "title": "Live Nation’s mid-sized venue push reaches Chile with 4,800-capacity Bci Music Hall",
+    "summary": "Developed with DG Medios above Metro de Santiago's Ñuñoa station, the venue is expected to open in the second half of 2028.\nSource",
+    "category": "industry-news",
+    "source": "Music Business Worldwide",
+    "author": "Unknown",
+    "publishedAt": "2026-12-16T11:14:10.000Z",
+    "url": "https://www.musicbusinessworldwide.com/live-nations-mid-sized-venue-push-reaches-chile-with-4800-capacity-bci-music-hall/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-17T03:52:33.410Z"
   }
 ]
