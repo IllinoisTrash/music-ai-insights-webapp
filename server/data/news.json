@@ -1,6 +1,130 @@
 [
   {
-    "id": "news-1797649349576-31",
+    "id": "news-1797734881812-31",
+    "title": "Timothée Chalamet & Charli xcx on ‘SNL’: How to Watch ‘Saturday Night Live’s’ Christmas Episode Online Free",
+    "summary": "Livestream the Dune 3 actor host & English singer-songwriter perform on Dec. 19 — watch live online for free.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-20T02:30:00.000Z",
+    "url": "https://www.billboard.com/culture/product-recommendations/watch-snl-2026-timothee-chalamet-charli-xcx-live-online-free-1236410215/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-20T02:48:01.812Z"
+  },
+  {
+    "id": "news-1797734881812-32",
+    "title": "Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’",
+    "summary": "The singer-songwriter scored her first solo Grammy nod for best R&B album for When the City Sleeps.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-19T21:46:30.000Z",
+    "url": "https://www.billboard.com/music/rb-hip-hop/alex-isley-family-legacy-grammy-nomination-interview-1236410845/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-20T02:48:01.812Z"
+  },
+  {
+    "id": "news-1797734881811-0",
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "category": "tech-innovation",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-19T20:43:28.000Z",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-20T02:48:01.811Z"
+  },
+  {
+    "id": "news-1797734881811-1",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-19T20:05:57.000Z",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "imageUrl": null,
+    "tags": [
+      "AI",
+      "Research"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-20T02:48:01.811Z"
+  },
+  {
+    "id": "news-1797734881812-12",
+    "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+    "summary": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan.\nThe post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost.\n",
+    "category": "tech-innovation",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-19T18:34:00.000Z",
+    "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+    "imageUrl": null,
+    "tags": [
+      "AI",
+      "Streaming"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-20T02:48:01.812Z"
+  },
+  {
+    "id": "news-1797734881812-33",
+    "title": "Goyo Nurtures the Next Generation of Colombian Musicians & More Uplifting Moments in Latin Music",
+    "summary": "Plus, Ricardo Arjona honors his late father with a mariachi serenade and Shakira dances cumbia with Barranquilla’s young Carnival queen.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-19T15:00:00.000Z",
+    "url": "https://www.billboard.com/music/latin/goyo-nurtures-next-gen-colombian-musicians-uplifting-moments-1236410183/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-20T02:48:01.812Z"
+  },
+  {
+    "id": "news-1797734881812-18",
+    "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+    "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+    "category": "tech-innovation",
+    "source": "Wired AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-19T11:00:00.000Z",
+    "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-20T02:48:01.812Z"
+  },
+  {
+    "id": "news-1797734881812-13",
+    "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+    "summary": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction.\nThe post Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall appeared first on MarkTechPost.\n",
+    "category": "tech-innovation",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-19T09:26:59.000Z",
+    "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-20T02:48:01.812Z"
+  },
+  {
+    "id": "news-1797734881812-34",
     "title": "In Canada: Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026",
     "summary": "Also this week: an Avril Lavigne \"I'm With You\" trend and brisk sales for Angine de Poitrine's Vol. II.",
     "category": "industry-news",
@@ -11,10 +135,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.576Z"
+    "fetchedAt": "2026-12-20T02:48:01.812Z"
   },
   {
-    "id": "news-1797649349576-32",
+    "id": "news-1797734881812-35",
     "title": "Sia Revives Her Personal ‘Survivor’ Cash Prize to Reward Castaway Whose Family Story ‘Moved’ Her",
     "summary": "The pop singer/songwriter gifted Ori Jean-Charles $100,000, five seasons after retiring her regular Sia Prize.",
     "category": "industry-news",
@@ -25,10 +149,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.576Z"
+    "fetchedAt": "2026-12-20T02:48:01.812Z"
   },
   {
-    "id": "news-1797649349576-33",
+    "id": "news-1797734881812-36",
     "title": "From Stray Kids to Jeezy & Metro Boomin to Vybz Kartel, Which New Music Release Is Your Favorite This Week? Vote!",
     "summary": "Rex Orange Country, Herencia de Grandes and Corridos del Rey & Mike Bahía also dropped new music. ",
     "category": "industry-news",
@@ -39,40 +163,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.576Z"
+    "fetchedAt": "2026-12-20T02:48:01.812Z"
   },
   {
-    "id": "news-1797649349576-34",
-    "title": "Lizzo Sued by Big Freedia Over Interpolation on ‘My Face Hurts From Smiling’ Mixtape",
-    "summary": "The New Orleans bounce music artist alleges Lizzo did not get a license to copy her 2003 song “Gin in My System.”",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-19T00:35:46.000Z",
-    "url": "https://www.billboard.com/pro/lizzo-lawsuit-big-freedia-interpolation-rap-mixtape/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.576Z"
-  },
-  {
-    "id": "news-1797649349576-35",
-    "title": "Ex-Spotify Music Head Jeremy Erlich Talks ALTA Music Group, Launching JENNIE to Solo Stardom & More",
-    "summary": "Over the last two years, the veteran executive — who also worked at Interscope — has built a roster of 19 artists at ALTA and launched a publishing division.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-19T00:04:14.000Z",
-    "url": "https://www.billboard.com/pro/ex-spotify-music-head-jeremy-erlich-alta-jennie/",
-    "imageUrl": null,
-    "tags": [
-      "Spotify"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.576Z"
-  },
-  {
-    "id": "news-1797649349574-0",
+    "id": "news-1797734881811-2",
     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
     "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
     "category": "ai-research",
@@ -85,10 +179,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.574Z"
+    "fetchedAt": "2026-12-20T02:48:01.811Z"
   },
   {
-    "id": "news-1797649349574-1",
+    "id": "news-1797734881811-3",
     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
     "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
     "category": "ai-research",
@@ -101,10 +195,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.574Z"
+    "fetchedAt": "2026-12-20T02:48:01.811Z"
   },
   {
-    "id": "news-1797649349574-2",
+    "id": "news-1797734881811-4",
     "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
     "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
     "category": "ai-research",
@@ -118,10 +212,10 @@
       "Research"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.574Z"
+    "fetchedAt": "2026-12-20T02:48:01.811Z"
   },
   {
-    "id": "news-1797649349576-26",
+    "id": "news-1797734881812-26",
     "title": "Universal sues mushroom coffee brand Ryze over ‘hundreds’ of unlicensed uses of its music in social media ads",
     "summary": "The lawsuit is the latest in a series of cases brought by music companies against brands over music used in social media marketing.\nSource",
     "category": "industry-news",
@@ -134,10 +228,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.576Z"
+    "fetchedAt": "2026-12-20T02:48:01.812Z"
   },
   {
-    "id": "news-1797649349576-27",
+    "id": "news-1797734881812-27",
     "title": "The MBW Podcast: Sir Lucian Grainge, Reservoir, Frank Sinatra, Moneyballing",
     "summary": "It's available to watch/listen to right here, or on your favorite podcast platform now (Spotify, YouTube, Apple Podcasts, etc.)\nSource",
     "category": "industry-news",
@@ -151,10 +245,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.576Z"
+    "fetchedAt": "2026-12-20T02:48:01.812Z"
   },
   {
-    "id": "news-1797649349576-28",
+    "id": "news-1797734881812-28",
     "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
     "summary": "Create, which is majority-owned by its founders, completed a fundraise of more than USD $450 million in equity and debt in March, at a valuation of USD $2.2 billion\nSource",
     "category": "industry-news",
@@ -168,10 +262,10 @@
       "Copyright"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.576Z"
+    "fetchedAt": "2026-12-20T02:48:01.812Z"
   },
   {
-    "id": "news-1797649349574-3",
+    "id": "news-1797734881811-5",
     "title": "OpenAI adds live video chat to ChatGPT",
     "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
     "category": "ai-research",
@@ -184,10 +278,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.574Z"
+    "fetchedAt": "2026-12-20T02:48:01.811Z"
   },
   {
-    "id": "news-1797649349576-17",
+    "id": "news-1797734881812-19",
     "title": "A Kill Switch for AI Chips Is a Security Nightmare",
     "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
     "category": "tech-innovation",
@@ -200,10 +294,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.576Z"
+    "fetchedAt": "2026-12-20T02:48:01.812Z"
   },
   {
-    "id": "news-1797649349576-18",
+    "id": "news-1797734881812-20",
     "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
     "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
     "category": "tech-innovation",
@@ -216,104 +310,6 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.576Z"
-  },
-  {
-    "id": "news-1797649349575-11",
-    "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
-    "summary": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs.\nThe post Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To appeared first on MarkTechPost.\n",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-18T11:58:44.000Z",
-    "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.575Z"
-  },
-  {
-    "id": "news-1797649349576-19",
-    "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-    "summary": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
-    "category": "ai-research",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-18T10:30:00.000Z",
-    "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.576Z"
-  },
-  {
-    "id": "news-1797649349575-12",
-    "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
-    "summary": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA.\nThe post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on MarkTechPost.\n",
-    "category": "tech-innovation",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-18T08:24:50.000Z",
-    "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.575Z"
-  },
-  {
-    "id": "news-1797649349574-4",
-    "title": "Thinking Machines launches its real-time AI model in limited preview",
-    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-18T01:32:25.000Z",
-    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.575Z"
-  },
-  {
-    "id": "news-1797649349576-20",
-    "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-    "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
-    "category": "ai-research",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-17T21:19:42.000Z",
-    "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.576Z"
-  },
-  {
-    "id": "news-1797649349576-21",
-    "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-    "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-    "category": "ai-research",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-17T18:42:51.000Z",
-    "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-19T03:02:29.576Z"
+    "fetchedAt": "2026-12-20T02:48:01.812Z"
   }
 ]
