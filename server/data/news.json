@@ -1,6 +1,144 @@
 [
   {
-    "id": "news-1797734881812-31",
+    "id": "news-1797822243211-0",
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-21T01:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-21T03:04:03.211Z"
+  },
+  {
+    "id": "news-1797822243211-1",
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "summary": "\"If it replaces human creativity, then there's a problem.\"",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-20T21:48:42.000Z",
+    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-21T03:04:03.211Z"
+  },
+  {
+    "id": "news-1797822243212-31",
+    "title": "Fans Choose Stray Kids’ ‘Irreplaceable’ as This Week’s Favorite New Music",
+    "summary": "The group's new single brought in more than 92% of the vote.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-20T21:34:19.000Z",
+    "url": "https://www.billboard.com/music/music-news/stray-kids-irreplaceable-best-new-music-poll-results-1236410864/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-21T03:04:03.212Z"
+  },
+  {
+    "id": "news-1797822243211-2",
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-20T17:26:34.000Z",
+    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-21T03:04:03.211Z"
+  },
+  {
+    "id": "news-1797822243211-3",
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-20T16:10:00.000Z",
+    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-21T03:04:03.212Z"
+  },
+  {
+    "id": "news-1797822243212-13",
+    "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+    "summary": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10 durable execution engines. Mastra (1.91.0, Apache 2.0 core) is the […]\nThe post Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra appeared first on MarkTech",
+    "category": "ai-research",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-20T15:20:41.000Z",
+    "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-21T03:04:03.212Z"
+  },
+  {
+    "id": "news-1797822243212-32",
+    "title": "Charli xcx Performs ‘Camera,’ ‘Wall of Sound’ & ‘House’ on ‘SNL’",
+    "summary": "The singer pulled from Music, Fashion, Film and her Wuthering Heights soundtrack for the Dec. 19 episode hosted by Timothée Chalamet.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-20T07:44:00.000Z",
+    "url": "https://www.billboard.com/music/pop/charli-xcx-snl-performance-timothee-chalamet-december-2026-1236410883/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-21T03:04:03.212Z"
+  },
+  {
+    "id": "news-1797822243212-14",
+    "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+    "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs.\nThe post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appeared first on MarkTechPost.\n",
+    "category": "ai-research",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-20T06:17:58.000Z",
+    "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+    "imageUrl": null,
+    "tags": [
+      "Research"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-21T03:04:03.212Z"
+  },
+  {
+    "id": "news-1797822243212-33",
+    "title": "Yelawolf on ‘45,’ Creative Freedom and the Art of Not Saying Too Much",
+    "summary": "With his new album '45,' the Alabama artist opens up about aging in hip-hop, his creative pursuits beyond music and why he's already finished his next record.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-20T05:48:42.000Z",
+    "url": "https://www.billboard.com/music/rb-hip-hop/yelawolf-45-album-interview-1236410759/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-21T03:04:03.212Z"
+  },
+  {
+    "id": "news-1797822243212-34",
     "title": "Timothée Chalamet & Charli xcx on ‘SNL’: How to Watch ‘Saturday Night Live’s’ Christmas Episode Online Free",
     "summary": "Livestream the Dune 3 actor host & English singer-songwriter perform on Dec. 19 — watch live online for free.",
     "category": "industry-news",
@@ -11,10 +149,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.812Z"
+    "fetchedAt": "2026-12-21T03:04:03.212Z"
   },
   {
-    "id": "news-1797734881812-32",
+    "id": "news-1797822243212-35",
     "title": "Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’",
     "summary": "The singer-songwriter scored her first solo Grammy nod for best R&B album for When the City Sleeps.",
     "category": "industry-news",
@@ -25,10 +163,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.812Z"
+    "fetchedAt": "2026-12-21T03:04:03.212Z"
   },
   {
-    "id": "news-1797734881811-0",
+    "id": "news-1797822243212-4",
     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
     "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
     "category": "tech-innovation",
@@ -41,10 +179,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.811Z"
+    "fetchedAt": "2026-12-21T03:04:03.212Z"
   },
   {
-    "id": "news-1797734881811-1",
+    "id": "news-1797822243212-5",
     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
     "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
     "category": "ai-research",
@@ -58,10 +196,10 @@
       "Research"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.811Z"
+    "fetchedAt": "2026-12-21T03:04:03.212Z"
   },
   {
-    "id": "news-1797734881812-12",
+    "id": "news-1797822243212-15",
     "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
     "summary": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan.\nThe post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost.\n",
     "category": "tech-innovation",
@@ -75,10 +213,10 @@
       "Streaming"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.812Z"
+    "fetchedAt": "2026-12-21T03:04:03.212Z"
   },
   {
-    "id": "news-1797734881812-33",
+    "id": "news-1797822243212-36",
     "title": "Goyo Nurtures the Next Generation of Colombian Musicians & More Uplifting Moments in Latin Music",
     "summary": "Plus, Ricardo Arjona honors his late father with a mariachi serenade and Shakira dances cumbia with Barranquilla’s young Carnival queen.",
     "category": "industry-news",
@@ -89,10 +227,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.812Z"
+    "fetchedAt": "2026-12-21T03:04:03.212Z"
   },
   {
-    "id": "news-1797734881812-18",
+    "id": "news-1797822243212-19",
     "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
     "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
     "category": "tech-innovation",
@@ -105,10 +243,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.812Z"
+    "fetchedAt": "2026-12-21T03:04:03.212Z"
   },
   {
-    "id": "news-1797734881812-13",
+    "id": "news-1797822243212-16",
     "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
     "summary": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction.\nThe post Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall appeared first on MarkTechPost.\n",
     "category": "tech-innovation",
@@ -121,52 +259,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.812Z"
+    "fetchedAt": "2026-12-21T03:04:03.212Z"
   },
   {
-    "id": "news-1797734881812-34",
-    "title": "In Canada: Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026",
-    "summary": "Also this week: an Avril Lavigne \"I'm With You\" trend and brisk sales for Angine de Poitrine's Vol. II.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-19T01:49:24.000Z",
-    "url": "https://www.billboard.com/pro/taylor-swift-canada-google-2026-song-searches-news/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.812Z"
-  },
-  {
-    "id": "news-1797734881812-35",
-    "title": "Sia Revives Her Personal ‘Survivor’ Cash Prize to Reward Castaway Whose Family Story ‘Moved’ Her",
-    "summary": "The pop singer/songwriter gifted Ori Jean-Charles $100,000, five seasons after retiring her regular Sia Prize.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-19T01:42:49.000Z",
-    "url": "https://www.billboard.com/culture/tv-film/sia-survivor-prize-winner-ori-jean-charles-1236410625/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.812Z"
-  },
-  {
-    "id": "news-1797734881812-36",
-    "title": "From Stray Kids to Jeezy & Metro Boomin to Vybz Kartel, Which New Music Release Is Your Favorite This Week? Vote!",
-    "summary": "Rex Orange Country, Herencia de Grandes and Corridos del Rey & Mike Bahía also dropped new music. ",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-19T00:45:27.000Z",
-    "url": "https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-vybz-kartel-new-music-poll-1236410579/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.812Z"
-  },
-  {
-    "id": "news-1797734881811-2",
+    "id": "news-1797822243212-6",
     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
     "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
     "category": "ai-research",
@@ -179,10 +275,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.811Z"
+    "fetchedAt": "2026-12-21T03:04:03.212Z"
   },
   {
-    "id": "news-1797734881811-3",
+    "id": "news-1797822243212-7",
     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
     "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
     "category": "ai-research",
@@ -195,10 +291,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.811Z"
+    "fetchedAt": "2026-12-21T03:04:03.212Z"
   },
   {
-    "id": "news-1797734881811-4",
+    "id": "news-1797822243212-8",
     "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
     "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
     "category": "ai-research",
@@ -212,104 +308,6 @@
       "Research"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.811Z"
-  },
-  {
-    "id": "news-1797734881812-26",
-    "title": "Universal sues mushroom coffee brand Ryze over ‘hundreds’ of unlicensed uses of its music in social media ads",
-    "summary": "The lawsuit is the latest in a series of cases brought by music companies against brands over music used in social media marketing.\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-18T18:53:59.000Z",
-    "url": "https://www.musicbusinessworldwide.com/universal-music-sues-mushroom-coffee-brand-ryze-over-hundreds-of-unlicensed-uses-of-its-music-in-social-media-ads/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.812Z"
-  },
-  {
-    "id": "news-1797734881812-27",
-    "title": "The MBW Podcast: Sir Lucian Grainge, Reservoir, Frank Sinatra, Moneyballing",
-    "summary": "It's available to watch/listen to right here, or on your favorite podcast platform now (Spotify, YouTube, Apple Podcasts, etc.)\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-18T17:33:20.000Z",
-    "url": "https://www.musicbusinessworldwide.com/the-mbw-podcast-sir-lucian-grainge-reservoir-frank-sinatra-and-moneyballing/",
-    "imageUrl": null,
-    "tags": [
-      "Spotify",
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.812Z"
-  },
-  {
-    "id": "news-1797734881812-28",
-    "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
-    "summary": "Create, which is majority-owned by its founders, completed a fundraise of more than USD $450 million in equity and debt in March, at a valuation of USD $2.2 billion\nSource",
-    "category": "industry-news",
-    "source": "Music Business Worldwide",
-    "author": "Unknown",
-    "publishedAt": "2026-12-18T17:20:45.000Z",
-    "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Copyright"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.812Z"
-  },
-  {
-    "id": "news-1797734881811-5",
-    "title": "OpenAI adds live video chat to ChatGPT",
-    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-18T16:00:00.000Z",
-    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.811Z"
-  },
-  {
-    "id": "news-1797734881812-19",
-    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-    "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-    "category": "tech-innovation",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-18T16:00:00.000Z",
-    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.812Z"
-  },
-  {
-    "id": "news-1797734881812-20",
-    "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-    "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-    "category": "tech-innovation",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-18T12:00:00.000Z",
-    "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-20T02:48:01.812Z"
+    "fetchedAt": "2026-12-21T03:04:03.212Z"
   }
 ]
