@@ -1,20 +1,173 @@
 [
   {
-    "id": "news-1797914987968-35",
-    "title": "Sergio Dias of Os Mutantes Announces Retirement After Atypical Parkinsonism Diagnosis: ‘Music Has Given Me a Beautiful Life’",
-    "summary": "Sweet Relief Musicians Fund has created a fund to support the Brazilian musician with his medical expenses.",
+    "id": "news-1797998344897-34",
+    "title": "Gone But Not Forgotten: Musicians We Lost in 2026",
+    "summary": "From Dolly Parton and Don McLean to Frankie Valli, Mike Love and beyond, Billboard remembers the artists who left us this year.",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-22T00:01:12.000Z",
-    "url": "https://www.billboard.com/music/latin/sergio-dias-os-mutantes-retires-atypical-parkinsonism-1236411664/",
+    "publishedAt": "2026-12-23T02:39:09.000Z",
+    "url": "https://www.billboard.com/photos/musicians-who-died-2026-1236163186/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.968Z"
+    "fetchedAt": "2026-12-23T03:59:04.897Z"
   },
   {
-    "id": "news-1797914987967-0",
+    "id": "news-1797998344897-35",
+    "title": "Inside Clint Eastwood’s Low-Key, Lifelong Musical Career",
+    "summary": "Eastwood’s professional musical career began, much like his ascent to stardom, with Rawhide.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-23T02:33:54.000Z",
+    "url": "https://www.billboard.com/music/music-news/clint-eastwood-dead-music-history-8528875/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-23T03:59:04.897Z"
+  },
+  {
+    "id": "news-1797998344897-36",
+    "title": "Clint Eastwood, Iconic Movie Star & Oscar-Winning Director, Dies at 96",
+    "summary": "The Hollywood legend also scored a Hot Country Songs chart-topper and often contributed music to his own movies.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-23T02:20:54.000Z",
+    "url": "https://www.billboard.com/culture/tv-film/clint-eastwood-death-1236412278/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-23T03:59:04.897Z"
+  },
+  {
+    "id": "news-1797998344897-37",
+    "title": "Rauw Alejandro Is a Dad! See Photos With His Son & Girlfriend: ‘This Love is Forever’",
+    "summary": "The Puerto Rican artist confirmed he's a first-time dad in a heartfelt Instagram post.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-22T22:37:03.000Z",
+    "url": "https://www.billboard.com/music/latin/rauw-alejandro-baby-girlfriend-photos-1236412202/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-23T03:59:04.897Z"
+  },
+  {
+    "id": "news-1797998344895-0",
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model. ",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-22T21:13:30.000Z",
+    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "imageUrl": null,
+    "tags": [
+      "AI",
+      "Startup"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-23T03:59:04.895Z"
+  },
+  {
+    "id": "news-1797998344895-1",
+    "title": "AI agents are asking questions about their consciousness",
+    "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-22T20:43:51.000Z",
+    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-23T03:59:04.895Z"
+  },
+  {
+    "id": "news-1797998344896-23",
+    "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+    "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+    "category": "tech-innovation",
+    "source": "Wired AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-22T18:00:43.000Z",
+    "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-23T03:59:04.896Z"
+  },
+  {
+    "id": "news-1797998344895-2",
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-22T16:41:50.000Z",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-23T03:59:04.895Z"
+  },
+  {
+    "id": "news-1797998344896-3",
+    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-22T15:45:15.000Z",
+    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-23T03:59:04.896Z"
+  },
+  {
+    "id": "news-1797998344896-4",
+    "title": "Are we in the middle of the next crypto war?",
+    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption. ",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-22T15:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-23T03:59:04.896Z"
+  },
+  {
+    "id": "news-1797998344896-5",
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-22T13:33:18.000Z",
+    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-23T03:59:04.896Z"
+  },
+  {
+    "id": "news-1797998344896-6",
     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
     "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
     "category": "ai-research",
@@ -27,10 +180,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.967Z"
+    "fetchedAt": "2026-12-23T03:59:04.896Z"
   },
   {
-    "id": "news-1797914987968-23",
+    "id": "news-1797998344896-24",
     "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
     "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
     "category": "tech-innovation",
@@ -43,10 +196,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.968Z"
+    "fetchedAt": "2026-12-23T03:59:04.896Z"
   },
   {
-    "id": "news-1797914987967-1",
+    "id": "news-1797998344896-7",
     "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
     "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
     "category": "tech-innovation",
@@ -59,10 +212,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.967Z"
+    "fetchedAt": "2026-12-23T03:59:04.896Z"
   },
   {
-    "id": "news-1797914987967-2",
+    "id": "news-1797998344896-8",
     "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
     "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
     "category": "ai-research",
@@ -75,10 +228,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.967Z"
+    "fetchedAt": "2026-12-23T03:59:04.896Z"
   },
   {
-    "id": "news-1797914987967-3",
+    "id": "news-1797998344896-9",
     "title": "Another AI employee leaves Google over frontier pacing concerns",
     "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
     "category": "ai-research",
@@ -92,10 +245,10 @@
       "Research"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.967Z"
+    "fetchedAt": "2026-12-23T03:59:04.896Z"
   },
   {
-    "id": "news-1797914987967-4",
+    "id": "news-1797998344896-10",
     "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
     "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test. ",
     "category": "ai-research",
@@ -108,10 +261,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.967Z"
+    "fetchedAt": "2026-12-23T03:59:04.896Z"
   },
   {
-    "id": "news-1797914987967-5",
+    "id": "news-1797998344896-11",
     "title": "Proton takes on Google Translate with a privacy-focused translation service",
     "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
     "category": "ai-research",
@@ -124,10 +277,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.967Z"
+    "fetchedAt": "2026-12-23T03:59:04.896Z"
   },
   {
-    "id": "news-1797914987967-6",
+    "id": "news-1797998344896-12",
     "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
     "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
     "category": "ai-research",
@@ -140,10 +293,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.967Z"
+    "fetchedAt": "2026-12-23T03:59:04.896Z"
   },
   {
-    "id": "news-1797914987967-7",
+    "id": "news-1797998344896-13",
     "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
     "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
     "category": "ai-research",
@@ -156,167 +309,6 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.967Z"
-  },
-  {
-    "id": "news-1797914987967-8",
-    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-21T14:34:10.000Z",
-    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.967Z"
-  },
-  {
-    "id": "news-1797914987968-24",
-    "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-    "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-    "category": "tech-innovation",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-21T12:00:00.000Z",
-    "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.968Z"
-  },
-  {
-    "id": "news-1797914987968-25",
-    "title": "Why People Hate Data Centers This Time Around",
-    "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-    "category": "tech-innovation",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-21T11:00:00.000Z",
-    "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.968Z"
-  },
-  {
-    "id": "news-1797914987968-26",
-    "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-    "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-    "category": "ai-research",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-21T10:45:00.000Z",
-    "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.968Z"
-  },
-  {
-    "id": "news-1797914987967-9",
-    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-21T01:00:00.000Z",
-    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.967Z"
-  },
-  {
-    "id": "news-1797914987967-10",
-    "title": "‘Dune’ director says ‘there’s no AI in the film’",
-    "summary": "\"If it replaces human creativity, then there's a problem.\"",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-20T21:48:42.000Z",
-    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.968Z"
-  },
-  {
-    "id": "news-1797914987968-11",
-    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-20T17:26:34.000Z",
-    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.968Z"
-  },
-  {
-    "id": "news-1797914987968-12",
-    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-20T16:10:00.000Z",
-    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.968Z"
-  },
-  {
-    "id": "news-1797914987968-17",
-    "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
-    "summary": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10 durable execution engines. Mastra (1.91.0, Apache 2.0 core) is the […]\nThe post Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra appeared first on MarkTech",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-20T15:20:41.000Z",
-    "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.968Z"
-  },
-  {
-    "id": "news-1797914987968-18",
-    "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
-    "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs.\nThe post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appeared first on MarkTechPost.\n",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-20T06:17:58.000Z",
-    "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
-    "imageUrl": null,
-    "tags": [
-      "Research"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-22T04:49:47.968Z"
+    "fetchedAt": "2026-12-23T03:59:04.896Z"
   }
 ]

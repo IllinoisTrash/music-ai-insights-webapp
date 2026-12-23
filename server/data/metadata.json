@@ -1,16 +1,15 @@
 {
-  "lastUpdated": "2026-12-22T04:49:47.969Z",
+  "lastUpdated": "2026-12-23T03:59:04.898Z",
   "totalArticles": 20,
   "categories": {
-    "industry-news": 1,
-    "ai-research": 15,
-    "tech-innovation": 4
+    "industry-news": 4,
+    "ai-research": 13,
+    "tech-innovation": 3
   },
   "sources": [
     "Billboard",
     "TechCrunch AI",
-    "Wired AI",
-    "MarkTechPost"
+    "Wired AI"
   ],
   "updateSource": "github-actions-auto"
 }
