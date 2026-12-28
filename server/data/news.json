@@ -1,6 +1,172 @@
 [
   {
-    "id": "news-1798341743936-0",
+    "id": "news-1798429911725-18",
+    "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+    "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks.\nThe post From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 appeared first on MarkTechPost.\n",
+    "category": "ai-research",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-27T21:30:22.000Z",
+    "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-28T03:51:51.725Z"
+  },
+  {
+    "id": "news-1798429911725-38",
+    "title": "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
+    "summary": "It wouldn’t be Christmas without it.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-27T20:53:17.000Z",
+    "url": "https://www.billboard.com/lists/billboard-top-soundtracks-chart-most-weeks-no-1-full-list/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-28T03:51:51.725Z"
+  },
+  {
+    "id": "news-1798429911725-39",
+    "title": "Bing Crosby Hits No. 1 on Billboard 200 for First Time Since 1958 With ‘Ultimate Christmas’",
+    "summary": "Plus, a record eight holiday albums decorate the top 10.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-27T20:09:47.000Z",
+    "url": "https://www.billboard.com/lists/bing-crosby-first-number-one-album-since-1958-billboard-200/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-28T03:51:51.725Z"
+  },
+  {
+    "id": "news-1798429911724-0",
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-27T19:32:22.000Z",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-28T03:51:51.724Z"
+  },
+  {
+    "id": "news-1798429911725-40",
+    "title": "Deadly Stampede Ahead of Tiakola Concert in Cameroon Kills at Least 21",
+    "summary": "It was the second show on the artist’s African tour to face major issues.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-27T18:39:56.000Z",
+    "url": "https://www.billboard.com/music/music-news/tiakola-concert-cameroon-stampede-deaths-1236413599/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-28T03:51:51.725Z"
+  },
+  {
+    "id": "news-1798429911725-41",
+    "title": "Frank Ocean Returns With New Christmas Song, Introduced by Taylor Russell",
+    "summary": "The elusive singer's latest release marks his first new music since 2021.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-27T17:58:35.000Z",
+    "url": "https://www.billboard.com/music/rb-hip-hop/frank-ocean-christmas-song-taylor-russell-1236413590/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-28T03:51:51.725Z"
+  },
+  {
+    "id": "news-1798429911725-25",
+    "title": "Vibe Printing Is the Future of Manufacturing",
+    "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+    "category": "tech-innovation",
+    "source": "Wired AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-27T11:00:00.000Z",
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-28T03:51:51.725Z"
+  },
+  {
+    "id": "news-1798429911725-26",
+    "title": "It’s Official. I’m a Widget Guy Now",
+    "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+    "category": "tech-innovation",
+    "source": "Wired AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-27T10:30:00.000Z",
+    "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-28T03:51:51.725Z"
+  },
+  {
+    "id": "news-1798429911725-42",
+    "title": "Meek Mill Releases DJ Akademiks Diss Track ‘AK47’",
+    "summary": "The Philadelphia rapper released the song alongside a Kid Art-directed video, three months after tensions between the pair resurfaced.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-27T08:11:25.000Z",
+    "url": "https://www.billboard.com/music/rb-hip-hop/meek-mill-dj-akademiks-ak47-diss-track-1236413583/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-28T03:51:51.725Z"
+  },
+  {
+    "id": "news-1798429911725-19",
+    "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+    "summary": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each.\nThe post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared first on MarkTechPost.\n",
+    "category": "ai-research",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-27T06:28:19.000Z",
+    "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-28T03:51:51.725Z"
+  },
+  {
+    "id": "news-1798429911725-20",
+    "title": "Meet Orion: A New Superhuman Optimization Software",
+    "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems.\nThe post Meet Orion: A New Superhuman Optimization Software appeared first on MarkTechPost.\n",
+    "category": "ai-research",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-27T05:43:54.000Z",
+    "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-28T03:51:51.725Z"
+  },
+  {
+    "id": "news-1798429911724-1",
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
     "category": "ai-research",
@@ -13,55 +179,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.936Z"
+    "fetchedAt": "2026-12-28T03:51:51.724Z"
   },
   {
-    "id": "news-1798341743938-39",
-    "title": "Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here",
-    "summary": "\"These are all leaks,\" she wrote on Instagram.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-26T20:35:55.000Z",
-    "url": "https://www.billboard.com/music/rb-hip-hop/doja-cat-girljunk-mixtape-stream-1236413557/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.938Z"
-  },
-  {
-    "id": "news-1798341743938-40",
-    "title": "North Carolina vs. Illinois Livestream: How to Watch the Duke’s Mayo Bowl Streaming Online Free",
-    "summary": "The college bowl season continues with a Boxing Day game airing live on national TV",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-26T18:58:45.000Z",
-    "url": "https://www.billboard.com/culture/product-recommendations/north-carolina-illinois-stream-dukes-mayo-bowl-online-free-1236413542/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Streaming"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.938Z"
-  },
-  {
-    "id": "news-1798341743938-41",
-    "title": "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
-    "summary": "\"#1!! My favorite Christmas song of mine is…,\" she captioned a video of herself lip-syncing the 1994 classic. ",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-26T18:55:14.000Z",
-    "url": "https://www.billboard.com/music/pop/mariah-carey-all-i-want-for-christmas-is-you-favorite-song-1236413544/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.938Z"
-  },
-  {
-    "id": "news-1798341743936-1",
+    "id": "news-1798429911724-2",
     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
     "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
     "category": "ai-research",
@@ -75,24 +196,10 @@
       "Research"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.936Z"
+    "fetchedAt": "2026-12-28T03:51:51.724Z"
   },
   {
-    "id": "news-1798341743938-42",
-    "title": "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
-    "summary": "The song has spent 14 non-consecutive weeks at the summit over the years.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-26T15:48:59.000Z",
-    "url": "https://www.billboard.com/music/chart-beat/wham-uk-christmas-number-one-last-christmas-chart-1236413537/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.938Z"
-  },
-  {
-    "id": "news-1798341743937-19",
+    "id": "news-1798429911725-21",
     "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
     "summary": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks.\nThe post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -105,10 +212,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.937Z"
+    "fetchedAt": "2026-12-28T03:51:51.725Z"
   },
   {
-    "id": "news-1798341743937-26",
+    "id": "news-1798429911725-27",
     "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
     "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
     "category": "tech-innovation",
@@ -121,10 +228,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.937Z"
+    "fetchedAt": "2026-12-28T03:51:51.725Z"
   },
   {
-    "id": "news-1798341743937-27",
+    "id": "news-1798429911725-28",
     "title": "You’ll Need to Update Your Phone More Often Now",
     "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
     "category": "tech-innovation",
@@ -137,10 +244,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.937Z"
+    "fetchedAt": "2026-12-28T03:51:51.725Z"
   },
   {
-    "id": "news-1798341743936-2",
+    "id": "news-1798429911724-3",
     "title": "2026 was the year AI pace-quitting became a thing",
     "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
     "category": "ai-research",
@@ -154,38 +261,10 @@
       "Research"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.936Z"
+    "fetchedAt": "2026-12-28T03:51:51.724Z"
   },
   {
-    "id": "news-1798341743938-43",
-    "title": "Forever No. 1: Frankie Valli, ‘Grease’",
-    "summary": "For Valli's final Hot 100 No. 1, he linked up with a fellow pop great with a generational falsetto for one of the most iconic movie songs of its era. ",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-25T15:12:55.000Z",
-    "url": "https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.938Z"
-  },
-  {
-    "id": "news-1798341743938-44",
-    "title": "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
-    "summary": "From holiday toy drives to musical gifts, Elena Rose, Jowell, Grupo Niche and more are spreading Christmas cheer across the Americas.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-25T15:00:00.000Z",
-    "url": "https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.938Z"
-  },
-  {
-    "id": "news-1798341743936-3",
+    "id": "news-1798429911724-4",
     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
     "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
     "category": "ai-research",
@@ -198,10 +277,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.936Z"
+    "fetchedAt": "2026-12-28T03:51:51.724Z"
   },
   {
-    "id": "news-1798341743936-4",
+    "id": "news-1798429911724-5",
     "title": "Why tech made us feel insane this year",
     "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline. ",
     "category": "ai-research",
@@ -214,10 +293,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.936Z"
+    "fetchedAt": "2026-12-28T03:51:51.724Z"
   },
   {
-    "id": "news-1798341743936-5",
+    "id": "news-1798429911724-6",
     "title": "Popular to-do app Things now works with ChatGPT and Claude",
     "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
     "category": "ai-research",
@@ -230,87 +309,6 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.936Z"
-  },
-  {
-    "id": "news-1798341743937-20",
-    "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
-    "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money.\nThe post Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost appeared first on MarkTechPost.\n",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-24T13:59:18.000Z",
-    "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
-    "imageUrl": null,
-    "tags": [
-      "Research"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.937Z"
-  },
-  {
-    "id": "news-1798341743937-21",
-    "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
-    "summary": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers.\nThe post OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus appeared first on MarkTechPost.\n",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-24T06:13:54.000Z",
-    "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.937Z"
-  },
-  {
-    "id": "news-1798341743936-6",
-    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-23T22:19:38.000Z",
-    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.937Z"
-  },
-  {
-    "id": "news-1798341743937-7",
-    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-23T18:51:10.000Z",
-    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.937Z"
-  },
-  {
-    "id": "news-1798341743937-8",
-    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-23T18:12:10.000Z",
-    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-27T03:22:23.937Z"
+    "fetchedAt": "2026-12-28T03:51:51.724Z"
   }
 ]
