@@ -1,6 +1,191 @@
 [
   {
-    "id": "news-1798429911725-18",
+    "id": "news-1798521339952-40",
+    "title": "Olivia Rodrigo’s ‘Take Me Home (4 Christmas)’ Becomes First Holiday No. 1 on Hot Rock & Alternative Songs Chart",
+    "summary": "The track also leads Hot Alternative Songs, as Rodrigo ties for the most leaders in the history of both rankings.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-28T22:56:47.000Z",
+    "url": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-take-me-home-4-christmas-no-1-rock-chart-1236414261/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-29T05:15:39.952Z"
+  },
+  {
+    "id": "news-1798521339952-41",
+    "title": "Billboard’s Music Industry Events Calendar",
+    "summary": "A complete rundown of the most important events across the music business.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-28T22:55:00.000Z",
+    "url": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-29T05:15:39.952Z"
+  },
+  {
+    "id": "news-1798521339950-0",
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-28T22:30:28.000Z",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-29T05:15:39.950Z"
+  },
+  {
+    "id": "news-1798521339951-18",
+    "title": "What Is a Token Factory? How It Works, Costs and Limits",
+    "summary": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider.\nThe post What Is a Token Factory? How It Works, Costs and Limits appeared first on MarkTechPost.\n",
+    "category": "ai-research",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-28T21:47:17.000Z",
+    "url": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-29T05:15:39.951Z"
+  },
+  {
+    "id": "news-1798521339950-1",
+    "title": "Can a word-guessing game keep AI under control?",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-28T21:27:00.000Z",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-29T05:15:39.950Z"
+  },
+  {
+    "id": "news-1798521339952-42",
+    "title": "Christmas Music Tops Both of Billboard’s Marquee Charts Simultaneously for the First Time Since the Winter of 1958-59",
+    "summary": "It's a holly jolly Christmas indeed.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-28T20:48:08.000Z",
+    "url": "https://www.billboard.com/music/chart-beat/christmas-music-tops-hot-100-billboard-200-simultaneously-1236414039/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-29T05:15:39.952Z"
+  },
+  {
+    "id": "news-1798521339952-43",
+    "title": "Roger Waters, Garbage, Emilio Estefan & More React to U.S. Attack on Cuba, Some With Condemnation, Others in Support",
+    "summary": "Musicians expressed their various positions on the military operation in social media statements.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-28T20:42:44.000Z",
+    "url": "https://www.billboard.com/music/music-news/cuba-attack-stars-react-roger-waters-garbage-tom-morello-1236414004/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-29T05:15:39.952Z"
+  },
+  {
+    "id": "news-1798521339950-2",
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    "category": "industry-news",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-28T20:33:01.000Z",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "imageUrl": null,
+    "tags": [
+      "AI",
+      "Startup"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-29T05:15:39.950Z"
+  },
+  {
+    "id": "news-1798521339951-19",
+    "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
+    "summary": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it.\nThe post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost.\n",
+    "category": "tech-innovation",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-28T16:51:35.000Z",
+    "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-29T05:15:39.951Z"
+  },
+  {
+    "id": "news-1798521339952-26",
+    "title": "Math Drama Is Officially the Sexiest Drama",
+    "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+    "category": "tech-innovation",
+    "source": "Wired AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-28T11:00:00.000Z",
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-29T05:15:39.952Z"
+  },
+  {
+    "id": "news-1798521339952-27",
+    "title": "The Most Dangerous People on the Internet in 2026",
+    "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+    "category": "tech-innovation",
+    "source": "Wired AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-28T10:00:00.000Z",
+    "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-29T05:15:39.952Z"
+  },
+  {
+    "id": "news-1798521339951-20",
+    "title": "What Is a Decision Model? How It Works, Best Models and Limits",
+    "summary": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail.\nThe post What Is a Decision Model? How It Works, Best Models and Limits appeared first on MarkTechPost.\n",
+    "category": "ai-research",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-28T09:55:58.000Z",
+    "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-29T05:15:39.951Z"
+  },
+  {
+    "id": "news-1798521339951-21",
     "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
     "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks.\nThe post From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -13,38 +198,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.725Z"
+    "fetchedAt": "2026-12-29T05:15:39.952Z"
   },
   {
-    "id": "news-1798429911725-38",
-    "title": "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
-    "summary": "It wouldn’t be Christmas without it.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-27T20:53:17.000Z",
-    "url": "https://www.billboard.com/lists/billboard-top-soundtracks-chart-most-weeks-no-1-full-list/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.725Z"
-  },
-  {
-    "id": "news-1798429911725-39",
-    "title": "Bing Crosby Hits No. 1 on Billboard 200 for First Time Since 1958 With ‘Ultimate Christmas’",
-    "summary": "Plus, a record eight holiday albums decorate the top 10.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-27T20:09:47.000Z",
-    "url": "https://www.billboard.com/lists/bing-crosby-first-number-one-album-since-1958-billboard-200/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.725Z"
-  },
-  {
-    "id": "news-1798429911724-0",
+    "id": "news-1798521339950-3",
     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
     "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
     "category": "ai-research",
@@ -57,38 +214,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.724Z"
+    "fetchedAt": "2026-12-29T05:15:39.950Z"
   },
   {
-    "id": "news-1798429911725-40",
-    "title": "Deadly Stampede Ahead of Tiakola Concert in Cameroon Kills at Least 21",
-    "summary": "It was the second show on the artist’s African tour to face major issues.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-27T18:39:56.000Z",
-    "url": "https://www.billboard.com/music/music-news/tiakola-concert-cameroon-stampede-deaths-1236413599/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.725Z"
-  },
-  {
-    "id": "news-1798429911725-41",
-    "title": "Frank Ocean Returns With New Christmas Song, Introduced by Taylor Russell",
-    "summary": "The elusive singer's latest release marks his first new music since 2021.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-27T17:58:35.000Z",
-    "url": "https://www.billboard.com/music/rb-hip-hop/frank-ocean-christmas-song-taylor-russell-1236413590/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.725Z"
-  },
-  {
-    "id": "news-1798429911725-25",
+    "id": "news-1798521339952-28",
     "title": "Vibe Printing Is the Future of Manufacturing",
     "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
     "category": "tech-innovation",
@@ -101,10 +230,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.725Z"
+    "fetchedAt": "2026-12-29T05:15:39.952Z"
   },
   {
-    "id": "news-1798429911725-26",
+    "id": "news-1798521339952-29",
     "title": "It’s Official. I’m a Widget Guy Now",
     "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
     "category": "tech-innovation",
@@ -115,26 +244,10 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.725Z"
+    "fetchedAt": "2026-12-29T05:15:39.952Z"
   },
   {
-    "id": "news-1798429911725-42",
-    "title": "Meek Mill Releases DJ Akademiks Diss Track ‘AK47’",
-    "summary": "The Philadelphia rapper released the song alongside a Kid Art-directed video, three months after tensions between the pair resurfaced.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-27T08:11:25.000Z",
-    "url": "https://www.billboard.com/music/rb-hip-hop/meek-mill-dj-akademiks-ak47-diss-track-1236413583/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.725Z"
-  },
-  {
-    "id": "news-1798429911725-19",
+    "id": "news-1798521339952-22",
     "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
     "summary": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each.\nThe post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -147,10 +260,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.725Z"
+    "fetchedAt": "2026-12-29T05:15:39.952Z"
   },
   {
-    "id": "news-1798429911725-20",
+    "id": "news-1798521339952-23",
     "title": "Meet Orion: A New Superhuman Optimization Software",
     "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems.\nThe post Meet Orion: A New Superhuman Optimization Software appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -163,12 +276,12 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.725Z"
+    "fetchedAt": "2026-12-29T05:15:39.952Z"
   },
   {
-    "id": "news-1798429911724-1",
+    "id": "news-1798521339950-4",
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
     "category": "ai-research",
     "source": "TechCrunch AI",
     "author": "Unknown",
@@ -179,10 +292,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.724Z"
+    "fetchedAt": "2026-12-29T05:15:39.951Z"
   },
   {
-    "id": "news-1798429911724-2",
+    "id": "news-1798521339951-5",
     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
     "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
     "category": "ai-research",
@@ -196,119 +309,6 @@
       "Research"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.724Z"
-  },
-  {
-    "id": "news-1798429911725-21",
-    "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
-    "summary": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks.\nThe post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost.\n",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-26T11:16:24.000Z",
-    "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.725Z"
-  },
-  {
-    "id": "news-1798429911725-27",
-    "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-    "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-    "category": "tech-innovation",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-26T10:30:00.000Z",
-    "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.725Z"
-  },
-  {
-    "id": "news-1798429911725-28",
-    "title": "You’ll Need to Update Your Phone More Often Now",
-    "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-    "category": "tech-innovation",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-26T10:00:00.000Z",
-    "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.725Z"
-  },
-  {
-    "id": "news-1798429911724-3",
-    "title": "2026 was the year AI pace-quitting became a thing",
-    "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-25T23:25:29.000Z",
-    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.724Z"
-  },
-  {
-    "id": "news-1798429911724-4",
-    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-24T22:32:42.000Z",
-    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.724Z"
-  },
-  {
-    "id": "news-1798429911724-5",
-    "title": "Why tech made us feel insane this year",
-    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline. ",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-24T16:01:28.000Z",
-    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.724Z"
-  },
-  {
-    "id": "news-1798429911724-6",
-    "title": "Popular to-do app Things now works with ChatGPT and Claude",
-    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-24T15:00:00.000Z",
-    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-28T03:51:51.724Z"
+    "fetchedAt": "2026-12-29T05:15:39.951Z"
   }
 ]
