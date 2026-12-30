@@ -1,34 +1,132 @@
 [
   {
-    "id": "news-1798521339952-40",
-    "title": "Olivia Rodrigo’s ‘Take Me Home (4 Christmas)’ Becomes First Holiday No. 1 on Hot Rock & Alternative Songs Chart",
-    "summary": "The track also leads Hot Alternative Songs, as Rodrigo ties for the most leaders in the history of both rankings.",
+    "id": "news-1798603559961-38",
+    "title": "The Hottest Sneakers Designed by Musicians of 2026: Staff Picks",
+    "summary": "Our top 10 picks for the best pairs of the year.",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-28T22:56:47.000Z",
-    "url": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-take-me-home-4-christmas-no-1-rock-chart-1236414261/",
+    "publishedAt": "2026-12-30T00:30:00.000Z",
+    "url": "https://www.billboard.com/lists/jennie-travis-scott-best-artist-sneaker-collaborations-2026/",
     "imageUrl": null,
-    "tags": [],
+    "tags": [
+      "AI"
+    ],
     "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.952Z"
+    "fetchedAt": "2026-12-30T04:05:59.961Z"
   },
   {
-    "id": "news-1798521339952-41",
-    "title": "Billboard’s Music Industry Events Calendar",
-    "summary": "A complete rundown of the most important events across the music business.",
+    "id": "news-1798603559960-0",
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-30T00:02:26.000Z",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-30T04:05:59.960Z"
+  },
+  {
+    "id": "news-1798603559961-39",
+    "title": "SZA & Travis Scott Race Aboard the ‘USS Solana’ in ‘SOS’ Era ‘Low’ Music Video: ‘End of the Year, End of an Era’",
+    "summary": "\"Here’s to 2027,\" she wrote on IG. \"Let’s see what else we got on the hard drive.\"",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-28T22:55:00.000Z",
-    "url": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
+    "publishedAt": "2026-12-29T21:19:01.000Z",
+    "url": "https://www.billboard.com/music/rb-hip-hop/sza-travis-scott-low-video-1236414568/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.952Z"
+    "fetchedAt": "2026-12-30T04:05:59.961Z"
   },
   {
-    "id": "news-1798521339950-0",
+    "id": "news-1798603559961-40",
+    "title": "The Hits With the Most Weeks at No. 1 on Billboard’s ‘Hot’ Songs Charts: ‘You Say,’ ‘Choosin’ Texas’ & More",
+    "summary": "Ella Langley has the Hot 100 record with “Choosin’ Texas.” What about Billboard’s other multimetric song surveys?",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-29T17:48:37.000Z",
+    "url": "https://www.billboard.com/lists/songs-most-weeks-number-1-hot-songs-charts/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-30T04:05:59.962Z"
+  },
+  {
+    "id": "news-1798603559960-1",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "category": "industry-news",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-29T16:05:00.000Z",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "imageUrl": null,
+    "tags": [
+      "AI",
+      "Startup",
+      "Investment"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-30T04:05:59.960Z"
+  },
+  {
+    "id": "news-1798603559960-2",
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-29T15:45:00.000Z",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-30T04:05:59.960Z"
+  },
+  {
+    "id": "news-1798603559961-23",
+    "title": "Get Ready for AI in Your Brain",
+    "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+    "category": "ai-research",
+    "source": "Wired AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-29T11:00:00.000Z",
+    "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-30T04:05:59.961Z"
+  },
+  {
+    "id": "news-1798603559961-24",
+    "title": "The Worst Hacks of 2026",
+    "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+    "category": "tech-innovation",
+    "source": "Wired AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-29T10:00:00.000Z",
+    "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-30T04:05:59.961Z"
+  },
+  {
+    "id": "news-1798603559960-3",
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
     "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
     "category": "ai-research",
@@ -41,10 +139,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.950Z"
+    "fetchedAt": "2026-12-30T04:05:59.960Z"
   },
   {
-    "id": "news-1798521339951-18",
+    "id": "news-1798603559961-16",
     "title": "What Is a Token Factory? How It Works, Costs and Limits",
     "summary": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider.\nThe post What Is a Token Factory? How It Works, Costs and Limits appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -57,10 +155,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.951Z"
+    "fetchedAt": "2026-12-30T04:05:59.961Z"
   },
   {
-    "id": "news-1798521339950-1",
+    "id": "news-1798603559960-4",
     "title": "Can a word-guessing game keep AI under control?",
     "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
     "category": "ai-research",
@@ -73,38 +171,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.950Z"
+    "fetchedAt": "2026-12-30T04:05:59.960Z"
   },
   {
-    "id": "news-1798521339952-42",
-    "title": "Christmas Music Tops Both of Billboard’s Marquee Charts Simultaneously for the First Time Since the Winter of 1958-59",
-    "summary": "It's a holly jolly Christmas indeed.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-28T20:48:08.000Z",
-    "url": "https://www.billboard.com/music/chart-beat/christmas-music-tops-hot-100-billboard-200-simultaneously-1236414039/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.952Z"
-  },
-  {
-    "id": "news-1798521339952-43",
-    "title": "Roger Waters, Garbage, Emilio Estefan & More React to U.S. Attack on Cuba, Some With Condemnation, Others in Support",
-    "summary": "Musicians expressed their various positions on the military operation in social media statements.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-28T20:42:44.000Z",
-    "url": "https://www.billboard.com/music/music-news/cuba-attack-stars-react-roger-waters-garbage-tom-morello-1236414004/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.952Z"
-  },
-  {
-    "id": "news-1798521339950-2",
+    "id": "news-1798603559960-5",
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
     "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
     "category": "industry-news",
@@ -118,10 +188,10 @@
       "Startup"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.950Z"
+    "fetchedAt": "2026-12-30T04:05:59.960Z"
   },
   {
-    "id": "news-1798521339951-19",
+    "id": "news-1798603559961-17",
     "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
     "summary": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it.\nThe post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost.\n",
     "category": "tech-innovation",
@@ -134,10 +204,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.951Z"
+    "fetchedAt": "2026-12-30T04:05:59.961Z"
   },
   {
-    "id": "news-1798521339952-26",
+    "id": "news-1798603559961-25",
     "title": "Math Drama Is Officially the Sexiest Drama",
     "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
     "category": "tech-innovation",
@@ -150,10 +220,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.952Z"
+    "fetchedAt": "2026-12-30T04:05:59.961Z"
   },
   {
-    "id": "news-1798521339952-27",
+    "id": "news-1798603559961-26",
     "title": "The Most Dangerous People on the Internet in 2026",
     "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
     "category": "tech-innovation",
@@ -166,10 +236,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.952Z"
+    "fetchedAt": "2026-12-30T04:05:59.961Z"
   },
   {
-    "id": "news-1798521339951-20",
+    "id": "news-1798603559961-18",
     "title": "What Is a Decision Model? How It Works, Best Models and Limits",
     "summary": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail.\nThe post What Is a Decision Model? How It Works, Best Models and Limits appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -182,10 +252,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.951Z"
+    "fetchedAt": "2026-12-30T04:05:59.961Z"
   },
   {
-    "id": "news-1798521339951-21",
+    "id": "news-1798603559961-19",
     "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
     "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks.\nThe post From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -198,10 +268,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.952Z"
+    "fetchedAt": "2026-12-30T04:05:59.961Z"
   },
   {
-    "id": "news-1798521339950-3",
+    "id": "news-1798603559960-6",
     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
     "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
     "category": "ai-research",
@@ -214,10 +284,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.950Z"
+    "fetchedAt": "2026-12-30T04:05:59.960Z"
   },
   {
-    "id": "news-1798521339952-28",
+    "id": "news-1798603559961-27",
     "title": "Vibe Printing Is the Future of Manufacturing",
     "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
     "category": "tech-innovation",
@@ -230,10 +300,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.952Z"
+    "fetchedAt": "2026-12-30T04:05:59.961Z"
   },
   {
-    "id": "news-1798521339952-29",
+    "id": "news-1798603559961-28",
     "title": "It’s Official. I’m a Widget Guy Now",
     "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
     "category": "tech-innovation",
@@ -244,71 +314,6 @@
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.952Z"
-  },
-  {
-    "id": "news-1798521339952-22",
-    "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
-    "summary": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each.\nThe post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared first on MarkTechPost.\n",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-27T06:28:19.000Z",
-    "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.952Z"
-  },
-  {
-    "id": "news-1798521339952-23",
-    "title": "Meet Orion: A New Superhuman Optimization Software",
-    "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems.\nThe post Meet Orion: A New Superhuman Optimization Software appeared first on MarkTechPost.\n",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-27T05:43:54.000Z",
-    "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.952Z"
-  },
-  {
-    "id": "news-1798521339950-4",
-    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-    "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-26T21:30:32.000Z",
-    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.951Z"
-  },
-  {
-    "id": "news-1798521339951-5",
-    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-26T18:25:12.000Z",
-    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-    "imageUrl": null,
-    "tags": [
-      "AI",
-      "Research"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-29T05:15:39.951Z"
+    "fetchedAt": "2026-12-30T04:05:59.961Z"
   }
 ]
