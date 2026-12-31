@@ -1,22 +1,149 @@
 [
   {
-    "id": "news-1798603559961-38",
-    "title": "The Hottest Sneakers Designed by Musicians of 2026: Staff Picks",
-    "summary": "Our top 10 picks for the best pairs of the year.",
+    "id": "news-1798690602579-38",
+    "title": "12 Latin Songs to Ring in the New Year",
+    "summary": "From \"Dolce Vita\" by DANNA and Belinda to \"Superestrella\" by Aitana, here's a list of uplifting tracks to welcome 2027.",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-30T00:30:00.000Z",
-    "url": "https://www.billboard.com/lists/jennie-travis-scott-best-artist-sneaker-collaborations-2026/",
+    "publishedAt": "2026-12-30T22:25:18.000Z",
+    "url": "https://www.billboard.com/lists/latin-songs-new-years/",
     "imageUrl": null,
     "tags": [
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.961Z"
+    "fetchedAt": "2026-12-31T04:16:42.579Z"
   },
   {
-    "id": "news-1798603559960-0",
+    "id": "news-1798690602579-39",
+    "title": "Everything’s Coming Up ‘Roses’ for ‘American Boy’ Singer Estelle: ‘My Default Setting Is Always Look For the Joy’",
+    "summary": "Ahead of headlining the annual Rose Parade’s Grand Finale, the singer discusses the sixth anniversary of her Apple Music show and writing a new book.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-30T21:49:25.000Z",
+    "url": "https://www.billboard.com/music/rb-hip-hop/estelle-american-boy-new-book-rose-parade-interview-1236415121/",
+    "imageUrl": null,
+    "tags": [
+      "Apple Music"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-31T04:16:42.579Z"
+  },
+  {
+    "id": "news-1798690602579-40",
+    "title": "The Biggest Music Business Stories of 2026 & A Look Ahead to 2027 (Year-End Roundup)",
+    "summary": "Check out this roundup of our year-end roundups — and a rundown of the big unresolved topics that will spill into next year.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-30T21:20:27.000Z",
+    "url": "https://www.billboard.com/pro/biggest-music-business-stories-2026-labels-ai-streaming/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2026-12-31T04:16:42.579Z"
+  },
+  {
+    "id": "news-1798690602579-16",
+    "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+    "summary": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed.\nThe post Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents appeared first on MarkTechPost.\n",
+    "category": "ai-research",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-30T18:15:29.000Z",
+    "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-31T04:16:42.579Z"
+  },
+  {
+    "id": "news-1798690602579-41",
+    "title": "Songs With the Most Weeks Atop All of Billboard’s Airplay Charts Combined: Alex Warren’s ‘Ordinary’ & More",
+    "summary": "Warren’s smash took the baton from Miley Cyrus’ “Flowers.”",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-30T18:08:24.000Z",
+    "url": "https://www.billboard.com/lists/miley-cyrus-songs-most-weeks-number-one-airplay-charts/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-31T04:16:42.579Z"
+  },
+  {
+    "id": "news-1798690602579-42",
+    "title": "The Red Clay Strays Face Copyright Lawsuit Claiming ‘Moments’ Took Melody From 2008 Song",
+    "summary": "The rising country-rock ensemble is accused of copying a track by Nashville singer-songwriters Tony Lucca and Joe Firstman.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2026-12-30T17:38:02.000Z",
+    "url": "https://www.billboard.com/pro/the-red-clay-strays-copyright-lawsuit-moments/",
+    "imageUrl": null,
+    "tags": [
+      "AI",
+      "Copyright"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-31T04:16:42.579Z"
+  },
+  {
+    "id": "news-1798690602578-0",
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "category": "ai-research",
+    "source": "TechCrunch AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-30T15:27:00.000Z",
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-31T04:16:42.578Z"
+  },
+  {
+    "id": "news-1798690602579-22",
+    "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+    "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+    "category": "tech-innovation",
+    "source": "Wired AI",
+    "author": "Unknown",
+    "publishedAt": "2026-12-30T11:00:00.000Z",
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-31T04:16:42.579Z"
+  },
+  {
+    "id": "news-1798690602579-17",
+    "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
+    "summary": "An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails.\nThe post What Is an Agent Harness? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost.\n",
+    "category": "ai-research",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2026-12-30T10:56:04.000Z",
+    "url": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
+    "imageUrl": null,
+    "tags": [
+      "AI"
+    ],
+    "readTime": 1,
+    "fetchedAt": "2026-12-31T04:16:42.579Z"
+  },
+  {
+    "id": "news-1798690602578-1",
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
     "category": "ai-research",
@@ -29,38 +156,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.960Z"
+    "fetchedAt": "2026-12-31T04:16:42.578Z"
   },
   {
-    "id": "news-1798603559961-39",
-    "title": "SZA & Travis Scott Race Aboard the ‘USS Solana’ in ‘SOS’ Era ‘Low’ Music Video: ‘End of the Year, End of an Era’",
-    "summary": "\"Here’s to 2027,\" she wrote on IG. \"Let’s see what else we got on the hard drive.\"",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-29T21:19:01.000Z",
-    "url": "https://www.billboard.com/music/rb-hip-hop/sza-travis-scott-low-video-1236414568/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.961Z"
-  },
-  {
-    "id": "news-1798603559961-40",
-    "title": "The Hits With the Most Weeks at No. 1 on Billboard’s ‘Hot’ Songs Charts: ‘You Say,’ ‘Choosin’ Texas’ & More",
-    "summary": "Ella Langley has the Hot 100 record with “Choosin’ Texas.” What about Billboard’s other multimetric song surveys?",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-29T17:48:37.000Z",
-    "url": "https://www.billboard.com/lists/songs-most-weeks-number-1-hot-songs-charts/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.962Z"
-  },
-  {
-    "id": "news-1798603559960-1",
+    "id": "news-1798690602578-2",
     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
     "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
     "category": "industry-news",
@@ -75,10 +174,10 @@
       "Investment"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.960Z"
+    "fetchedAt": "2026-12-31T04:16:42.578Z"
   },
   {
-    "id": "news-1798603559960-2",
+    "id": "news-1798690602578-3",
     "title": "AI will get cheaper to use, and pricier to build, in 2027",
     "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
     "category": "ai-research",
@@ -91,10 +190,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.960Z"
+    "fetchedAt": "2026-12-31T04:16:42.578Z"
   },
   {
-    "id": "news-1798603559961-23",
+    "id": "news-1798690602579-23",
     "title": "Get Ready for AI in Your Brain",
     "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
     "category": "ai-research",
@@ -107,10 +206,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.961Z"
+    "fetchedAt": "2026-12-31T04:16:42.579Z"
   },
   {
-    "id": "news-1798603559961-24",
+    "id": "news-1798690602579-24",
     "title": "The Worst Hacks of 2026",
     "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
     "category": "tech-innovation",
@@ -123,10 +222,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.961Z"
+    "fetchedAt": "2026-12-31T04:16:42.579Z"
   },
   {
-    "id": "news-1798603559960-3",
+    "id": "news-1798690602578-4",
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
     "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
     "category": "ai-research",
@@ -139,10 +238,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.960Z"
+    "fetchedAt": "2026-12-31T04:16:42.578Z"
   },
   {
-    "id": "news-1798603559961-16",
+    "id": "news-1798690602579-18",
     "title": "What Is a Token Factory? How It Works, Costs and Limits",
     "summary": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider.\nThe post What Is a Token Factory? How It Works, Costs and Limits appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -155,10 +254,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.961Z"
+    "fetchedAt": "2026-12-31T04:16:42.579Z"
   },
   {
-    "id": "news-1798603559960-4",
+    "id": "news-1798690602578-5",
     "title": "Can a word-guessing game keep AI under control?",
     "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
     "category": "ai-research",
@@ -171,10 +270,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.960Z"
+    "fetchedAt": "2026-12-31T04:16:42.578Z"
   },
   {
-    "id": "news-1798603559960-5",
+    "id": "news-1798690602578-6",
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
     "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
     "category": "industry-news",
@@ -188,10 +287,10 @@
       "Startup"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.960Z"
+    "fetchedAt": "2026-12-31T04:16:42.578Z"
   },
   {
-    "id": "news-1798603559961-17",
+    "id": "news-1798690602579-19",
     "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
     "summary": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it.\nThe post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost.\n",
     "category": "tech-innovation",
@@ -204,10 +303,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.961Z"
+    "fetchedAt": "2026-12-31T04:16:42.579Z"
   },
   {
-    "id": "news-1798603559961-25",
+    "id": "news-1798690602579-25",
     "title": "Math Drama Is Officially the Sexiest Drama",
     "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
     "category": "tech-innovation",
@@ -220,100 +319,6 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.961Z"
-  },
-  {
-    "id": "news-1798603559961-26",
-    "title": "The Most Dangerous People on the Internet in 2026",
-    "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
-    "category": "tech-innovation",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-28T10:00:00.000Z",
-    "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.961Z"
-  },
-  {
-    "id": "news-1798603559961-18",
-    "title": "What Is a Decision Model? How It Works, Best Models and Limits",
-    "summary": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail.\nThe post What Is a Decision Model? How It Works, Best Models and Limits appeared first on MarkTechPost.\n",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-28T09:55:58.000Z",
-    "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.961Z"
-  },
-  {
-    "id": "news-1798603559961-19",
-    "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
-    "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks.\nThe post From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 appeared first on MarkTechPost.\n",
-    "category": "ai-research",
-    "source": "MarkTechPost",
-    "author": "Unknown",
-    "publishedAt": "2026-12-27T21:30:22.000Z",
-    "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.961Z"
-  },
-  {
-    "id": "news-1798603559960-6",
-    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-27T19:32:22.000Z",
-    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.960Z"
-  },
-  {
-    "id": "news-1798603559961-27",
-    "title": "Vibe Printing Is the Future of Manufacturing",
-    "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
-    "category": "tech-innovation",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-27T11:00:00.000Z",
-    "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.961Z"
-  },
-  {
-    "id": "news-1798603559961-28",
-    "title": "It’s Official. I’m a Widget Guy Now",
-    "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-    "category": "tech-innovation",
-    "source": "Wired AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-27T10:30:00.000Z",
-    "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2026-12-30T04:05:59.961Z"
+    "fetchedAt": "2026-12-31T04:16:42.579Z"
   }
 ]
