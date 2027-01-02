@@ -1,80 +1,94 @@
 [
   {
-    "id": "news-1798778149355-37",
-    "title": "Lainey Wilson Announces New Album ‘Golden West’ & Single ‘Ride All Night’ Ahead of New Year’s Eve Performance",
-    "summary": "\"Ride All Night\" is out now.",
+    "id": "news-1798862416333-36",
+    "title": "Looking Ahead: A Release Calendar of Upcoming Albums in 2027",
+    "summary": "We'll be updating this list as music acts announce their new projects, so keep checking back for the latest release dates!",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2027-01-01T02:11:01.000Z",
-    "url": "https://www.billboard.com/music/country/lainey-wilson-ride-all-night-golden-west-album-release-date-1236415841/",
+    "publishedAt": "2027-01-01T23:52:28.000Z",
+    "url": "https://www.billboard.com/lists/new-albums-2027-calendar-new-music-releases-this-year/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2027-01-02T04:00:16.333Z"
+  },
+  {
+    "id": "news-1798862416333-37",
+    "title": "First Look at Def Leppard Documentary ‘Long Live Def Leppard’ Arrives",
+    "summary": "New Year's Day brought the trailer and official release date for the upcoming Jeff Feuerzeig-directed film chronicling the band's career.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2027-01-01T23:28:46.000Z",
+    "url": "https://www.billboard.com/music/rock/def-leppard-documentary-trailer-release-date-long-live-1236415938/",
     "imageUrl": null,
     "tags": [
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.355Z"
+    "fetchedAt": "2027-01-02T04:00:16.333Z"
   },
   {
-    "id": "news-1798778149355-38",
-    "title": "Chappell Roan Reflects On ‘Worst Year of My Life,’ Gives Promising Update on New Album",
-    "summary": "\"this is dramatic and I'm laughing as I type this,\" Roan wrote in a New Year's Eve email to fans.",
+    "id": "news-1798862416333-38",
+    "title": "Rosalía Donates Her LUX Tour Ballet Shoes for Charity & More Uplifting Moments in Latin Music",
+    "summary": "Plus, Wisin gives fans a Three Kings Day treat, Bobby Cruz is immortalized in Cali and Latin stars ring in 2027.",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2027-01-01T00:26:34.000Z",
-    "url": "https://www.billboard.com/music/music-news/chappell-roan-new-album-update-new-years-letter-1236415810/",
+    "publishedAt": "2027-01-01T15:00:00.000Z",
+    "url": "https://www.billboard.com/music/latin/rosalia-ballet-shoes-charity-new-years-eve-2027-latin-music-1236415230/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2027-01-02T04:00:16.333Z"
+  },
+  {
+    "id": "news-1798862416333-39",
+    "title": "27 No. 27 Hot 100 Hits for ‘27: Dolly Parton, Britney Spears, Beyoncé & More",
+    "summary": "Rick Springfield, George Michael, Duffy and more have also charted enduring No. 27-peaking songs.",
+    "category": "industry-news",
+    "source": "Billboard",
+    "author": "Unknown",
+    "publishedAt": "2027-01-01T14:00:00.000Z",
+    "url": "https://www.billboard.com/lists/27-number-27-billboard-hot-100-chart-hits-2027/",
+    "imageUrl": null,
+    "tags": [],
+    "readTime": 1,
+    "fetchedAt": "2027-01-02T04:00:16.333Z"
+  },
+  {
+    "id": "news-1798862416332-15",
+    "title": "What Is a Distillation Attack? How It Works and Defenses",
+    "summary": "A distillation attack copies an AI model's abilities without permission. Someone sends the model huge numbers of prompts, saves the answers and trains a rival model on them. This guide explains how it works, how big the reported campaigns are and where defenses fail.\nThe post What Is a Distillation Attack? How It Works and Defenses appeared first on MarkTechPost.\n",
+    "category": "ai-research",
+    "source": "MarkTechPost",
+    "author": "Unknown",
+    "publishedAt": "2027-01-01T12:28:34.000Z",
+    "url": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
     "imageUrl": null,
     "tags": [
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.355Z"
+    "fetchedAt": "2027-01-02T04:00:16.332Z"
   },
   {
-    "id": "news-1798778149355-39",
-    "title": "Rosetta Stone Is 20% Off: Grab the Deal and Learn a New Language to Sing Along to Your Favorite Latin and K-Pop Hits",
-    "summary": "From Bad Bunny and Young Miko to K-pop and Kneecap, international artists are inspiring fans to learn new languages. Here's how to make language learning part of your 2027 New Year's resolutions.",
+    "id": "news-1798862416333-40",
+    "title": "Alicia Keys Set to Host 2027 Grammys",
+    "summary": "Keys will become the first woman to host Music’s Biggest Night three times.",
     "category": "industry-news",
     "source": "Billboard",
     "author": "Unknown",
-    "publishedAt": "2026-12-31T23:36:09.000Z",
-    "url": "https://www.billboard.com/culture/product-recommendations/learn-new-language-international-music-shop-lessons-here-1236415731/",
+    "publishedAt": "2027-01-01T05:20:00.000Z",
+    "url": "https://www.billboard.com/music/awards/alicia-keys-2027-grammys-host-1236415685/",
     "imageUrl": null,
     "tags": [],
     "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.355Z"
+    "fetchedAt": "2027-01-02T04:00:16.333Z"
   },
   {
-    "id": "news-1798778149355-40",
-    "title": "Shakira, Thalia, Chayanne and More Latin Artists Share Their Wishes for 2027",
-    "summary": "Latin music stars are bidding farewell to 2026 with personal reflections, messages of gratitude and New Year’s resolutions.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-31T22:55:40.000Z",
-    "url": "https://www.billboard.com/music/latin/shakira-thalia-chayanne-latin-artists-new-years-wishes-1236415757/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.355Z"
-  },
-  {
-    "id": "news-1798778149355-41",
-    "title": "Music Executives & Other Behind-the-Scenes Players We Lost in 2026",
-    "summary": "From record label titans to beloved session musicians, the industry lost a wealth of talented people this year.",
-    "category": "industry-news",
-    "source": "Billboard",
-    "author": "Unknown",
-    "publishedAt": "2026-12-31T21:22:28.000Z",
-    "url": "https://www.billboard.com/lists/music-industry-deaths-2026-executives-songwriters-lost/",
-    "imageUrl": null,
-    "tags": [],
-    "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.355Z"
-  },
-  {
-    "id": "news-1798778149353-0",
+    "id": "news-1798862416332-0",
     "title": "AI is coming up with math that even experts find strange",
     "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
     "category": "ai-research",
@@ -87,10 +101,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.353Z"
+    "fetchedAt": "2027-01-02T04:00:16.332Z"
   },
   {
-    "id": "news-1798778149353-1",
+    "id": "news-1798862416332-1",
     "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
     "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
     "category": "ai-research",
@@ -104,10 +118,10 @@
       "Startup"
     ],
     "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.353Z"
+    "fetchedAt": "2027-01-02T04:00:16.332Z"
   },
   {
-    "id": "news-1798778149354-16",
+    "id": "news-1798862416332-16",
     "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
     "summary": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified.\nThe post CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -121,10 +135,10 @@
       "Research"
     ],
     "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.354Z"
+    "fetchedAt": "2027-01-02T04:00:16.332Z"
   },
   {
-    "id": "news-1798778149354-17",
+    "id": "news-1798862416332-17",
     "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
     "summary": "In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust.\nThe post AI in 2027: What to Expect, and How We Got Here From 2020 appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -137,10 +151,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.354Z"
+    "fetchedAt": "2027-01-02T04:00:16.332Z"
   },
   {
-    "id": "news-1798778149354-21",
+    "id": "news-1798862416333-20",
     "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
     "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
     "category": "tech-innovation",
@@ -153,10 +167,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.354Z"
+    "fetchedAt": "2027-01-02T04:00:16.333Z"
   },
   {
-    "id": "news-1798778149354-18",
+    "id": "news-1798862416332-18",
     "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
     "summary": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed.\nThe post Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -169,10 +183,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.354Z"
+    "fetchedAt": "2027-01-02T04:00:16.332Z"
   },
   {
-    "id": "news-1798778149353-2",
+    "id": "news-1798862416332-2",
     "title": "How to get the AI pop-ups in your Google Docs to go away",
     "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
     "category": "ai-research",
@@ -185,10 +199,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.353Z"
+    "fetchedAt": "2027-01-02T04:00:16.332Z"
   },
   {
-    "id": "news-1798778149354-22",
+    "id": "news-1798862416333-21",
     "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
     "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
     "category": "tech-innovation",
@@ -201,10 +215,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.354Z"
+    "fetchedAt": "2027-01-02T04:00:16.333Z"
   },
   {
-    "id": "news-1798778149354-19",
+    "id": "news-1798862416333-19",
     "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
     "summary": "An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails.\nThe post What Is an Agent Harness? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost.\n",
     "category": "ai-research",
@@ -217,10 +231,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.354Z"
+    "fetchedAt": "2027-01-02T04:00:16.333Z"
   },
   {
-    "id": "news-1798778149353-3",
+    "id": "news-1798862416332-3",
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
     "category": "ai-research",
@@ -233,10 +247,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.353Z"
+    "fetchedAt": "2027-01-02T04:00:16.332Z"
   },
   {
-    "id": "news-1798778149353-4",
+    "id": "news-1798862416332-4",
     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
     "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
     "category": "industry-news",
@@ -251,10 +265,10 @@
       "Investment"
     ],
     "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.353Z"
+    "fetchedAt": "2027-01-02T04:00:16.332Z"
   },
   {
-    "id": "news-1798778149353-5",
+    "id": "news-1798862416332-5",
     "title": "AI will get cheaper to use, and pricier to build, in 2027",
     "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
     "category": "ai-research",
@@ -267,10 +281,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.353Z"
+    "fetchedAt": "2027-01-02T04:00:16.332Z"
   },
   {
-    "id": "news-1798778149354-23",
+    "id": "news-1798862416333-22",
     "title": "Get Ready for AI in Your Brain",
     "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
     "category": "ai-research",
@@ -283,10 +297,10 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.354Z"
+    "fetchedAt": "2027-01-02T04:00:16.333Z"
   },
   {
-    "id": "news-1798778149354-24",
+    "id": "news-1798862416333-23",
     "title": "The Worst Hacks of 2026",
     "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
     "category": "tech-innovation",
@@ -299,22 +313,6 @@
       "AI"
     ],
     "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.354Z"
-  },
-  {
-    "id": "news-1798778149353-6",
-    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-    "category": "ai-research",
-    "source": "TechCrunch AI",
-    "author": "Unknown",
-    "publishedAt": "2026-12-28T22:30:28.000Z",
-    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-    "imageUrl": null,
-    "tags": [
-      "AI"
-    ],
-    "readTime": 1,
-    "fetchedAt": "2027-01-01T04:35:49.353Z"
+    "fetchedAt": "2027-01-02T04:00:16.333Z"
   }
 ]

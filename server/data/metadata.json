@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T04:35:49.356Z",
+  "lastUpdated": "2027-01-02T04:00:16.337Z",
   "totalArticles": 20,
   "categories": {
     "industry-news": 6,
@@ -8,8 +8,8 @@
   },
   "sources": [
     "Billboard",
-    "TechCrunch AI",
     "MarkTechPost",
+    "TechCrunch AI",
     "Wired AI"
   ],
   "updateSource": "github-actions-auto"
